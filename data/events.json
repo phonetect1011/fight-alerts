@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795890655202,
+ "generatedMs": 1795897847535,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1722,44 +1722,6 @@
      }
     },
     {
-     "a": "Raul Rosas Jr.",
-     "b": "Clay Guida",
-     "section": "Main card",
-     "weight": "Lightweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Raul Rosas Jr.",
-      "country": "Mexico",
-      "flag": "🇲🇽",
-      "url": "https://en.wikipedia.org/wiki/Raul_Rosas_Jr.",
-      "record": "13-1-0",
-      "stats": {
-       "Age": "22",
-       "Height": "5 ft 9 in",
-       "Reach": "67 in",
-       "Team": "10th Planet Jiu Jitsu"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ra%C3%BAl_Rosas_Jr._2024.png/500px-Ra%C3%BAl_Rosas_Jr._2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Clay Guida",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Clay_Guida",
-      "record": "38-25-0",
-      "stats": {
-       "Age": "44",
-       "Height": "5 ft 7 in",
-       "Reach": "70 in",
-       "Team": "Team Alpha Male"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clay_Guida.png/500px-Clay_Guida.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The original uploader was East718 at English Wikipedia. · CC BY-SA 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
      "a": "Michael Caliendo",
      "b": "Cesar Alvan",
      "section": "Main card",
@@ -1912,8 +1874,8 @@
      },
      "fb": {
       "name": "Lucas Valente",
-      "country": "United States",
-      "flag": "🇺🇸"
+      "country": "Brazil",
+      "flag": "🇧🇷"
      }
     }
    ],
@@ -2452,24 +2414,6 @@
      },
      "fb": {
       "name": "Mike Liberto",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Tim Yanc",
-     "b": "Malcolm Schuyler",
-     "section": "Main card",
-     "weight": "Bantamweight 61 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Tim Yanc",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Malcolm Schuyler",
       "country": "United States",
       "flag": "🇺🇸"
      }
