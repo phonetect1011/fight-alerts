@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795977053961,
+ "generatedMs": 1795984254952,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -895,7 +895,7 @@
      },
      "result": {
       "winner": "a",
-      "method": "Pinfall",
+      "method": "Fall",
       "round": "1",
       "time": "0:45"
      }
