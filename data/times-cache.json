@@ -23,7 +23,7 @@
   ]
  },
  "2026-11-28": {
-  "checked": 1795912863246,
+  "checked": 1795962673492,
   "events": [
    {
     "strEvent": "X IWI",
@@ -46,7 +46,7 @@
   ]
  },
  "2026-12-02": {
-  "checked": 1795912863246,
+  "checked": 1795962673492,
   "events": [
    {
     "strEvent": "ONE Samurai 6",
@@ -63,7 +63,7 @@
   ]
  },
  "2026-12-04": {
-  "checked": 1795912863246,
+  "checked": 1795962673492,
   "events": [
    {
     "strEvent": "SmackDown #1424",
@@ -86,7 +86,7 @@
   ]
  },
  "2026-12-05": {
-  "checked": 1795912282312,
+  "checked": 1795962673492,
   "events": [
    {
     "strEvent": "Contenders",
@@ -288,6 +288,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1795955467453
+  "checked": 1795962673492
  }
 }

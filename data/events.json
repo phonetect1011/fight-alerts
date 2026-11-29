@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795955446622,
+ "generatedMs": 1795962647624,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2580,277 +2580,6 @@
    "finished": false
   },
   {
-   "id": "one-one-174",
-   "promotion": "ONE",
-   "title": "ONE 174",
-   "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_174",
-   "date": "2026-12-12",
-   "startMs": 1797037200000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Tang Kai",
-     "b": "Enkh-Orgil Baatarkhuu",
-     "section": "Main card",
-     "weight": "Featherweight MMA",
-     "title": true,
-     "notes": "For the ONE Featherweight World Championship.",
-     "fa": {
-      "name": "Tang Kai",
-      "country": "China",
-      "flag": "🇨🇳",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Tang_Kai",
-      "record": "20-3-0",
-      "stats": {
-       "Age": "30",
-       "Height": "5 ft 10 in",
-       "Reach": "72.4 in",
-       "Team": "Tiger Muay Thai"
-      }
-     },
-     "fb": {
-      "name": "Enkh-Orgil Baatarkhuu",
-      "country": "Mongolia",
-      "flag": "🇲🇳",
-      "url": "https://en.wikipedia.org/wiki/Enkh-Orgil_Baatarkhuu",
-      "record": "14-4-0",
-      "stats": {
-       "Age": "37",
-       "Height": "5 ft 6 in",
-       "Reach": "69 in",
-       "Team": "Team Tungaa"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Enkh-orgil_%28cropped%29.jpg/500px-Enkh-orgil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Unknown authorUnknown author · CC0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Jonathan Di Bella",
-     "b": "Wang Junguang",
-     "section": "Main card",
-     "weight": "Strawweight Kickboxing",
-     "title": true,
-     "notes": "For the ONE Strawweight Kickboxing World Championship.",
-     "fa": {
-      "name": "Jonathan Di Bella",
-      "country": "Italy",
-      "flag": "🇮🇹",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Jonathan_Di_Bella",
-      "record": "16-1-0",
-      "stats": {
-       "Age": "30",
-       "Height": "1.75 m",
-       "Reach": "68 in",
-       "Team": "Di Bella Kickboxing"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jonathan_Di_Bella.jpg/500px-Jonathan_Di_Bella.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: JDiBella18 · CC BY-SA 4.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Wang Junguang",
-      "country": "China",
-      "flag": "🇨🇳",
-      "url": "https://en.wikipedia.org/wiki/Wang_Junguang",
-      "nickname": "Golden Boy",
-      "record": "31-7-1",
-      "stats": {
-       "Age": "31",
-       "Height": "168cm",
-       "Team": "Tianjin Afu Fight Club"
-      }
-     }
-    },
-    {
-     "a": "Liu Mengyang",
-     "b": "Abolfazl Alipourandi",
-     "section": "Main card",
-     "weight": "Featherweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Liu Mengyang",
-      "country": "China",
-      "flag": "🇨🇳",
-      "url": "https://en.wikipedia.org/wiki/Liu_Mengyang",
-      "nickname": "Spirit Dragon",
-      "record": "2-0-0",
-      "stats": {
-       "Age": "23",
-       "Height": "183 cm",
-       "Team": "Shunyuan Fighting Club"
-      }
-     },
-     "fb": {
-      "name": "Abolfazl Alipourandi",
-      "country": "Iran",
-      "flag": "🇮🇷"
-     }
-    },
-    {
-     "a": "Zhang Peimian",
-     "b": "Elmehdi El Jamari",
-     "section": "Main card",
-     "weight": "Strawweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Zhang Peimian",
-      "country": "China",
-      "flag": "🇨🇳",
-      "url": "https://en.wikipedia.org/wiki/Zhang_Peimian",
-      "record": "19-6-1",
-      "stats": {
-       "Age": "23",
-       "Height": "1.64 m",
-       "Team": "Shengli Fight Club"
-      }
-     },
-     "fb": {
-      "name": "Elmehdi El Jamari",
-      "country": "Morocco",
-      "flag": "🇲🇦"
-     }
-    },
-    {
-     "a": "Zhang Lipeng",
-     "b": "Chase Mann",
-     "section": "Main card",
-     "weight": "Welterweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Zhang Lipeng",
-      "country": "China",
-      "flag": "🇨🇳"
-     },
-     "fb": {
-      "name": "Chase Mann",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Yu Yau Pui",
-     "b": "Giada Lo Verso",
-     "section": "Main card",
-     "weight": "Women's Atomweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Yu Yau Pui",
-      "country": "Hong Kong",
-      "flag": "🇭🇰"
-     },
-     "fb": {
-      "name": "Giada Lo Verso",
-      "country": "Italy",
-      "flag": "🇮🇹"
-     }
-    },
-    {
-     "a": "Yi Yuxuan",
-     "b": "Vladimir Kuzmin",
-     "section": "Main card",
-     "weight": "Bantamweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Yi Yuxuan",
-      "country": "China",
-      "flag": "🇨🇳"
-     },
-     "fb": {
-      "name": "Vladimir Kuzmin",
-      "country": "Russia",
-      "flag": "🇷🇺"
-     }
-    },
-    {
-     "a": "Zhou Jiaqiang",
-     "b": "James Conde",
-     "section": "Main card",
-     "weight": "Featherweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Zhou Jiaqiang",
-      "country": "China",
-      "flag": "🇨🇳"
-     },
-     "fb": {
-      "name": "James Conde",
-      "country": "France",
-      "flag": "🇫🇷"
-     }
-    },
-    {
-     "a": "Rambolek Chor.Ajalaboon",
-     "b": "Akif Guluzada",
-     "section": "Main card",
-     "weight": "Bantamweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Rambolek Chor.Ajalaboon",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Rambolek_Chor.Ajalaboon",
-      "stats": {
-       "Age": "23",
-       "Height": "173cm",
-       "Team": "Superbon Training Center"
-      }
-     },
-     "fb": {
-      "name": "Akif Guluzada",
-      "country": "Azerbaijan",
-      "flag": "🇦🇿"
-     }
-    },
-    {
-     "a": "Karen Ghazaryan",
-     "b": "Gilbert Nakatani",
-     "section": "Main card",
-     "weight": "Strawweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Karen Ghazaryan",
-      "country": "Armenia",
-      "flag": "🇦🇲"
-     },
-     "fb": {
-      "name": "Gilbert Nakatani",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Ben Tynan",
-     "b": "Marlon Godoy",
-     "section": "Main card",
-     "weight": "Heavyweight MMA",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Ben Tynan",
-      "country": "Canada",
-      "flag": "🇨🇦"
-     },
-     "fb": {
-      "name": "Marlon Godoy",
-      "country": "Brazil",
-      "flag": "🇧🇷"
-     }
-    }
-   ],
-   "finished": false
-  },
-  {
    "id": "pfl-pfl-mena-12-mma-s-most-wanted",
    "promotion": "PFL",
    "title": "PFL MENA 12: MMA's Most Wanted",
@@ -3216,6 +2945,90 @@
    "prelimsEstimated": false,
    "earlyPrelimsEstimated": false,
    "timeSource": "UFC.com"
+  },
+  {
+   "id": "one-one-friday-fights-183-the-inner-circle-43",
+   "promotion": "ONE",
+   "title": "ONE Friday Fights 183 / The Inner Circle 43",
+   "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_183_%26_The_Inner_Circle_43",
+   "date": "2026-12-18",
+   "startMs": 1797597000000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Nico Carrillo",
+     "b": "Nabil Anane",
+     "section": "The Inner Circle 43",
+     "weight": "Featherweight Muay Thai",
+     "title": true,
+     "notes": "For the ONE Featherweight Muay Thai World Championship.",
+     "fa": {
+      "name": "Nico Carrillo",
+      "country": "Scotland",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Nico_Carrillo",
+      "record": "31-4-1",
+      "stats": {
+       "Age": "28",
+       "Height": "179cm",
+       "Team": "Deachkalek Muay Thai Academy"
+      }
+     },
+     "fb": {
+      "name": "Nabil Anane",
+      "country": "Algeria",
+      "flag": "🇩🇿",
+      "url": "https://en.wikipedia.org/wiki/Nabil_Anane",
+      "stats": {
+       "Age": "22",
+       "Height": "191 cm",
+       "Team": "Venum"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nabil_Anan_and_his_coach_Mehdi_Zatout_in_the_Super_Champ_%2824_November_2020%29.jpg/500px-Nabil_Anan_and_his_coach_Mehdi_Zatout_in_the_Super_Champ_%2824_November_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMA Kid · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Prajanchai P.K.Saenchai",
+     "b": "Aliff Sor.Dechapan",
+     "section": "The Inner Circle 43",
+     "weight": "Strawweight Muay Thai",
+     "title": true,
+     "notes": "For the unification ONE Strawweight Muay Thai World Championship. |}",
+     "fa": {
+      "name": "Prajanchai P.K.Saenchai",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Prajanchai_P.K.Saenchaimuaythaigym",
+      "record": "340-54-3",
+      "stats": {
+       "Age": "32",
+       "Height": "165 cm",
+       "Reach": "168 cm",
+       "Team": "P.K.Saenchai Muay Thai Gym"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prajanchai_Por._Petnamtong_5.jpg/500px-Prajanchai_Por._Petnamtong_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: B20180 · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Aliff Sor.Dechapan",
+      "country": "Malaysia",
+      "flag": "🇲🇾",
+      "url": "https://en.wikipedia.org/wiki/Aliff_Sor.Dechapan",
+      "stats": {
+       "Age": "22",
+       "Height": "177 cm",
+       "Reach": "70 in",
+       "Team": "Sor.Dechapan"
+      }
+     }
+    }
+   ],
+   "finished": false
   },
   {
    "id": "one-one-fight-night-50",
