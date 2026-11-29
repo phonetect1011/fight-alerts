@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795925437260,
+ "generatedMs": 1795926039487,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1542,6 +1542,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/USO_Spring_2016_Entertainment_Tour_%28cropped%29.jpg/500px-USO_Spring_2016_Entertainment_Tour_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Airman 1st Class Christopher R. Morales of Joint Base Elmend · Public domain (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Pinfall",
+      "round": "1",
+      "time": "0:45"
      }
     },
     {
