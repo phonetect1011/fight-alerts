@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795921845680,
+ "generatedMs": 1795922444151,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1667,8 +1667,8 @@
      },
      "fb": {
       "name": "Matt Ramos",
-      "country": "Philippines",
-      "flag": "🇵🇭",
+      "country": "United States",
+      "flag": "🇺🇸",
       "url": "https://en.wikipedia.org/wiki/Matt_Ramos",
       "stats": {
        "Age": "25",
@@ -1676,6 +1676,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ramos_%28Purdue%29_vs._Rivera_%28Wisconsin%29_February_2025_IMG_1267_%284%29.jpg/500px-Ramos_%28Purdue%29_vs._Rivera_%28Wisconsin%29_February_2025_IMG_1267_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: SecretName101 · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
