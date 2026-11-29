@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795920037838,
+ "generatedMs": 1795920637329,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1711,13 +1711,18 @@
      }
     },
     {
-     "a": "Clay Guida",
-     "b": "Lucas Valente",
+     "a": "Lucas Valente",
+     "b": "Clay Guida",
      "section": "Main card",
      "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Lucas Valente",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     },
+     "fb": {
       "name": "Clay Guida",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1732,10 +1737,11 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clay_Guida.png/500px-Clay_Guida.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: The original uploader was East718 at English Wikipedia. · CC BY-SA 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Lucas Valente",
-      "country": "Brazil",
-      "flag": "🇧🇷"
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
