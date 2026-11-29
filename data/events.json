@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795924237957,
+ "generatedMs": 1795924859440,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1568,6 +1568,12 @@
       "name": "Alexis Gomez",
       "country": "Mexico",
       "flag": "🇲🇽"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "1:47"
      }
     },
     {
@@ -3862,8 +3868,8 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": false,
    "earlyPrelimsEstimated": false,
+   "prelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
