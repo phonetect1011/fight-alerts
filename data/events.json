@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795922444151,
+ "generatedMs": 1795923048322,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1601,26 +1601,13 @@
      }
     },
     {
-     "a": "Sergio Pettis",
-     "b": "Cody Garbrandt",
+     "a": "Cody Garbrandt",
+     "b": "Sergio Pettis",
      "section": "Main card",
      "weight": "Lightweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Sergio Pettis",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Sergio_Pettis",
-      "record": "25-9-0",
-      "stats": {
-       "Age": "33",
-       "Height": "5 ft 6 in",
-       "Reach": "69 in",
-       "Team": "Roufusport"
-      }
-     },
-     "fb": {
       "name": "Cody Garbrandt",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1636,12 +1623,31 @@
       "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cody_Garbrandt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
      },
+     "fb": {
+      "name": "Sergio Pettis",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Sergio_Pettis",
+      "record": "25-9-0",
+      "stats": {
+       "Age": "33",
+       "Height": "5 ft 6 in",
+       "Reach": "69 in",
+       "Team": "Roufusport"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:28"
+     },
      "pred": {
-      "fav": "b",
-      "pctA": 20,
-      "pctB": 80,
-      "oddsA": 4.83,
-      "oddsB": 1.2,
+      "fav": "a",
+      "pctA": 80,
+      "pctB": 20,
+      "oddsA": 1.2,
+      "oddsB": 4.83,
       "tier": "Heavy favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -3634,10 +3640,10 @@
    "title": "UFC 335: Oliveira vs. Lopes",
    "url": "https://en.wikipedia.org/wiki/UFC_335",
    "date": "2026-12-12",
-   "startMs": 1797132600000,
+   "startMs": 1797127200000,
    "timeEstimated": false,
-   "prelimsMs": 1797125400000,
-   "earlyPrelimsMs": null,
+   "prelimsMs": 1797120000000,
+   "earlyPrelimsMs": 1797112800000,
    "bouts": [
     {
      "a": "Charles Oliveira",
@@ -3850,7 +3856,9 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": true
+   "earlyPrelimsEstimated": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "one-one-fight-night-50",
