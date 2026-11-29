@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795919446980,
+ "generatedMs": 1795920037838,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1604,7 +1604,7 @@
      "a": "Sergio Pettis",
      "b": "Cody Garbrandt",
      "section": "Main card",
-     "weight": "Featherweight",
+     "weight": "Lightweight",
      "title": false,
      "notes": "",
      "fa": {
@@ -1714,7 +1714,7 @@
      "a": "Clay Guida",
      "b": "Lucas Valente",
      "section": "Main card",
-     "weight": "Lightweight",
+     "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
@@ -1761,6 +1761,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/CesarAlvan.jpg/500px-CesarAlvan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "photoCredit": "Photo: Marco Alvan · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:32"
      }
     },
     {
