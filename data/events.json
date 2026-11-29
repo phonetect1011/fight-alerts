@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795923637498,
+ "generatedMs": 1795924237957,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1598,6 +1598,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sebastian_Rivera_2.JPG/500px-Sebastian_Rivera_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:50"
      }
     },
     {
@@ -3856,8 +3862,8 @@
     }
    ],
    "finished": false,
-   "earlyPrelimsEstimated": false,
    "prelimsEstimated": false,
+   "earlyPrelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
