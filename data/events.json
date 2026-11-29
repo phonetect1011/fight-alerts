@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795917038604,
+ "generatedMs": 1795917659736,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3713,29 +3713,6 @@
        "Reach": "70 in",
        "Team": "Murcielago MMA"
       }
-     }
-    },
-    {
-     "a": "Damian Pinas",
-     "b": "Baisangur Susurkaev",
-     "section": "Main card",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Damian Pinas",
-      "url": "https://en.wikipedia.org/wiki/Damian_Pinas",
-      "record": "11-1-0",
-      "stats": {
-       "Age": "24",
-       "Height": "6 ft 1 in",
-       "Reach": "79 in",
-       "Team": "Stay Thai Fit"
-      }
-     },
-     "fb": {
-      "name": "Baisangur Susurkaev",
-      "record": "12-0-0"
      }
     },
     {

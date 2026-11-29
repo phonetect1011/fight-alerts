@@ -1,4 +1,4 @@
-ESPN records: filled 54, still missing 34
+ESPN records: filled 53, still missing 34
 
   + Alessandro Costa: 17-6-0  (UFC Fight Night: Procházka vs. Stirling)
   + Tahir Abdullayev: 21-3-0  (UFC Fight Night: Procházka vs. Stirling)
@@ -41,7 +41,6 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   - Ayoub Grimes: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Zamzam Al Hammadi: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Lilia Osmani: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
-  + Baisangur Susurkaev: 12-0-0  (UFC 335: Oliveira vs. Lopes)
   + Ethyn Ewing: 10-2-0  (UFC 335: Oliveira vs. Lopes)
   + Michelle Montague: 8-0-0  (UFC 335: Oliveira vs. Lopes)
   + Quentin Pasley: 4-0-0  (UFC 335: Oliveira vs. Lopes)
