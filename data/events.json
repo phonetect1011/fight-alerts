@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795917659736,
+ "generatedMs": 1795918237799,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1711,6 +1711,34 @@
      }
     },
     {
+     "a": "Clay Guida",
+     "b": "Lucas Valente",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Clay Guida",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Clay_Guida",
+      "record": "38-25-0",
+      "stats": {
+       "Age": "44",
+       "Height": "5 ft 7 in",
+       "Reach": "70 in",
+       "Team": "Team Alpha Male"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clay_Guida.png/500px-Clay_Guida.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The original uploader was East718 at English Wikipedia. · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Lucas Valente",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     }
+    },
+    {
      "a": "Michael Caliendo",
      "b": "Cesar Alvan",
      "section": "Main card",
@@ -1762,6 +1790,12 @@
       "stats": {
        "Age": "27"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1792,6 +1826,12 @@
        "Reach": "65 in",
        "Team": "Team Elevation"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1811,6 +1851,12 @@
       "name": "Conor Beebe",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "0:49"
      }
     },
     {
@@ -1837,34 +1883,12 @@
       "name": "Jacob Schultz",
       "country": "United States",
       "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Clay Guida",
-     "b": "Lucas Valente",
-     "section": "Main card",
-     "weight": "Lightweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Clay Guida",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Clay_Guida",
-      "record": "38-25-0",
-      "stats": {
-       "Age": "44",
-       "Height": "5 ft 7 in",
-       "Reach": "70 in",
-       "Team": "Team Alpha Male"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clay_Guida.png/500px-Clay_Guida.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The original uploader was East718 at English Wikipedia. · CC BY-SA 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Lucas Valente",
-      "country": "Brazil",
-      "flag": "🇧🇷"
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     }
    ],
