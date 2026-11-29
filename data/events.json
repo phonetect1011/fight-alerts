@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795920637329,
+ "generatedMs": 1795921252991,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1679,13 +1679,25 @@
      }
     },
     {
-     "a": "Chance Marsteller",
-     "b": "Akhmed Usmanov",
+     "a": "Akhmed Usmanov",
+     "b": "Chance Marsteller",
      "section": "Main card",
      "weight": "Cruiserweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Akhmed Usmanov",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Akhmed_Usmanov",
+      "stats": {
+       "Age": "30",
+       "Height": "174 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Akhmed_Usmanov%2C_October_2020.jpg/500px-Akhmed_Usmanov%2C_October_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: МССУОР №1 · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
       "name": "Chance Marsteller",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1697,17 +1709,11 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/ChanceMarsteller.jpg/500px-ChanceMarsteller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Akhmed Usmanov",
-      "country": "Russia",
-      "flag": "🇷🇺",
-      "url": "https://en.wikipedia.org/wiki/Akhmed_Usmanov",
-      "stats": {
-       "Age": "30",
-       "Height": "174 cm"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Akhmed_Usmanov%2C_October_2020.jpg/500px-Akhmed_Usmanov%2C_October_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: МССУОР №1 · CC BY 3.0 (Wikimedia Commons)"
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
