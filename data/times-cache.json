@@ -1,27 +1,4 @@
 {
- "2026-11-27": {
-  "checked": 1795825868501,
-  "events": [
-   {
-    "strEvent": "Collision #172 Thanksgiving",
-    "strLeague": "AEW",
-    "strTimeLocal": "18:00:00",
-    "strTimestamp": "2026-11-27T01:00:00"
-   },
-   {
-    "strEvent": "SmackDown #1423",
-    "strLeague": "WWE",
-    "strTimeLocal": "20:00:00",
-    "strTimestamp": "2026-11-27T01:00:00"
-   },
-   {
-    "strEvent": "Cage Warriors 214 Unplugged",
-    "strLeague": "Cage Warriors",
-    "strTimeLocal": null,
-    "strTimestamp": "2026-11-27T00:00:00"
-   }
-  ]
- },
  "2026-11-28": {
   "checked": 1795962673492,
   "events": [
@@ -288,6 +265,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1795991466209
+  "checked": 1795998667337
  }
 }

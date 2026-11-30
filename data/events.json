@@ -1,5 +1,5 @@
 {
- "generatedMs": 1795991447307,
+ "generatedMs": 1795998648515,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3978,7 +3978,7 @@
       "url": "https://en.wikipedia.org/wiki/Vinicius_Oliveira",
       "record": "24-4-0",
       "stats": {
-       "Age": "30",
+       "Age": "31",
        "Height": "5 ft 9 in",
        "Team": "Sombra Team MMA"
       },
@@ -4007,7 +4007,8 @@
       "photoCredit": "Photo: 3d U.S. Infantry Regiment \"The Old Guard\" · Public domain (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Daniil Donchenko"
+      "name": "Daniil Donchenko",
+      "record": "16-2-0"
      }
     },
     {
@@ -4029,7 +4030,8 @@
       }
      },
      "fb": {
-      "name": "Eric McConico"
+      "name": "Eric McConico",
+      "record": "11-5-1"
      }
     },
     {
@@ -4040,10 +4042,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Yadier del Valle"
+      "name": "Yadier del Valle",
+      "record": "11-1-0"
      },
      "fb": {
-      "name": "Ezra Elliott"
+      "name": "Ezra Elliott",
+      "record": "8-0-0"
      }
     },
     {
@@ -4054,10 +4058,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Trent Miller"
+      "name": "Trent Miller",
+      "record": "10-3-0"
      },
      "fb": {
-      "name": "Nick Klein"
+      "name": "Nick Klein",
+      "record": "6-4-0"
      }
     },
     {
@@ -4068,10 +4074,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ramon Taveras"
+      "name": "Ramon Taveras",
+      "record": "10-4-0"
      },
      "fb": {
-      "name": "Roman Puga"
+      "name": "Roman Puga",
+      "record": "6-1-0"
      }
     },
     {
@@ -4094,7 +4102,8 @@
       }
      },
      "fb": {
-      "name": "Ramiro Jiménez"
+      "name": "Ramiro Jiménez",
+      "record": "11-0-0"
      }
     },
     {
@@ -4105,10 +4114,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Anna Melisano"
+      "name": "Anna Melisano",
+      "record": "6-2-0"
      },
      "fb": {
-      "name": "Marina Spasić"
+      "name": "Marina Spasić",
+      "record": "7-2-0"
      }
     },
     {
@@ -4119,10 +4130,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ty Miller"
+      "name": "Ty Miller",
+      "record": "8-0-0"
      },
      "fb": {
-      "name": "Christopher Alvidrez"
+      "name": "Christopher Alvidrez",
+      "record": "7-1-0"
      }
     },
     {
@@ -4143,7 +4156,8 @@
       }
      },
      "fb": {
-      "name": "Melissa Mullins"
+      "name": "Melissa Mullins",
+      "record": "7-3-0"
      }
     }
    ],
