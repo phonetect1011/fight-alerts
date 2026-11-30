@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796049053066,
+ "generatedMs": 1796056251540,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -19,7 +19,7 @@
   },
   "RAF": {
    "ok": true,
-   "events": 2,
+   "events": 3,
    "message": ""
   },
   "PFL": {
@@ -370,6 +370,490 @@
       "method": "Decision (unanimous)",
       "round": "3",
       "time": "3:00"
+     }
+    }
+   ],
+   "finished": true
+  },
+  {
+   "id": "raf-raf-15-cejudo-vs-song",
+   "promotion": "RAF",
+   "title": "RAF 15: Cejudo vs. Song",
+   "url": "https://en.wikipedia.org/wiki/RAF_15",
+   "date": "2026-11-28",
+   "startMs": 1795914000000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Henry Cejudo",
+     "b": "Song Yadong",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": true,
+     "notes": "For the RAF Lightweight Crossover Championship.",
+     "fa": {
+      "name": "Henry Cejudo",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Henry_Cejudo",
+      "record": "16-6-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 4 in",
+       "Reach": "64 in",
+       "Team": "Fight Ready"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Henry_Cejudo_%2854235464255%29_%28cropped%29.jpg/500px-Henry_Cejudo_%2854235464255%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Gage Skidmore from Surprise, AZ, United States of America · CC BY-SA 2.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Song Yadong",
+      "country": "China",
+      "flag": "🇨🇳",
+      "url": "https://en.wikipedia.org/wiki/Song_Yadong",
+      "record": "24-9-1",
+      "stats": {
+       "Age": "28",
+       "Height": "5 ft 8 in",
+       "Reach": "67 in",
+       "Team": "Team Alpha Male"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Song_Yadong_at_UFC_Macau.jpg/500px-Song_Yadong_at_UFC_Macau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Bandysputed · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "0:29"
+     }
+    },
+    {
+     "a": "Arman Tsarukyan",
+     "b": "Anthony Pettis",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": true,
+     "notes": "For the RAF Middleweight Crossover Championship.",
+     "fa": {
+      "name": "Arman Tsarukyan",
+      "country": "Armenia",
+      "flag": "🇦🇲",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Arman_Tsarukyan",
+      "nickname": "Batman",
+      "record": "24-3-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 7 in",
+       "Reach": "72.5 in",
+       "Team": "American Top Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Arman_Tsarukyan_2019.jpg/500px-Arman_Tsarukyan_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: inFocus media · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Anthony Pettis",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Pettis",
+      "nickname": "Showtime",
+      "record": "25-14-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 10 in",
+       "Reach": "72+1/2 in",
+       "Team": "Roufusport"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/USO_Spring_2016_Entertainment_Tour_%28cropped%29.jpg/500px-USO_Spring_2016_Entertainment_Tour_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Airman 1st Class Christopher R. Morales of Joint Base Elmend · Public domain (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Fall",
+      "round": "1",
+      "time": "0:45"
+     }
+    },
+    {
+     "a": "Kennedy Blades",
+     "b": "Alexis Gomez",
+     "section": "Main card",
+     "weight": "Women's Middleweight",
+     "title": true,
+     "notes": "For the RAF Women's Middleweight Championship.",
+     "fa": {
+      "name": "Kennedy Blades",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
+      "stats": {
+       "Age": "23",
+       "Height": "5 ft 11 in"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Alexis Gomez",
+      "country": "Mexico",
+      "flag": "🇲🇽"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "1:47"
+     }
+    },
+    {
+     "a": "Real Woods",
+     "b": "Sebastian Rivera",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": true,
+     "notes": "For the RAF Featherweight Championship.",
+     "fa": {
+      "name": "Real Woods",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Real_Woods",
+      "stats": {
+       "Age": "26",
+       "Height": "5 ft 7 in"
+      }
+     },
+     "fb": {
+      "name": "Sebastian Rivera",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "url": "https://en.wikipedia.org/wiki/Sebastian_Rivera",
+      "stats": {
+       "Age": "28"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sebastian_Rivera_2.JPG/500px-Sebastian_Rivera_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:50"
+     }
+    },
+    {
+     "a": "Cody Garbrandt",
+     "b": "Sergio Pettis",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cody Garbrandt",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Cody_Garbrandt",
+      "nickname": "No Love",
+      "record": "15-8-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 7 in",
+       "Reach": "65+1/2 in",
+       "Team": "Xtreme Couture"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cody_Garbrandt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Sergio Pettis",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Sergio_Pettis",
+      "record": "25-9-0",
+      "stats": {
+       "Age": "33",
+       "Height": "5 ft 6 in",
+       "Reach": "69 in",
+       "Team": "Roufusport"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:28"
+     }
+    },
+    {
+     "a": "Roman Bravo-Young",
+     "b": "Matt Ramos",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Roman Bravo-Young",
+      "country": "Mexico",
+      "flag": "🇲🇽",
+      "url": "https://en.wikipedia.org/wiki/Roman_Bravo-Young",
+      "nickname": "RBY",
+      "stats": {
+       "Age": "27"
+      }
+     },
+     "fb": {
+      "name": "Matt Ramos",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Matt_Ramos",
+      "stats": {
+       "Age": "25",
+       "Height": "5 ft 7 in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ramos_%28Purdue%29_vs._Rivera_%28Wisconsin%29_February_2025_IMG_1267_%284%29.jpg/500px-Ramos_%28Purdue%29_vs._Rivera_%28Wisconsin%29_February_2025_IMG_1267_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: SecretName101 · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Akhmed Usmanov",
+     "b": "Chance Marsteller",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Akhmed Usmanov",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Akhmed_Usmanov",
+      "stats": {
+       "Age": "30",
+       "Height": "174 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Akhmed_Usmanov%2C_October_2020.jpg/500px-Akhmed_Usmanov%2C_October_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: МССУОР №1 · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Chance Marsteller",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Chance_Marsteller",
+      "stats": {
+       "Age": "31",
+       "Team": "USA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/ChanceMarsteller.jpg/500px-ChanceMarsteller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Lucas Valente",
+     "b": "Clay Guida",
+     "section": "Main card",
+     "weight": "Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Lucas Valente",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     },
+     "fb": {
+      "name": "Clay Guida",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Clay_Guida",
+      "record": "38-25-0",
+      "stats": {
+       "Age": "44",
+       "Height": "5 ft 7 in",
+       "Reach": "70 in",
+       "Team": "Team Alpha Male"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Clay_Guida.png/500px-Clay_Guida.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The original uploader was East718 at English Wikipedia. · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Michael Caliendo",
+     "b": "Cesar Alvan",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": true,
+     "notes": "For the vacant RAF Welterweight Championship.",
+     "fa": {
+      "name": "Michael Caliendo",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Cesar Alvan",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "url": "https://en.wikipedia.org/wiki/Cesar_Alvan",
+      "stats": {
+       "Age": "24",
+       "Height": "5 ft 10 in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/CesarAlvan.jpg/500px-CesarAlvan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoCredit": "Photo: Marco Alvan · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "1:32"
+     }
+    },
+    {
+     "a": "Geno Petriashvili",
+     "b": "Yonger Bastida",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "RAF Heavyweight title eliminator.",
+     "fa": {
+      "name": "Geno Petriashvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Geno_Petriashvili",
+      "stats": {
+       "Age": "32",
+       "Height": "198 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Geno_Petriashvil_2021i.JPG/500px-Geno_Petriashvil_2021i.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Yonger Bastida",
+      "country": "Cuba",
+      "flag": "🇨🇺",
+      "url": "https://en.wikipedia.org/wiki/Yonger_Bastida",
+      "stats": {
+       "Age": "27"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Haley Augello",
+     "b": "Miranda Maverick",
+     "section": "Main card",
+     "weight": "Women's Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Haley Augello",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Haley_Augello",
+      "stats": {
+       "Age": "32"
+      }
+     },
+     "fb": {
+      "name": "Miranda Maverick",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Miranda_Maverick",
+      "record": "15-6-0",
+      "stats": {
+       "Age": "29",
+       "Height": "5 ft 3 in",
+       "Reach": "65 in",
+       "Team": "Team Elevation"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Cayden Henschel",
+     "b": "Conor Beebe",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": true,
+     "notes": "For the RAF Featherweight Crossover Championship.",
+     "fa": {
+      "name": "Cayden Henschel",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C"
+     },
+     "fb": {
+      "name": "Conor Beebe",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "0:49"
+     }
+    },
+    {
+     "a": "Danny Sabatello",
+     "b": "Jacob Schultz",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Danny Sabatello",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Danny_Sabatello",
+      "record": "19-4-1",
+      "stats": {
+       "Age": "33",
+       "Height": "5 ft 10 in",
+       "Reach": "72 in",
+       "Team": "American Top Team"
+      }
+     },
+     "fb": {
+      "name": "Jacob Schultz",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     }
    ],
@@ -1192,10 +1676,10 @@
       "pctA": 60,
       "pctB": 40,
       "oddsA": 1.6,
-      "oddsB": 2.37,
+      "oddsB": 2.38,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1236,7 +1720,7 @@
       "oddsB": 2.42,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1265,11 +1749,11 @@
       "fav": "b",
       "pctA": 39,
       "pctB": 61,
-      "oddsA": 2.47,
+      "oddsA": 2.48,
       "oddsB": 1.55,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1303,7 +1787,7 @@
       "oddsB": 1.31,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1333,11 +1817,11 @@
       "fav": "a",
       "pctA": 62,
       "pctB": 38,
-      "oddsA": 1.55,
-      "oddsB": 2.48,
+      "oddsA": 1.54,
+      "oddsB": 2.49,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1360,11 +1844,11 @@
       "fav": "a",
       "pctA": 55,
       "pctB": 45,
-      "oddsA": 1.72,
-      "oddsB": 2.12,
+      "oddsA": 1.73,
+      "oddsB": 2.1,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1395,10 +1879,10 @@
       "pctA": 45,
       "pctB": 55,
       "oddsA": 2.15,
-      "oddsB": 1.71,
+      "oddsB": 1.73,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1421,11 +1905,11 @@
       "fav": "a",
       "pctA": 55,
       "pctB": 45,
-      "oddsA": 1.75,
-      "oddsB": 2.1,
+      "oddsA": 1.74,
+      "oddsB": 2.13,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1469,13 +1953,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
+      "pctA": 56,
+      "pctB": 44,
       "oddsA": 1.71,
       "oddsB": 2.14,
-      "tier": "Pick'em",
+      "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1498,7 +1982,7 @@
       "fav": "b",
       "pctA": 45,
       "pctB": 55,
-      "oddsA": 2.11,
+      "oddsA": 2.1,
       "oddsB": 1.73,
       "tier": "Pick'em",
       "why": "",
@@ -2109,7 +2593,7 @@
       "oddsB": 2.24,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2151,11 +2635,11 @@
       "fav": "b",
       "pctA": 37,
       "pctB": 63,
-      "oddsA": 2.6,
+      "oddsA": 2.59,
       "oddsB": 1.5,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2666,13 +3150,22 @@
      }
     },
     {
-     "a": "Abdulrashid Sadulaev",
-     "b": "Trent Hidlay",
+     "a": "Trent Hidlay",
+     "b": "Abdulrashid Sadulaev",
      "section": "Main card",
      "weight": "Light Heavyweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Trent Hidlay",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Trent_Hidlay",
+      "stats": {
+       "Age": "27"
+      }
+     },
+     "fb": {
       "name": "Abdulrashid Sadulaev",
       "country": "Russia",
       "flag": "🇷🇺",
@@ -2684,15 +3177,6 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Abdulrashid_Sadulaev_2021.jpg/500px-Abdulrashid_Sadulaev_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Unknown (RIA Novosti) · CC BY 4.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Trent Hidlay",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Trent_Hidlay",
-      "stats": {
-       "Age": "27"
-      }
      }
     },
     {
@@ -2762,6 +3246,39 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shamil_Mamedov.jpg/500px-Shamil_Mamedov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Magomedmix91 · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Wyatt Hendrickson",
+     "b": "Geno Petriashvili",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": true,
+     "notes": "For the RAF Heavyweight Championship.",
+     "fa": {
+      "name": "Wyatt Hendrickson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Wyatt_Hendrickson",
+      "stats": {
+       "Age": "25",
+       "Height": "6ft 2in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wyatt_Hendrickson_2024_%28cropped%29.jpg/500px-Wyatt_Hendrickson_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Trevor Cokley · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Geno Petriashvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Geno_Petriashvili",
+      "stats": {
+       "Age": "32",
+       "Height": "198 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Geno_Petriashvil_2021i.JPG/500px-Geno_Petriashvil_2021i.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
      }
     },
     {
@@ -3728,11 +4245,11 @@
       "fav": "a",
       "pctA": 53,
       "pctB": 47,
-      "oddsA": 1.82,
+      "oddsA": 1.81,
       "oddsB": 2.0,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3773,10 +4290,10 @@
       "pctA": 60,
       "pctB": 40,
       "oddsA": 1.58,
-      "oddsB": 2.39,
+      "oddsB": 2.4,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4011,7 +4528,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4049,13 +4566,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.2,
-      "oddsB": 1.67,
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.19,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 6 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4229,6 +4746,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796034827014,
- "oddsCreditsLeft": "334"
+ "oddsUpdatedMs": 1796056270043,
+ "oddsCreditsLeft": "332"
 }
