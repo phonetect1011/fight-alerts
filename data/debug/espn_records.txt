@@ -1,12 +1,5 @@
-ESPN records: filled 67, still missing 20
+ESPN records: filled 60, still missing 20
 
-  + Alessandro Costa: 17-6-0  (UFC Fight Night: Procházka vs. Stirling)
-  + Tahir Abdullayev: 21-3-0  (UFC Fight Night: Procházka vs. Stirling)
-  + Dom Mar Fan: 10-3-0  (UFC Fight Night: Procházka vs. Stirling)
-  + Diyar Nurgozhay: 13-2-0  (UFC Fight Night: Procházka vs. Stirling)
-  + Alik Lorenz: 8-3-0  (UFC Fight Night: Procházka vs. Stirling)
-  + John Mitchell: 12-3-0  (UFC Fight Night: Procházka vs. Stirling)
-  + Shoaib Yousaf: 14-4-0  (UFC Fight Night: Procházka vs. Stirling)
   + Levan Chokheli: 15-3-0  (UFC Fight Night: Adesanya vs. Magomedov)
   + Mairon Santos: 18-1-0  (UFC Fight Night: Adesanya vs. Magomedov)
   + Magomed Tuchalov: 7-0-0  (UFC Fight Night: Adesanya vs. Magomedov)
