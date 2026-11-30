@@ -23,7 +23,7 @@
   ]
  },
  "2026-12-02": {
-  "checked": 1795962673492,
+  "checked": 1796013070367,
   "events": [
    {
     "strEvent": "ONE Samurai 6",
@@ -40,7 +40,7 @@
   ]
  },
  "2026-12-04": {
-  "checked": 1795962673492,
+  "checked": 1796013070367,
   "events": [
    {
     "strEvent": "SmackDown #1424",
@@ -63,7 +63,7 @@
   ]
  },
  "2026-12-05": {
-  "checked": 1795962673492,
+  "checked": 1796013070367,
   "events": [
    {
     "strEvent": "Contenders",
@@ -265,6 +265,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796005872782
+  "checked": 1796013070367
  }
 }

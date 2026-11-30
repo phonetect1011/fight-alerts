@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796005854065,
+ "generatedMs": 1796013051179,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1969,7 +1969,7 @@
       "oddsB": 2.42,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1998,42 +1998,12 @@
       "fav": "b",
       "pctA": 39,
       "pctB": 61,
-      "oddsA": 2.46,
+      "oddsA": 2.47,
       "oddsB": 1.55,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
-     }
-    },
-    {
-     "a": "Serghei Spivac",
-     "b": "Mário Pinto",
-     "section": "Main card",
-     "weight": "Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Serghei Spivac",
-      "url": "https://en.wikipedia.org/wiki/Serghei_Spivac",
-      "record": "18-7-0",
-      "stats": {
-       "Age": "31",
-       "Height": "6 ft 3 in",
-       "Team": "MIR Production"
-      }
-     },
-     "fb": {
-      "name": "Mário Pinto",
-      "url": "https://en.wikipedia.org/wiki/Mario_Pinto",
-      "record": "13-0-0",
-      "stats": {
-       "Age": "28",
-       "Height": "6 ft 5 in",
-       "Team": "Fightzone London"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mario_Pinto_Interview.png/500px-Mario_Pinto_Interview.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Laurencedotcomputer · CC0 (Wikimedia Commons)"
      }
     },
     {
@@ -2062,11 +2032,11 @@
       "fav": "b",
       "pctA": 28,
       "pctB": 72,
-      "oddsA": 3.35,
-      "oddsB": 1.32,
+      "oddsA": 3.45,
+      "oddsB": 1.31,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2097,10 +2067,10 @@
       "pctA": 61,
       "pctB": 39,
       "oddsA": 1.55,
-      "oddsB": 2.47,
+      "oddsB": 2.46,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2121,13 +2091,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 56,
-      "pctB": 44,
-      "oddsA": 1.7,
-      "oddsB": 2.15,
-      "tier": "Slight favourite",
+      "pctA": 53,
+      "pctB": 47,
+      "oddsA": 1.71,
+      "oddsB": 2.1,
+      "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2155,13 +2125,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
+      "pctA": 46,
+      "pctB": 54,
       "oddsA": 2.15,
-      "oddsB": 1.71,
-      "tier": "Slight favourite",
+      "oddsB": 1.7,
+      "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2182,13 +2152,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
+      "pctA": 55,
+      "pctB": 45,
       "oddsA": 1.75,
       "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2238,7 +2208,7 @@
       "oddsB": 2.15,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2265,7 +2235,7 @@
       "oddsB": 1.73,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4434,8 +4404,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 61,
-      "pctB": 39,
+      "pctA": 60,
+      "pctB": 40,
       "oddsA": 1.58,
       "oddsB": 2.39,
       "tier": "Slight favourite",
@@ -4893,6 +4863,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1795991466065,
- "oddsCreditsLeft": "338"
+ "oddsUpdatedMs": 1796013070198,
+ "oddsCreditsLeft": "336"
 }
