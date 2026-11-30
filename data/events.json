@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796020253673,
+ "generatedMs": 1796027455375,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -606,52 +606,165 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Gingsanglek Tor.Laksong",
-     "b": "Petmuangsri Torfunfarm",
+     "a": "Petsangwan Sor.Samarngarment",
+     "b": "Jomhod Por.Amornlada",
      "section": "ONE Friday Fights 181",
-     "weight": "Flyweight Muay Thai",
+     "weight": "Strawweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
-      "name": "Gingsanglek Tor.Laksong",
+      "name": "Petsangwan Sor.Samarngarment",
       "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Gingsanglek_Tor.Laksong",
-      "stats": {
-       "Age": "26",
-       "Height": "168cm",
-       "Team": "Phor.Pinnapat Gym"
-      }
+      "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Petmuangsri Torfunfarm",
+      "name": "Jomhod Por.Amornlada",
       "country": "Thailand",
       "flag": "🇹🇭"
      }
     },
     {
-     "a": "Songchainoi Kiatsongrit",
-     "b": "Rifdean Masdor",
-     "section": "The Inner Circle 41",
-     "weight": "Atomweight Muay Thai",
+     "a": "Kumanthong Jitmuangnon",
+     "b": "Berkbarn Lookmuangpet",
+     "section": "ONE Friday Fights 181",
+     "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Songchainoi Kiatsongrit",
+      "name": "Kumanthong Jitmuangnon",
       "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Songchainoi_Kiatsongrit",
-      "record": "60-21-0",
-      "stats": {
-       "Age": "26",
-       "Height": "156cm",
-       "Team": "Kiatsongrit"
-      }
+      "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Rifdean Masdor",
-      "country": "Malaysia",
-      "flag": "🇲🇾"
+      "name": "Berkbarn Lookmuangpet",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    },
+    {
+     "a": "Kompikart Sor.Tawanrung",
+     "b": "Marley Zwanenberg",
+     "section": "ONE Friday Fights 181",
+     "weight": "Lightweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Kompikart Sor.Tawanrung",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Marley Zwanenberg",
+      "country": "Netherlands",
+      "flag": "🇳🇱"
+     }
+    },
+    {
+     "a": "Nongbeer Sor.Sakkasem",
+     "b": "Turar Duisekhan",
+     "section": "ONE Friday Fights 181",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nongbeer Sor.Sakkasem",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Turar Duisekhan",
+      "country": "Kazakhstan",
+      "flag": "🇰🇿"
+     }
+    },
+    {
+     "a": "Oliver Axelsson",
+     "b": "Eduard Khubezhov",
+     "section": "ONE Friday Fights 181",
+     "weight": "Featherweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Oliver Axelsson",
+      "country": "Sweden",
+      "flag": "🇸🇪"
+     },
+     "fb": {
+      "name": "Eduard Khubezhov",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     }
+    },
+    {
+     "a": "Nuapayak Jitmuangnon",
+     "b": "Petsuphan Lookmuangpet",
+     "section": "ONE Friday Fights 181",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nuapayak Jitmuangnon",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Petsuphan Lookmuangpet",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    },
+    {
+     "a": "Oscar Marquez",
+     "b": "Julian Mayorga",
+     "section": "ONE Friday Fights 181",
+     "weight": "Featherweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Oscar Marquez",
+      "country": "Spain",
+      "flag": "🇪🇸"
+     },
+     "fb": {
+      "name": "Julian Mayorga",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Gabriel Pereira",
+     "b": "Yuya Shibata",
+     "section": "ONE Friday Fights 181",
+     "weight": "Featherweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Gabriel Pereira",
+      "country": "Venezuela",
+      "flag": "🇻🇪"
+     },
+     "fb": {
+      "name": "Yuya Shibata",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Walid Sakhraji",
+     "b": "Kosei Yoshida",
+     "section": "ONE Friday Fights 181",
+     "weight": "Bantamweight Kickboxing",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Walid Sakhraji",
+      "country": "Morocco",
+      "flag": "🇲🇦"
+     },
+     "fb": {
+      "name": "Kosei Yoshida",
+      "country": "Japan",
+      "flag": "🇯🇵"
      }
     },
     {
@@ -689,12 +802,36 @@
      }
     },
     {
+     "a": "Gingsanglek Tor.Laksong",
+     "b": "Petmuangsri Torfunfarm",
+     "section": "The Inner Circle 41",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Gingsanglek Tor.Laksong",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "url": "https://en.wikipedia.org/wiki/Gingsanglek_Tor.Laksong",
+      "stats": {
+       "Age": "26",
+       "Height": "168cm",
+       "Team": "Phor.Pinnapat Gym"
+      }
+     },
+     "fb": {
+      "name": "Petmuangsri Torfunfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    },
+    {
      "a": "Abdessamie Rhenimi",
      "b": "Yonis Anane",
      "section": "The Inner Circle 41",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Abdessamie Rhenimi",
       "country": "Morocco",
@@ -704,6 +841,42 @@
       "name": "Yonis Anane",
       "country": "France",
       "flag": "🇫🇷"
+     }
+    },
+    {
+     "a": "Cherry Duangjaiphor",
+     "b": "Ma Zhenzhao",
+     "section": "The Inner Circle 41",
+     "weight": "Strawweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cherry Duangjaiphor",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Ma Zhenzhao",
+      "country": "China",
+      "flag": "🇨🇳"
+     }
+    },
+    {
+     "a": "Ilyas Musaev",
+     "b": "Lauri Suomela",
+     "section": "The Inner Circle 41",
+     "weight": "Bantamweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Ilyas Musaev",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     },
+     "fb": {
+      "name": "Lauri Suomela",
+      "country": "Finland",
+      "flag": "🇫🇮"
      }
     }
    ],
@@ -1394,6 +1567,31 @@
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
+    {
+     "a": "Songchainoi Kiatsongrit",
+     "b": "Rifdean Masdor",
+     "section": "The Inner Circle 42",
+     "weight": "Atomweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Songchainoi Kiatsongrit",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "url": "https://en.wikipedia.org/wiki/Songchainoi_Kiatsongrit",
+      "record": "60-21-0",
+      "stats": {
+       "Age": "26",
+       "Height": "156cm",
+       "Team": "Kiatsongrit"
+      }
+     },
+     "fb": {
+      "name": "Rifdean Masdor",
+      "country": "Malaysia",
+      "flag": "🇲🇾"
+     }
+    },
     {
      "a": "Johan Ghazali",
      "b": "Johan Estupiñan",
