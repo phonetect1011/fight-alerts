@@ -1,27 +1,4 @@
 {
- "2026-11-28": {
-  "checked": 1795962673492,
-  "events": [
-   {
-    "strEvent": "X IWI",
-    "strLeague": "wXw",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-11-28T00:00:00"
-   },
-   {
-    "strEvent": "Survivor Series WarGames",
-    "strLeague": "WWE",
-    "strTimeLocal": "17:00:00",
-    "strTimestamp": "2026-11-28T23:00:00"
-   },
-   {
-    "strEvent": "Agit Kabayel vs Nelson Hysa",
-    "strLeague": "Boxing",
-    "strTimeLocal": "19:00:00",
-    "strTimestamp": "2026-11-28T18:00:00"
-   }
-  ]
- },
  "2026-12-02": {
   "checked": 1796063477743,
   "events": [
@@ -265,6 +242,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796077870653
+  "checked": 1796085076108
  }
 }

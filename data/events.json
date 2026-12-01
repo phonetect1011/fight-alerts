@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796077850998,
+ "generatedMs": 1796085056935,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1725,6 +1725,33 @@
      }
     },
     {
+     "a": "Luke Riley",
+     "b": "Gabriel Santos",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Luke Riley",
+      "record": "14-0-0"
+     },
+     "fb": {
+      "name": "Gabriel Santos",
+      "record": "12-2-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 55,
+      "pctB": 45,
+      "oddsA": 1.73,
+      "oddsB": 2.1,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 13 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
      "a": "Levan Chokheli",
      "b": "Islam Dulatov",
      "section": "Main card",
@@ -1826,67 +1853,6 @@
      }
     },
     {
-     "a": "Luke Riley",
-     "b": "Gabriel Santos",
-     "section": "Prelims",
-     "weight": "Featherweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Luke Riley",
-      "record": "14-0-0"
-     },
-     "fb": {
-      "name": "Gabriel Santos",
-      "record": "12-2-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 55,
-      "pctB": 45,
-      "oddsA": 1.73,
-      "oddsB": 2.1,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 13 bookmakers",
-      "source": "Bookmaker odds"
-     }
-    },
-    {
-     "a": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
-     "section": "Prelims",
-     "weight": "Flyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Bruno Gustavo da Silva",
-      "url": "https://en.wikipedia.org/wiki/Bruno_Gustavo_da_Silva",
-      "record": "15-9-2",
-      "stats": {
-       "Age": "36",
-       "Height": "5 ft 4 in",
-       "Reach": "65 in",
-       "Team": "American Top Team"
-      }
-     },
-     "fb": {
-      "name": "Jafel Filho",
-      "record": "17-5-0"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 45,
-      "pctB": 55,
-      "oddsA": 2.15,
-      "oddsB": 1.73,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 14 bookmakers",
-      "source": "Bookmaker odds"
-     }
-    },
-    {
      "a": "Uran Satybaldiev",
      "b": "Ivan Gnizditskiy",
      "section": "Prelims",
@@ -1910,83 +1876,6 @@
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 14 bookmakers",
-      "source": "Bookmaker odds"
-     }
-    },
-    {
-     "a": "Marco Tulio",
-     "b": "Park Jun-yong",
-     "section": "Prelims",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Marco Tulio",
-      "record": "14-3-0"
-     },
-     "fb": {
-      "name": "Park Jun-yong",
-      "url": "https://en.wikipedia.org/wiki/Jun_Yong_Park",
-      "record": "19-7-0",
-      "stats": {
-       "Age": "35",
-       "Height": "6 ft 0 in",
-       "Reach": "73 in",
-       "Team": "Korean Top Team"
-      }
-     }
-    },
-    {
-     "a": "Pavel Andrusca",
-     "b": "Mehemmedeli Osmanli",
-     "section": "Prelims",
-     "weight": "Bantamweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Pavel Andrusca",
-      "record": "9-0-0"
-     },
-     "fb": {
-      "name": "Mehemmedeli Osmanli",
-      "record": "13-2-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 56,
-      "pctB": 44,
-      "oddsA": 1.71,
-      "oddsB": 2.14,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 13 bookmakers",
-      "source": "Bookmaker odds"
-     }
-    },
-    {
-     "a": "Modestino Rodrigues",
-     "b": "Matthieu Letho Duclos",
-     "section": "Prelims",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Modestino Rodrigues",
-      "record": "8-1-0"
-     },
-     "fb": {
-      "name": "Matthieu Letho Duclos",
-      "record": "11-3-0"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 45,
-      "pctB": 55,
-      "oddsA": 2.1,
-      "oddsB": 1.73,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2034,6 +1923,140 @@
      "fb": {
       "name": "Elves Brener",
       "record": "17-6-0"
+     }
+    },
+    {
+     "a": "Modestino Rodrigues",
+     "b": "Matthieu Letho Duclos",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Modestino Rodrigues",
+      "record": "8-1-0"
+     },
+     "fb": {
+      "name": "Matthieu Letho Duclos",
+      "record": "11-3-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 45,
+      "pctB": 55,
+      "oddsA": 2.1,
+      "oddsB": 1.73,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 10 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Bruno Gustavo da Silva",
+     "b": "Jafel Filho",
+     "section": "Prelims",
+     "weight": "Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Bruno Gustavo da Silva",
+      "url": "https://en.wikipedia.org/wiki/Bruno_Gustavo_da_Silva",
+      "record": "15-9-2",
+      "stats": {
+       "Age": "36",
+       "Height": "5 ft 4 in",
+       "Reach": "65 in",
+       "Team": "American Top Team"
+      }
+     },
+     "fb": {
+      "name": "Jafel Filho",
+      "record": "17-5-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 45,
+      "pctB": 55,
+      "oddsA": 2.15,
+      "oddsB": 1.73,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 14 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Pavel Andrusca",
+     "b": "Mehemmedeli Osmanli",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Pavel Andrusca",
+      "record": "9-0-0"
+     },
+     "fb": {
+      "name": "Mehemmedeli Osmanli",
+      "record": "13-2-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 56,
+      "pctB": 44,
+      "oddsA": 1.71,
+      "oddsB": 2.14,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 13 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Marco Tulio",
+     "b": "Park Jun-yong",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Marco Tulio",
+      "record": "14-3-0"
+     },
+     "fb": {
+      "name": "Park Jun-yong",
+      "url": "https://en.wikipedia.org/wiki/Jun_Yong_Park",
+      "record": "19-7-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 0 in",
+       "Reach": "73 in",
+       "Team": "Korean Top Team"
+      }
+     }
+    },
+    {
+     "a": "Anvarbek Daniyalbekov",
+     "b": "Robert Bryczek",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Anvarbek Daniyalbekov",
+      "record": "8-0-0"
+     },
+     "fb": {
+      "name": "Robert Bryczek",
+      "url": "https://en.wikipedia.org/wiki/Robert_Bryczek",
+      "record": "18-8-0",
+      "stats": {
+       "Age": "36",
+       "Height": "6 ft 0 in",
+       "Reach": "75 in",
+       "Team": "Veto Team Bielsko-Biała"
+      }
      }
     }
    ],
