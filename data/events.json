@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796135456402,
+ "generatedMs": 1796142656031,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1676,7 +1676,7 @@
       "pctA": 60,
       "pctB": 40,
       "oddsA": 1.6,
-      "oddsB": 2.38,
+      "oddsB": 2.37,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -1714,8 +1714,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 61,
-      "pctB": 39,
+      "pctA": 60,
+      "pctB": 40,
       "oddsA": 1.57,
       "oddsB": 2.42,
       "tier": "Slight favourite",
@@ -1743,7 +1743,7 @@
       "fav": "a",
       "pctA": 55,
       "pctB": 45,
-      "oddsA": 1.73,
+      "oddsA": 1.75,
       "oddsB": 2.1,
       "tier": "Pick'em",
       "why": "",
@@ -1774,9 +1774,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 39,
-      "pctB": 61,
-      "oddsA": 2.41,
+      "pctA": 40,
+      "pctB": 60,
+      "oddsA": 2.39,
       "oddsB": 1.57,
       "tier": "Slight favourite",
       "why": "",
@@ -1808,9 +1808,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 28,
-      "pctB": 72,
-      "oddsA": 3.48,
+      "pctA": 27,
+      "pctB": 73,
+      "oddsA": 3.55,
       "oddsB": 1.31,
       "tier": "Clear favourite",
       "why": "",
@@ -1844,8 +1844,8 @@
       "fav": "a",
       "pctA": 62,
       "pctB": 38,
-      "oddsA": 1.55,
-      "oddsB": 2.48,
+      "oddsA": 1.54,
+      "oddsB": 2.5,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1869,8 +1869,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 56,
-      "pctB": 44,
+      "pctA": 57,
+      "pctB": 43,
       "oddsA": 1.68,
       "oddsB": 2.18,
       "tier": "Slight favourite",
@@ -1942,10 +1942,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 45,
-      "pctB": 55,
-      "oddsA": 2.1,
-      "oddsB": 1.73,
+      "pctA": 46,
+      "pctB": 54,
+      "oddsA": 2.08,
+      "oddsB": 1.75,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 10 bookmakers",
@@ -1978,8 +1978,8 @@
       "fav": "b",
       "pctA": 45,
       "pctB": 55,
-      "oddsA": 2.15,
-      "oddsB": 1.71,
+      "oddsA": 2.1,
+      "oddsB": 1.75,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -2003,11 +2003,11 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 56,
-      "pctB": 44,
-      "oddsA": 1.71,
+      "pctA": 55,
+      "pctB": 45,
+      "oddsA": 1.73,
       "oddsB": 2.14,
-      "tier": "Slight favourite",
+      "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
@@ -3781,7 +3781,7 @@
    "title": "UFC Fight Night: Bonfim vs. Brady",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Bonfim_vs._Brady",
    "date": "2027-01-23",
-   "startMs": 1800745200000,
+   "startMs": 1800752400000,
    "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
@@ -3824,10 +3824,10 @@
       "pctA": 58,
       "pctB": 42,
       "oddsA": 1.65,
-      "oddsB": 2.32,
+      "oddsB": 2.31,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 1 bookmaker",
+      "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4769,6 +4769,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796121070612,
- "oddsCreditsLeft": "496"
+ "oddsUpdatedMs": 1796142681425,
+ "oddsCreditsLeft": "494"
 }
