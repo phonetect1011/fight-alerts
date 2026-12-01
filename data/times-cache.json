@@ -1,6 +1,6 @@
 {
  "2026-12-02": {
-  "checked": 1796106677879,
+  "checked": 1796149939364,
   "events": [
    {
     "strEvent": "ONE Samurai 6",
@@ -13,18 +13,18 @@
     "strLeague": "NJPW",
     "strTimeLocal": "18:30:00",
     "strTimestamp": "2026-12-02T09:30:00"
+   },
+   {
+    "strEvent": "NXT #866",
+    "strLeague": "WWE",
+    "strTimeLocal": "20:00:00",
+    "strTimestamp": "2026-12-02T01:00:00"
    }
   ]
  },
  "2026-12-04": {
-  "checked": 1796106677879,
+  "checked": 1796149939364,
   "events": [
-   {
-    "strEvent": "SmackDown #1424",
-    "strLeague": "WWE",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-04T00:00:00"
-   },
    {
     "strEvent": "BKFC Fight Night Hershey Pague vs Richman",
     "strLeague": "BKFC",
@@ -36,11 +36,17 @@
     "strLeague": "NJPW",
     "strTimeLocal": "18:30:00",
     "strTimestamp": "2026-12-04T09:30:00"
+   },
+   {
+    "strEvent": "Final Battle",
+    "strLeague": "ROH",
+    "strTimeLocal": "",
+    "strTimestamp": "2026-12-04T00:00:00"
    }
   ]
  },
  "2026-12-05": {
-  "checked": 1796106677879,
+  "checked": 1796149939364,
   "events": [
    {
     "strEvent": "Contenders",
@@ -63,7 +69,7 @@
   ]
  },
  "2026-12-11": {
-  "checked": 1796106677879,
+  "checked": 1796149939364,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -86,7 +92,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796106677879,
+  "checked": 1796149939364,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -218,6 +224,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796142681584
+  "checked": 1796149939364
  }
 }
