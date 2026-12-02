@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796235644513,
+ "generatedMs": 1796242845803,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1626,9 +1626,9 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-fight-night-adesanya-vs-magomedov",
+   "id": "ufc-ufc-fight-night-adesanya-vs-kopylov",
    "promotion": "UFC",
-   "title": "UFC Fight Night: Adesanya vs. Magomedov",
+   "title": "UFC Fight Night: Adesanya vs. Kopylov",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
    "date": "2026-12-05",
    "startMs": 1796494500000,
@@ -1638,7 +1638,7 @@
    "bouts": [
     {
      "a": "Israel Adesanya",
-     "b": "Sharabutdin Magomedov",
+     "b": "Roman Kopylov",
      "section": "Main card",
      "weight": "Middleweight",
      "title": false,
@@ -1658,27 +1658,25 @@
       "photoCredit": "Photo: MMMAnytt · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Sharabutdin Magomedov",
-      "url": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov",
-      "record": "17-1-0",
+      "name": "Roman Kopylov",
+      "url": "https://en.wikipedia.org/wiki/Roman_Kopylov",
+      "record": "16-5-0",
       "stats": {
-       "Age": "32",
-       "Height": "6 ft 2 in",
-       "Reach": "73 in",
-       "Team": "GOR MMA"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sharabutdin_Magomedov_2024.png/500px-Sharabutdin_Magomedov_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Sexto Round · CC BY 3.0 (Wikimedia Commons)"
+       "Age": "35",
+       "Height": "6 ft 0 in",
+       "Reach": "75 in",
+       "Team": "Ratiborets"
+      }
      },
      "pred": {
       "fav": "a",
-      "pctA": 59,
-      "pctB": 41,
-      "oddsA": 1.61,
-      "oddsB": 2.32,
-      "tier": "Slight favourite",
+      "pctA": 55,
+      "pctB": 45,
+      "oddsA": 1.74,
+      "oddsB": 2.17,
+      "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
      }
     },
