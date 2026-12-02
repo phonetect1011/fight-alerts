@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796198458187,
+ "generatedMs": 1796199036598,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2818,8 +2818,8 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": false,
    "earlyPrelimsEstimated": false,
+   "prelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
