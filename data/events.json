@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796203241889,
+ "generatedMs": 1796203852391,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -988,13 +988,18 @@
      }
     },
     {
-     "a": "Misaki Morita",
-     "b": "Duangdawnoi Looksaikongdin",
+     "a": "Duangdawnoi Looksaikongdin",
+     "b": "Misaki Morita",
      "section": "Main card",
      "weight": "Women's Atomweight Kickboxing",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Duangdawnoi Looksaikongdin",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
       "name": "Misaki Morita",
       "country": "Japan",
       "flag": "🇯🇵",
@@ -1007,10 +1012,11 @@
        "Team": "Grappling Shoot Boxers Toyohashi"
       }
      },
-     "fb": {
-      "name": "Duangdawnoi Looksaikongdin",
-      "country": "Thailand",
-      "flag": "🇹🇭"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
