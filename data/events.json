@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796213441806,
+ "generatedMs": 1796214047477,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -871,13 +871,24 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Hiromi Wajima",
-     "b": "Mohammad Siasarani",
+     "a": "Mohammad Siasarani",
+     "b": "Hiromi Wajima",
      "section": "Main card",
      "weight": "Featherweight Kickboxing",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Mohammad Siasarani",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "url": "https://en.wikipedia.org/wiki/Mohammad_Siasarani",
+      "record": "29-14-0",
+      "stats": {
+       "Age": "24",
+       "Team": "Venum Training Camp"
+      }
+     },
+     "fb": {
       "name": "Hiromi Wajima",
       "country": "Japan",
       "flag": "🇯🇵",
@@ -889,16 +900,11 @@
        "Team": "Gesshinkai Team Samurai"
       }
      },
-     "fb": {
-      "name": "Mohammad Siasarani",
-      "country": "Iran",
-      "flag": "🇮🇷",
-      "url": "https://en.wikipedia.org/wiki/Mohammad_Siasarani",
-      "record": "29-14-0",
-      "stats": {
-       "Age": "24",
-       "Team": "Venum Training Camp"
-      }
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -924,6 +930,12 @@
       "name": "Shota Tezuka",
       "country": "Japan",
       "flag": "🇯🇵"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (3 knockdowns)",
+      "round": "2",
+      "time": "2:46"
      }
     },
     {
@@ -1062,7 +1074,7 @@
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "timeSource": "TheSportsDB"
   },
   {
@@ -2805,8 +2817,8 @@
     }
    ],
    "finished": false,
-   "earlyPrelimsEstimated": false,
    "prelimsEstimated": false,
+   "earlyPrelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
