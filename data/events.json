@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796210440186,
+ "generatedMs": 1796211052649,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -913,7 +913,7 @@
       "country": "Japan",
       "flag": "🇯🇵",
       "url": "https://en.wikipedia.org/wiki/Taiju_Shiratori",
-      "record": "32-14-1",
+      "record": "33-14-1",
       "stats": {
        "Age": "30",
        "Height": "180cm",
@@ -2805,8 +2805,8 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": false,
    "earlyPrelimsEstimated": false,
+   "prelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
