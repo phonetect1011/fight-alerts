@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796207455632,
+ "generatedMs": 1796208041895,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -967,6 +967,12 @@
       "name": "Fabio Henrique",
       "country": "Brazil",
       "flag": "🇧🇷"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (scottish twister)",
+      "round": "3",
+      "time": ""
      }
     },
     {
