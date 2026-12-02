@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796178648274,
+ "generatedMs": 1796185857232,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1676,10 +1676,10 @@
       "pctA": 60,
       "pctB": 40,
       "oddsA": 1.6,
-      "oddsB": 2.35,
+      "oddsB": 2.37,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1717,10 +1717,10 @@
       "pctA": 61,
       "pctB": 39,
       "oddsA": 1.57,
-      "oddsB": 2.43,
+      "oddsB": 2.4,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1744,10 +1744,10 @@
       "pctA": 54,
       "pctB": 46,
       "oddsA": 1.75,
-      "oddsB": 2.1,
+      "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1780,7 +1780,7 @@
       "oddsB": 1.6,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1810,11 +1810,11 @@
       "fav": "b",
       "pctA": 27,
       "pctB": 73,
-      "oddsA": 3.5,
-      "oddsB": 1.31,
+      "oddsA": 3.55,
+      "oddsB": 1.3,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1842,10 +1842,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 62,
-      "pctB": 38,
-      "oddsA": 1.54,
-      "oddsB": 2.49,
+      "pctA": 61,
+      "pctB": 39,
+      "oddsA": 1.56,
+      "oddsB": 2.45,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -1869,13 +1869,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
-      "oddsA": 1.68,
-      "oddsB": 2.2,
+      "pctA": 56,
+      "pctB": 44,
+      "oddsA": 1.69,
+      "oddsB": 2.18,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1976,9 +1976,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 47,
-      "pctB": 53,
-      "oddsA": 2.09,
+      "pctA": 45,
+      "pctB": 55,
+      "oddsA": 2.1,
       "oddsB": 1.75,
       "tier": "Pick'em",
       "why": "",
@@ -2057,6 +2057,17 @@
        "Reach": "75 in",
        "Team": "Veto Team Bielsko-Biała"
       }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 67,
+      "pctB": 33,
+      "oddsA": 1.43,
+      "oddsB": 2.9,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 6 bookmakers",
+      "source": "Bookmaker odds"
      }
     }
    ],
@@ -2656,13 +2667,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 37,
-      "pctB": 63,
+      "pctA": 36,
+      "pctB": 64,
       "oddsA": 2.6,
       "oddsB": 1.5,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2696,6 +2707,17 @@
        "Reach": "70 in",
        "Team": "Murcielago MMA"
       }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 64,
+      "pctB": 36,
+      "oddsA": 1.5,
+      "oddsB": 2.69,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2719,6 +2741,17 @@
      "fb": {
       "name": "Ethyn Ewing",
       "record": "10-2-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 29,
+      "pctB": 71,
+      "oddsA": 3.28,
+      "oddsB": 1.36,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -4769,6 +4802,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796164281625,
- "oddsCreditsLeft": "492"
+ "oddsUpdatedMs": 1796185878071,
+ "oddsCreditsLeft": "490"
 }
