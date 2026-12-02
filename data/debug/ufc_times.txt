@@ -1,3 +1,2 @@
-UFC.com events list: HTTP 200, 16 events found
   no UFC.com match for UFC Fight Night: Adesanya vs. Magomedov
   UFC 335: Oliveira vs. Lopes <- Oliveira vs Lopes: early Sat 12 Dec 22:00 UTC, main Sun 13 Dec 02:00 UTC, prelims Sun 13 Dec 00:00 UTC
