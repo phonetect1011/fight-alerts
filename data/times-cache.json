@@ -209,12 +209,28 @@
    },
    {
     "times": {
-     "early": 1792850400000,
      "main": 1793491200000,
      "prelims": 1793480400000
     },
     "title": "Moicano vs Nolan",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-31-2026"
+   },
+   {
+    "times": {
+     "early": 1792850400000,
+     "main": 1792864800000,
+     "prelims": 1792857600000
+    },
+    "title": "Volkanovski vs Evloev",
+    "url": "https://www.ufc.com/event/ufc-333"
+   },
+   {
+    "times": {
+     "main": 1792281600000,
+     "prelims": 1792270800000
+    },
+    "title": "Buckley vs Malott",
+    "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    },
    {
     "times": {
@@ -232,6 +248,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796171472665
+  "checked": 1796178666287
  }
 }
