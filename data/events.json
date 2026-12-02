@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796228452005,
+ "generatedMs": 1796235644513,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1631,9 +1631,9 @@
    "title": "UFC Fight Night: Adesanya vs. Magomedov",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
    "date": "2026-12-05",
-   "startMs": 1796482800000,
+   "startMs": 1796494500000,
    "timeEstimated": false,
-   "prelimsMs": 1796472000000,
+   "prelimsMs": 1796483700000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -1672,13 +1672,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.6,
-      "oddsB": 2.38,
+      "pctA": 59,
+      "pctB": 41,
+      "oddsA": 1.61,
+      "oddsB": 2.32,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1713,10 +1713,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.57,
-      "oddsB": 2.4,
+      "pctA": 61,
+      "pctB": 39,
+      "oddsA": 1.56,
+      "oddsB": 2.43,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1742,8 +1742,8 @@
       "fav": "a",
       "pctA": 54,
       "pctB": 46,
-      "oddsA": 1.75,
-      "oddsB": 2.1,
+      "oddsA": 1.77,
+      "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1868,8 +1868,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 56,
-      "pctB": 44,
+      "pctA": 57,
+      "pctB": 43,
       "oddsA": 1.69,
       "oddsB": 2.19,
       "tier": "Slight favourite",
@@ -1943,8 +1943,8 @@
       "fav": "b",
       "pctA": 46,
       "pctB": 54,
-      "oddsA": 2.09,
-      "oddsB": 1.76,
+      "oddsA": 2.08,
+      "oddsB": 1.77,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 10 bookmakers",
@@ -2005,7 +2005,7 @@
       "pctA": 55,
       "pctB": 45,
       "oddsA": 1.74,
-      "oddsB": 2.14,
+      "oddsB": 2.12,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2061,11 +2061,11 @@
       "fav": "a",
       "pctA": 67,
       "pctB": 33,
-      "oddsA": 1.43,
-      "oddsB": 2.9,
+      "oddsA": 1.42,
+      "oddsB": 2.88,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     }
@@ -2712,10 +2712,10 @@
       "pctA": 64,
       "pctB": 36,
       "oddsA": 1.5,
-      "oddsB": 2.69,
+      "oddsB": 2.7,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 1 bookmaker",
+      "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2745,11 +2745,11 @@
       "fav": "b",
       "pctA": 29,
       "pctB": 71,
-      "oddsA": 3.28,
+      "oddsA": 3.26,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 1 bookmaker",
+      "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4801,6 +4801,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796207473284,
- "oddsCreditsLeft": "488"
+ "oddsUpdatedMs": 1796235664720,
+ "oddsCreditsLeft": "486"
 }
