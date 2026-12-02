@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796208652923,
+ "generatedMs": 1796209263845,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -949,6 +949,12 @@
       "name": "Thongpoon P.K.Saenchai",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "3",
+      "time": "1:28"
      }
     },
     {
@@ -972,7 +978,7 @@
       "winner": "a",
       "method": "Submission (scottish twister)",
       "round": "3",
-      "time": ""
+      "time": "4:13"
      }
     },
     {
