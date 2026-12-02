@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796242845803,
+ "generatedMs": 1796250051307,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1626,60 +1626,16 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-fight-night-adesanya-vs-kopylov",
+   "id": "ufc-ufc-fight-night-295",
    "promotion": "UFC",
-   "title": "UFC Fight Night: Adesanya vs. Kopylov",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Magomedov",
+   "title": "UFC Fight Night 295",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_295",
    "date": "2026-12-05",
    "startMs": 1796494500000,
    "timeEstimated": false,
    "prelimsMs": 1796483700000,
    "earlyPrelimsMs": null,
    "bouts": [
-    {
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
-     "section": "Main card",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Israel Adesanya",
-      "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
-      "nickname": "The Last Stylebender",
-      "record": "24-6-0",
-      "stats": {
-       "Age": "37",
-       "Height": "6 ft 4 in",
-       "Reach": "80 in",
-       "Team": "City Kickboxing"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Israel_Adesanya_at_UFC_230.jpg/500px-Israel_Adesanya_at_UFC_230.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Roman Kopylov",
-      "url": "https://en.wikipedia.org/wiki/Roman_Kopylov",
-      "record": "16-5-0",
-      "stats": {
-       "Age": "35",
-       "Height": "6 ft 0 in",
-       "Reach": "75 in",
-       "Team": "Ratiborets"
-      }
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 55,
-      "pctB": 45,
-      "oddsA": 1.74,
-      "oddsB": 2.17,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 2 bookmakers",
-      "source": "Bookmaker odds"
-     }
-    },
     {
      "a": "Ian Machado Garry",
      "b": "Yaroslav Amosov",
@@ -4255,7 +4211,7 @@
    "title": "UFC 336: Van vs. Kape",
    "url": "https://en.wikipedia.org/wiki/UFC_336",
    "date": "2027-01-30",
-   "startMs": 1801369800000,
+   "startMs": 1801371600000,
    "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
@@ -4308,7 +4264,7 @@
     },
     {
      "a": "Carlos Prates",
-     "b": "Michael Morales",
+     "b": "Nicolas Dalby",
      "section": "Main card",
      "weight": "Welterweight",
      "title": true,
@@ -4327,27 +4283,17 @@
       "photoCredit": "Photo: Sexto Round · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Michael Morales",
-      "url": "https://en.wikipedia.org/wiki/Michael_Morales_%28fighter%29",
-      "record": "19-0-0",
+      "name": "Nicolas Dalby",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Dalby",
+      "record": "24-6-1",
       "stats": {
-       "Age": "27",
-       "Height": "6 ft 0 in",
-       "Team": "Entram Gym"
+       "Age": "42",
+       "Height": "5 ft 11 in",
+       "Reach": "74.5 in",
+       "Team": "Rumble sports"
       },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Michael_Morales._QUITO%2C_27_DE_MAYO_DEL_2025_%28cropped%29.jpg/500px-Michael_Morales._QUITO%2C_27_DE_MAYO_DEL_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Presidencia de la República del Ecuador · Public domain (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.58,
-      "oddsB": 2.39,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 11 bookmakers",
-      "source": "Bookmaker odds"
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nicolas_Dalby_at_UFC_Fight_Night_160_in_Copenhagen.jpg/500px-Nicolas_Dalby_at_UFC_Fight_Night_160_in_Copenhagen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      }
     },
     {
