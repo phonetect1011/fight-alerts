@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796201445811,
+ "generatedMs": 1796202066014,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1019,7 +1019,7 @@
      "section": "Main card",
      "weight": "Bantamweight MMA",
      "title": false,
-     "notes": "Both fighters missed weight: Orii (156.6 lb), Hirayama (156.2 lb).",
+     "notes": "Both fighters missed weight: Orii (156.6 lb), Hirayama (156.2 lb). |}",
      "fa": {
       "name": "Taiga Orii",
       "country": "Japan",
@@ -1029,49 +1029,12 @@
       "name": "Ryo Hirayama",
       "country": "Japan",
       "flag": "🇯🇵"
-     }
-    },
-    {
-     "a": "Sora Tanazawa",
-     "b": "Shosuke Iwanaga",
-     "section": "Main card",
-     "weight": "Strawweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Sora Tanazawa",
-      "country": "Japan",
-      "flag": "🇯🇵",
-      "url": "https://en.wikipedia.org/wiki/Sora_Tanazawa",
-      "record": "13-1-0",
-      "stats": {
-       "Age": "19",
-       "Height": "1.64 m",
-       "Team": "Teppen Gym Osaka"
-      }
      },
-     "fb": {
-      "name": "Shosuke Iwanaga",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     }
-    },
-    {
-     "a": "Kojiro Shiba",
-     "b": "King Rikuto",
-     "section": "Main card",
-     "weight": "Strawweight Kickboxing",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Kojiro Shiba",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     },
-     "fb": {
-      "name": "King Rikuto",
-      "country": "Japan",
-      "flag": "🇯🇵"
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "1:25"
      }
     }
    ],
@@ -2818,8 +2781,8 @@
     }
    ],
    "finished": false,
-   "earlyPrelimsEstimated": false,
    "prelimsEstimated": false,
+   "earlyPrelimsEstimated": false,
    "timeSource": "UFC.com"
   },
   {
