@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796205044904,
+ "generatedMs": 1796205659848,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -985,6 +985,12 @@
       "name": "Masahito Okuyama",
       "country": "Japan",
       "flag": "🇯🇵"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
