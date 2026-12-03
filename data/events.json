@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796293241853,
+ "generatedMs": 1796300440425,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1078,9 +1078,9 @@
    "timeSource": "TheSportsDB"
   },
   {
-   "id": "one-one-friday-fights-181-the-inner-circle-41",
+   "id": "one-one-friday-fights-181-petsangwan-vs-jomhod-the-inner-circle-41",
    "promotion": "ONE",
-   "title": "ONE Friday Fights 181 / The Inner Circle 41",
+   "title": "ONE Friday Fights 181: Petsangwan vs. Jomhod / The Inner Circle 41",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_181_%26_The_Inner_Circle_41",
    "date": "2026-12-04",
    "startMs": 1796387400000,
@@ -1107,19 +1107,19 @@
      }
     },
     {
-     "a": "Kumanthong Jitmuangnon",
-     "b": "Berkbarn Lookmuangpet",
+     "a": "Anusorn Jitmuangnon",
+     "b": "Petsuphan Lookmuangpet",
      "section": "ONE Friday Fights 181",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Kumanthong Jitmuangnon",
+      "name": "Anusorn Jitmuangnon",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Berkbarn Lookmuangpet",
+      "name": "Petsuphan Lookmuangpet",
       "country": "Thailand",
       "flag": "🇹🇭"
      }
@@ -1143,21 +1143,21 @@
      }
     },
     {
-     "a": "Nongbeer Sor.Sakkasem",
-     "b": "Turar Duisekhan",
+     "a": "Burengnong Lukjaoporongtom",
+     "b": "Kritngern Gigpraram7",
      "section": "ONE Friday Fights 181",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Nongbeer Sor.Sakkasem",
+      "name": "Burengnong Lukjaoporongtom",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Turar Duisekhan",
-      "country": "Kazakhstan",
-      "flag": "🇰🇿"
+      "name": "Kritngern Gigpraram7",
+      "country": "Thailand",
+      "flag": "🇹🇭"
      }
     },
     {
@@ -1179,19 +1179,19 @@
      }
     },
     {
-     "a": "Nuapayak Jitmuangnon",
-     "b": "Petsuphan Lookmuangpet",
+     "a": "Kumanthong Jitmuangnon",
+     "b": "Berkbarn Lookmuangpet",
      "section": "ONE Friday Fights 181",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Nuapayak Jitmuangnon",
+      "name": "Kumanthong Jitmuangnon",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Petsuphan Lookmuangpet",
+      "name": "Berkbarn Lookmuangpet",
       "country": "Thailand",
       "flag": "🇹🇭"
      }
@@ -1212,24 +1212,6 @@
       "name": "Julian Mayorga",
       "country": "United States",
       "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Gabriel Pereira",
-     "b": "Yuya Shibata",
-     "section": "ONE Friday Fights 181",
-     "weight": "Featherweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Gabriel Pereira",
-      "country": "Venezuela",
-      "flag": "🇻🇪"
-     },
-     "fb": {
-      "name": "Yuya Shibata",
-      "country": "Japan",
-      "flag": "🇯🇵"
      }
     },
     {
@@ -1328,7 +1310,7 @@
     },
     {
      "a": "Cherry Duangjaiphor",
-     "b": "Ma Zhenzhao",
+     "b": "Kritpet P.K.Saenchai",
      "section": "The Inner Circle 41",
      "weight": "Strawweight Muay Thai",
      "title": false,
@@ -1339,9 +1321,9 @@
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Ma Zhenzhao",
-      "country": "China",
-      "flag": "🇨🇳"
+      "name": "Kritpet P.K.Saenchai",
+      "country": "Thailand",
+      "flag": "🇹🇭"
      }
     },
     {
@@ -1350,7 +1332,7 @@
      "section": "The Inner Circle 41",
      "weight": "Bantamweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "Musaev missed weight (149.2 lb). |}",
      "fa": {
       "name": "Ilyas Musaev",
       "country": "Russia",
@@ -1669,7 +1651,7 @@
       "fav": "a",
       "pctA": 60,
       "pctB": 40,
-      "oddsA": 1.57,
+      "oddsA": 1.59,
       "oddsB": 2.39,
       "tier": "Slight favourite",
       "why": "",
@@ -1798,7 +1780,7 @@
       "pctA": 61,
       "pctB": 39,
       "oddsA": 1.56,
-      "oddsB": 2.45,
+      "oddsB": 2.43,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 16 bookmakers",
@@ -1822,10 +1804,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
-      "oddsA": 1.68,
-      "oddsB": 2.2,
+      "pctA": 56,
+      "pctB": 44,
+      "oddsA": 1.7,
+      "oddsB": 2.17,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 16 bookmakers",
@@ -2013,10 +1995,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 67,
-      "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.9,
+      "pctA": 69,
+      "pctB": 31,
+      "oddsA": 1.38,
+      "oddsB": 3.0,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -4890,6 +4872,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796278861345,
- "oddsCreditsLeft": "482"
+ "oddsUpdatedMs": 1796300460927,
+ "oddsCreditsLeft": "480"
 }
