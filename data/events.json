@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796307640399,
+ "generatedMs": 1796314842552,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -19,7 +19,7 @@
   },
   "RAF": {
    "ok": true,
-   "events": 3,
+   "events": 4,
    "message": ""
   },
   "PFL": {
@@ -1608,16 +1608,60 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-fight-night-295",
+   "id": "ufc-ufc-fight-night-adesanya-vs-kopylov",
    "promotion": "UFC",
-   "title": "UFC Fight Night 295",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_295",
+   "title": "UFC Fight Night: Adesanya vs. Kopylov",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
    "date": "2026-12-05",
    "startMs": 1796494500000,
    "timeEstimated": false,
    "prelimsMs": 1796483700000,
    "earlyPrelimsMs": null,
    "bouts": [
+    {
+     "a": "Israel Adesanya",
+     "b": "Roman Kopylov",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Israel Adesanya",
+      "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
+      "nickname": "The Last Stylebender",
+      "record": "24-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "6 ft 4 in",
+       "Reach": "80 in",
+       "Team": "City Kickboxing"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Israel_Adesanya_at_UFC_230.jpg/500px-Israel_Adesanya_at_UFC_230.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Roman Kopylov",
+      "url": "https://en.wikipedia.org/wiki/Roman_Kopylov",
+      "record": "16-5-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 0 in",
+       "Reach": "75 in",
+       "Team": "Ratiborets"
+      }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 59,
+      "pctB": 41,
+      "oddsA": 1.6,
+      "oddsB": 2.35,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
     {
      "a": "Ian Machado Garry",
      "b": "Yaroslav Amosov",
@@ -3210,22 +3254,45 @@
      }
     },
     {
-     "a": "Trent Hidlay",
-     "b": "Abdulrashid Sadulaev",
+     "a": "Real Woods",
+     "b": "Vito Arujau",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": true,
+     "notes": "For the RAF Featherweight Championship.",
+     "fa": {
+      "name": "Real Woods",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Real_Woods",
+      "stats": {
+       "Age": "26",
+       "Height": "5 ft 7 in"
+      }
+     },
+     "fb": {
+      "name": "Vito Arujau",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Vito_Arujau",
+      "stats": {
+       "Age": "27",
+       "Height": "1.70 m",
+       "Team": "USA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/VitoArujau.jpg/500px-VitoArujau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: CMPTV · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Abdulrashid Sadulaev",
+     "b": "Trent Hidlay",
      "section": "Main card",
      "weight": "Light Heavyweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Trent Hidlay",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Trent_Hidlay",
-      "stats": {
-       "Age": "27"
-      }
-     },
-     "fb": {
       "name": "Abdulrashid Sadulaev",
       "country": "Russia",
       "flag": "🇷🇺",
@@ -3237,6 +3304,15 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Abdulrashid_Sadulaev_2021.jpg/500px-Abdulrashid_Sadulaev_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Unknown (RIA Novosti) · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Trent Hidlay",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Trent_Hidlay",
+      "stats": {
+       "Age": "27"
+      }
      }
     },
     {
@@ -3405,18 +3481,13 @@
      }
     },
     {
-     "a": "Quincy Monday",
-     "b": "David Baev",
+     "a": "David Baev",
+     "b": "Quincy Monday",
      "section": "Main card",
      "weight": "Welterweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Quincy Monday",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
       "name": "David Baev",
       "country": "Russia",
       "flag": "🇷🇺",
@@ -3427,21 +3498,21 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/David_Baev.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: МССУОР №1 · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Quincy Monday",
+      "country": "United States",
+      "flag": "🇺🇸"
      }
     },
     {
-     "a": "Jayden James",
-     "b": "Tajmuraz Salkazanov",
+     "a": "Tajmuraz Salkazanov",
+     "b": "Jayden James",
      "section": "Main card",
      "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Jayden James",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
       "name": "Tajmuraz Salkazanov",
       "country": "Slovakia",
       "flag": "🇸🇰",
@@ -3452,6 +3523,11 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tajmuraz_Salkazanov.JPG/500px-Tajmuraz_Salkazanov.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Jayden James",
+      "country": "United States",
+      "flag": "🇺🇸"
      }
     },
     {
@@ -3475,6 +3551,44 @@
       "name": "Jacori Teemer",
       "country": "United States",
       "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Aljamain Sterling",
+     "b": "Juan Archuleta",
+     "section": "Main card",
+     "weight": "Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Aljamain Sterling",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Aljamain_Sterling",
+      "record": "26-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "5 ft 7 in",
+       "Reach": "71 in",
+       "Team": "Serra-Longo Fight Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alijamain_Sterling_at_UFC_228.jpg/500px-Alijamain_Sterling_at_UFC_228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Juan Archuleta",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Juan_Archuleta",
+      "record": "31-7-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 8 in",
+       "Reach": "69 in",
+       "Team": "Cobra Kai Victorville"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png/500px-%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: ホタテマン0010 · CC BY 4.0 (Wikimedia Commons)"
      }
     }
    ],
@@ -4802,6 +4916,58 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bo_Nickal_%2852791819473%29.jpg/500px-Bo_Nickal_%2852791819473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Noah Riffe · Public domain (Wikimedia Commons)"
+     }
+    }
+   ],
+   "finished": false
+  },
+  {
+   "id": "raf-raf-18-dvalishvili-vs-johnson",
+   "promotion": "RAF",
+   "title": "RAF 18: Dvalishvili vs. Johnson",
+   "url": "https://en.wikipedia.org/wiki/RAF_18",
+   "date": "2027-02-13",
+   "startMs": 1802566800000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Merab Dvalishvili",
+     "b": "Demetrious Johnson",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Merab Dvalishvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili",
+      "record": "21-6-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 5 in",
+       "Team": "Serra-Longo Fight Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg/500px-Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Margo Martin · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Demetrious Johnson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Demetrious_Johnson",
+      "nickname": "Mighty Mouse",
+      "record": "25-4-1",
+      "stats": {
+       "Age": "40",
+       "Height": "5 ft 3 in",
+       "Reach": "66 in",
+       "Team": "Evolve MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
      }
     }
    ],
