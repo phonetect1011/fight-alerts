@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796250051307,
+ "generatedMs": 1796257239922,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1667,10 +1667,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 61,
-      "pctB": 39,
+      "pctA": 60,
+      "pctB": 40,
       "oddsA": 1.56,
-      "oddsB": 2.43,
+      "oddsB": 2.4,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1801,7 +1801,7 @@
       "oddsB": 2.45,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 16 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1824,8 +1824,8 @@
       "fav": "a",
       "pctA": 57,
       "pctB": 43,
-      "oddsA": 1.69,
-      "oddsB": 2.19,
+      "oddsA": 1.68,
+      "oddsB": 2.2,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 16 bookmakers",
@@ -2016,10 +2016,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.88,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     }
@@ -2576,8 +2576,8 @@
       "fav": "a",
       "pctA": 57,
       "pctB": 43,
-      "oddsA": 1.66,
-      "oddsB": 2.23,
+      "oddsA": 1.67,
+      "oddsB": 2.21,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2663,11 +2663,11 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 64,
-      "pctB": 36,
-      "oddsA": 1.5,
-      "oddsB": 2.7,
-      "tier": "Slight favourite",
+      "pctA": 66,
+      "pctB": 34,
+      "oddsA": 1.44,
+      "oddsB": 2.85,
+      "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
@@ -2728,6 +2728,17 @@
      "fb": {
       "name": "Michelle Montague",
       "record": "8-0-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.2,
+      "oddsB": 1.71,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2752,6 +2763,17 @@
        "Reach": "72 in",
        "Team": "Soma Fight Club"
       }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 77,
+      "pctB": 23,
+      "oddsA": 1.25,
+      "oddsB": 4.19,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -3810,10 +3832,10 @@
       "pctA": 58,
       "pctB": 42,
       "oddsA": 1.65,
-      "oddsB": 2.31,
+      "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 2 bookmakers",
+      "crowd": "Average of 3 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4211,7 +4233,7 @@
    "title": "UFC 336: Van vs. Kape",
    "url": "https://en.wikipedia.org/wiki/UFC_336",
    "date": "2027-01-30",
-   "startMs": 1801371600000,
+   "startMs": 1801369800000,
    "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
@@ -4254,8 +4276,8 @@
       "fav": "a",
       "pctA": 53,
       "pctB": 47,
-      "oddsA": 1.82,
-      "oddsB": 2.0,
+      "oddsA": 1.8,
+      "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 11 bookmakers",
@@ -4264,7 +4286,7 @@
     },
     {
      "a": "Carlos Prates",
-     "b": "Nicolas Dalby",
+     "b": "Michael Morales",
      "section": "Main card",
      "weight": "Welterweight",
      "title": true,
@@ -4283,17 +4305,27 @@
       "photoCredit": "Photo: Sexto Round · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Nicolas Dalby",
-      "url": "https://en.wikipedia.org/wiki/Nicolas_Dalby",
-      "record": "24-6-1",
+      "name": "Michael Morales",
+      "url": "https://en.wikipedia.org/wiki/Michael_Morales_%28fighter%29",
+      "record": "19-0-0",
       "stats": {
-       "Age": "42",
-       "Height": "5 ft 11 in",
-       "Reach": "74.5 in",
-       "Team": "Rumble sports"
+       "Age": "27",
+       "Height": "6 ft 0 in",
+       "Team": "Entram Gym"
       },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nicolas_Dalby_at_UFC_Fight_Night_160_in_Copenhagen.jpg/500px-Nicolas_Dalby_at_UFC_Fight_Night_160_in_Copenhagen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Michael_Morales._QUITO%2C_27_DE_MAYO_DEL_2025_%28cropped%29.jpg/500px-Michael_Morales._QUITO%2C_27_DE_MAYO_DEL_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Presidencia de la República del Ecuador · Public domain (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 60,
+      "pctB": 40,
+      "oddsA": 1.58,
+      "oddsB": 2.39,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 11 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -4745,6 +4777,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796235664720,
- "oddsCreditsLeft": "486"
+ "oddsUpdatedMs": 1796257257220,
+ "oddsCreditsLeft": "484"
 }
