@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796257239922,
+ "generatedMs": 1796264437838,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2708,9 +2708,56 @@
      }
     },
     {
+     "a": "Chase Hooper",
+     "b": "Chris Padilla",
+     "section": "Prelims",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chase Hooper",
+      "url": "https://en.wikipedia.org/wiki/Chase_Hooper",
+      "record": "17-5-1",
+      "stats": {
+       "Age": "27",
+       "Height": "6 ft 1 in",
+       "Reach": "74 in",
+       "Team": "Combat Sport & Fitness"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chase_Hooper_2022.png/500px-Chase_Hooper_2022.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Chris Padilla",
+      "record": "18-6-1"
+     }
+    },
+    {
+     "a": "Chris Gutiérrez",
+     "b": "Cody Haddon",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chris Gutiérrez",
+      "url": "https://en.wikipedia.org/wiki/Chris_Guti%C3%A9rrez",
+      "record": "22-7-2",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 8 in",
+       "Team": "Factory X"
+      }
+     },
+     "fb": {
+      "name": "Cody Haddon",
+      "record": "9-1-0"
+     }
+    },
+    {
      "a": "Jacqueline Cavalcanti",
      "b": "Michelle Montague",
-     "section": "Prelims",
+     "section": "Early prelims",
      "weight": "Women's Bantamweight",
      "title": false,
      "notes": "",
@@ -2744,7 +2791,7 @@
     {
      "a": "Quentin Pasley",
      "b": "Junior Tafa",
-     "section": "Prelims",
+     "section": "Early prelims",
      "weight": "Light Heavyweight",
      "title": false,
      "notes": "",
@@ -2779,7 +2826,7 @@
     {
      "a": "Roque Conceição Jr.",
      "b": "Nilson Rojas",
-     "section": "Prelims",
+     "section": "Early prelims",
      "weight": "Flyweight",
      "title": false,
      "notes": "",
@@ -4215,16 +4262,82 @@
    "finished": false
   },
   {
-   "id": "raf-raf-17",
+   "id": "raf-raf-17-tsarukyan-vs-cejudo",
    "promotion": "RAF",
-   "title": "RAF 17",
-   "url": "https://en.wikipedia.org/wiki/Real_American_Freestyle",
+   "title": "RAF 17: Tsarukyan vs. Cejudo",
+   "url": "https://en.wikipedia.org/wiki/RAF_17",
    "date": "2027-01-23",
    "startMs": 1800752400000,
    "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "Arman Tsarukyan",
+     "b": "Henry Cejudo",
+     "section": "Main card",
+     "weight": "Catchweight (168 lb)",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Arman Tsarukyan",
+      "country": "Armenia",
+      "flag": "🇦🇲",
+      "url": "https://en.wikipedia.org/wiki/Arman_Tsarukyan",
+      "nickname": "Batman",
+      "record": "24-3-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 7 in",
+       "Reach": "72.5 in",
+       "Team": "American Top Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Arman_Tsarukyan_2019.jpg/500px-Arman_Tsarukyan_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: inFocus media · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Henry Cejudo",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Henry_Cejudo",
+      "record": "16-6-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 4 in",
+       "Reach": "64 in",
+       "Team": "Fight Ready"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Henry_Cejudo_%2854235464255%29_%28cropped%29.jpg/500px-Henry_Cejudo_%2854235464255%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Gage Skidmore from Surprise, AZ, United States of America · CC BY-SA 2.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Parker Keckeisen",
+     "b": "Levi Haines",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Parker Keckeisen",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Parker_Keckeisen",
+      "stats": {
+       "Age": "25"
+      }
+     },
+     "fb": {
+      "name": "Levi Haines",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Levi_Haines",
+      "stats": {
+       "Age": "22"
+      }
+     }
+    }
+   ],
    "finished": false
   },
   {
