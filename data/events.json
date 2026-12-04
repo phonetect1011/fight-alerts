@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796409061393,
+ "generatedMs": 1796416251261,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2103,7 +2103,7 @@
      "notes": "",
      "fa": {
       "name": "Anvarbek Daniyalbekov",
-      "record": "8-0-0"
+      "record": "14-1-0"
      },
      "fb": {
       "name": "Robert Bryczek",
@@ -2143,6 +2143,41 @@
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
+    {
+     "a": "Dedduanglek Torfunfarm",
+     "b": "Denis Dotsenko",
+     "section": "ONE Friday Fights 182",
+     "weight": "Bantamweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Dedduanglek Torfunfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Denis Dotsenko",
+      "country": "Ukraine",
+      "flag": "🇺🇦"
+     }
+    },
+    {
+     "a": "Korpai Sor. Yingcharoenkarnchang",
+     "b": "Sonrak Fairtex",
+     "section": "ONE Friday Fights 182",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Korpai Sor. Yingcharoenkarnchang",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Sonrak Fairtex",
+      "country": "MMR"
+     }
+    },
     {
      "a": "Tang Kai",
      "b": "Enkh-Orgil Baatarkhuu",
@@ -2267,32 +2302,6 @@
       "name": "Johan Estupiñan",
       "country": "Colombia",
       "flag": "🇨🇴"
-     }
-    },
-    {
-     "a": "Sangarthit Looksaikongdin",
-     "b": "Zhao Chongyang",
-     "section": "The Inner Circle 42",
-     "weight": "Bantamweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Sangarthit Looksaikongdin",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Zhao Chongyang",
-      "country": "China",
-      "flag": "🇨🇳",
-      "url": "https://en.wikipedia.org/wiki/Zhao_Chongyang",
-      "nickname": "The Harvester",
-      "record": "41-19-0",
-      "stats": {
-       "Age": "29",
-       "Height": "1.72 m",
-       "Team": "X-Level Fighting Club"
-      }
      }
     },
     {
