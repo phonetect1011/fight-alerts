@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796390437383,
+ "generatedMs": 1796391050874,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1233,25 +1233,13 @@
      }
     },
     {
-     "a": "Lamnamoonlek Or.Atchariya",
-     "b": "Panpayak Jitmuangnon",
+     "a": "Panpayak Jitmuangnon",
+     "b": "Lamnamoonlek Or.Atchariya",
      "section": "The Inner Circle 41",
      "weight": "Flyweight Kickboxing",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Lamnamoonlek Or.Atchariya",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Lamnamoonlek_Or.Atchariya",
-      "record": "107-31-2",
-      "stats": {
-       "Age": "28",
-       "Height": "169cm",
-       "Team": "Tded99 วันของโอมMBK"
-      }
-     },
-     "fb": {
       "name": "Panpayak Jitmuangnon",
       "country": "Thailand",
       "flag": "🇹🇭",
@@ -1264,16 +1252,39 @@
        "Reach": "175 cm",
        "Team": "Phuket Fight Club"
       }
+     },
+     "fb": {
+      "name": "Lamnamoonlek Or.Atchariya",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "url": "https://en.wikipedia.org/wiki/Lamnamoonlek_Or.Atchariya",
+      "record": "107-31-2",
+      "stats": {
+       "Age": "28",
+       "Height": "169cm",
+       "Team": "Tded99 วันของโอมMBK"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Gingsanglek Tor.Laksong",
-     "b": "Petmuangsri Torfunfarm",
+     "a": "Petmuangsri Torfunfarm",
+     "b": "Gingsanglek Tor.Laksong",
      "section": "The Inner Circle 41",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Petmuangsri Torfunfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
       "name": "Gingsanglek Tor.Laksong",
       "country": "Thailand",
       "flag": "🇹🇭",
@@ -1284,28 +1295,35 @@
        "Team": "Phor.Pinnapat Gym"
       }
      },
-     "fb": {
-      "name": "Petmuangsri Torfunfarm",
-      "country": "Thailand",
-      "flag": "🇹🇭"
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Abdessamie Rhenimi",
-     "b": "Yonis Anane",
+     "a": "Yonis Anane",
+     "b": "Abdessamie Rhenimi",
      "section": "The Inner Circle 41",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Yonis Anane",
+      "country": "France",
+      "flag": "🇫🇷"
+     },
+     "fb": {
       "name": "Abdessamie Rhenimi",
       "country": "Morocco",
       "flag": "🇲🇦"
      },
-     "fb": {
-      "name": "Yonis Anane",
-      "country": "France",
-      "flag": "🇫🇷"
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1324,6 +1342,12 @@
       "name": "Kritpet P.K.Saenchai",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1342,6 +1366,12 @@
       "name": "Lauri Suomela",
       "country": "Finland",
       "flag": "🇫🇮"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (3 knockdowns)",
+      "round": "2",
+      "time": "2:18"
      }
     }
    ],
