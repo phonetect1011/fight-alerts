@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796336440096,
+ "generatedMs": 1796343057827,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -4968,6 +4968,44 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Julianna Peña",
+     "b": "Cris Cyborg",
+     "section": "Main card",
+     "weight": "Women's Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Julianna Peña",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Julianna_Pe%C3%B1a",
+      "record": "12-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "5ft 7in",
+       "Team": "Gregory Boxing & Muay Thai"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg/500px-Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cris Cyborg",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "url": "https://en.wikipedia.org/wiki/Cris_Cyborg",
+      "nickname": "Cyborg",
+      "record": "30-2-0",
+      "stats": {
+       "Age": "41",
+       "Height": "5 ft 8 in",
+       "Reach": "68 in (173 cm)",
+       "Team": "Kings MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
      }
     }
    ],
