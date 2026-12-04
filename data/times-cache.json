@@ -23,14 +23,8 @@
   ]
  },
  "2026-12-04": {
-  "checked": 1796343076630,
+  "checked": 1796386856232,
   "events": [
-   {
-    "strEvent": "BKFC Fight Night Hershey Pague vs Richman",
-    "strLeague": "BKFC",
-    "strTimeLocal": null,
-    "strTimestamp": "2026-12-04T00:00:00"
-   },
    {
     "strEvent": "World Tag League Day 9",
     "strLeague": "NJPW",
@@ -38,15 +32,21 @@
     "strTimestamp": "2026-12-04T09:30:00"
    },
    {
-    "strEvent": "Final Battle",
-    "strLeague": "ROH",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-04T00:00:00"
+    "strEvent": "ONE Friday Fights 181 Petsangwan vs Jomhod",
+    "strLeague": "ONE",
+    "strTimeLocal": "20:30:00",
+    "strTimestamp": "2026-12-04T13:30:00"
+   },
+   {
+    "strEvent": "ONE The Inner Circle 41",
+    "strLeague": "ONE",
+    "strTimeLocal": "18:30:00",
+    "strTimestamp": "2026-12-04T11:30:00"
    }
   ]
  },
  "2026-12-05": {
-  "checked": 1796343076630,
+  "checked": 1796386856232,
   "events": [
    {
     "strEvent": "Contenders",
@@ -57,19 +57,19 @@
    {
     "strEvent": "Oktagon 99 Aras vs Flores",
     "strLeague": "Oktagon MMA",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-05T00:00:00"
+    "strTimeLocal": "18:00:00",
+    "strTimestamp": "2026-12-05T17:00:00"
    },
    {
     "strEvent": "Conah Walker vs Alexis Rocha",
     "strLeague": "Boxing",
-    "strTimeLocal": null,
-    "strTimestamp": "2026-12-05T00:00:00"
+    "strTimeLocal": "17:00:00",
+    "strTimestamp": "2026-12-05T17:00:00"
    }
   ]
  },
  "2026-12-11": {
-  "checked": 1796343076630,
+  "checked": 1796386856232,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -92,7 +92,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796343076630,
+  "checked": 1796386856232,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -109,8 +109,8 @@
    {
     "strEvent": "UFC 335 Oliveira vs Lopes",
     "strLeague": "UFC",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-12T00:00:00"
+    "strTimeLocal": "14:00:00",
+    "strTimestamp": "2026-12-12T22:00:00"
    }
   ]
  },

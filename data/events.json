@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796386243328,
+ "generatedMs": 1796386837411,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1083,8 +1083,8 @@
    "title": "ONE Friday Fights 181: Petsangwan vs. Jomhod / The Inner Circle 41",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_181_%26_The_Inner_Circle_41",
    "date": "2026-12-04",
-   "startMs": 1796387400000,
-   "timeEstimated": true,
+   "startMs": 1796391000000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1345,7 +1345,8 @@
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "timeSource": "TheSportsDB"
   },
   {
    "id": "bkfc-bkfc-fight-night-hershey-pague-vs-richman",
