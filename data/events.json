@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796401850459,
+ "generatedMs": 1796402440984,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1104,24 +1104,36 @@
       "name": "Jomhod Por.Amornlada",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Anusorn Jitmuangnon",
-     "b": "Petsuphan Lookmuangpet",
+     "a": "Petsuphan Lookmuangpet",
+     "b": "Anusorn Jitmuangnon",
      "section": "ONE Friday Fights 181",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Anusorn Jitmuangnon",
+      "name": "Petsuphan Lookmuangpet",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Petsuphan Lookmuangpet",
+      "name": "Anusorn Jitmuangnon",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "2:02"
      }
     },
     {
@@ -1140,6 +1152,12 @@
       "name": "Marley Zwanenberg",
       "country": "Netherlands",
       "flag": "🇳🇱"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (doctor stoppage)",
+      "round": "1",
+      "time": "2:03"
      }
     },
     {
@@ -1158,24 +1176,36 @@
       "name": "Kritngern Gigpraram7",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punches)",
+      "round": "1",
+      "time": "1:53"
      }
     },
     {
-     "a": "Oliver Axelsson",
-     "b": "Eduard Khubezhov",
+     "a": "Eduard Khubezhov",
+     "b": "Oliver Axelsson",
      "section": "ONE Friday Fights 181",
      "weight": "Featherweight MMA",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Eduard Khubezhov",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     },
+     "fb": {
       "name": "Oliver Axelsson",
       "country": "Sweden",
       "flag": "🇸🇪"
      },
-     "fb": {
-      "name": "Eduard Khubezhov",
-      "country": "Russia",
-      "flag": "🇷🇺"
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "3:36"
      }
     },
     {
@@ -1184,7 +1214,7 @@
      "section": "ONE Friday Fights 181",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "An accidental eye poke rendered Berkbarn unable to continue.",
      "fa": {
       "name": "Kumanthong Jitmuangnon",
       "country": "Thailand",
@@ -1194,6 +1224,12 @@
       "name": "Berkbarn Lookmuangpet",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "",
+      "method": "NC (accidental eye poke)",
+      "round": "3",
+      "time": "0:30"
      }
     },
     {
@@ -1212,24 +1248,36 @@
       "name": "Julian Mayorga",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
-     "a": "Walid Sakhraji",
-     "b": "Kosei Yoshida",
+     "a": "Kosei Yoshida",
+     "b": "Walid Sakhraji",
      "section": "ONE Friday Fights 181",
      "weight": "Bantamweight Kickboxing",
      "title": false,
      "notes": "|}",
      "fa": {
+      "name": "Kosei Yoshida",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
       "name": "Walid Sakhraji",
       "country": "Morocco",
       "flag": "🇲🇦"
      },
-     "fb": {
-      "name": "Kosei Yoshida",
-      "country": "Japan",
-      "flag": "🇯🇵"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1375,7 +1423,7 @@
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "timeSource": "TheSportsDB"
   },
   {
