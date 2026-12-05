@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796452839658,
+ "generatedMs": 1796453445437,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3030,7 +3030,7 @@
      "section": "The Inner Circle 43",
      "weight": "Strawweight Muay Thai",
      "title": true,
-     "notes": "For the unification ONE Strawweight Muay Thai World Championship. |}",
+     "notes": "For the unification ONE Strawweight Muay Thai World Championship.",
      "fa": {
       "name": "Prajanchai P.K.Saenchai",
       "country": "Thailand",
@@ -3057,6 +3057,32 @@
        "Height": "177 cm",
        "Reach": "70 in",
        "Team": "Sor.Dechapan"
+      }
+     }
+    },
+    {
+     "a": "Sangarthit Looksaikongdin",
+     "b": "Zhao Chongyang",
+     "section": "The Inner Circle 43",
+     "weight": "Bantamweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Sangarthit Looksaikongdin",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Zhao Chongyang",
+      "country": "China",
+      "flag": "🇨🇳",
+      "url": "https://en.wikipedia.org/wiki/Zhao_Chongyang",
+      "nickname": "The Harvester",
+      "record": "41-19-0",
+      "stats": {
+       "Age": "29",
+       "Height": "1.72 m",
+       "Team": "X-Level Fighting Club"
       }
      }
     }
