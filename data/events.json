@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796485235824,
+ "generatedMs": 1796485833815,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2071,17 +2071,13 @@
      }
     },
     {
-     "a": "Marco Tulio",
-     "b": "Park Jun-yong",
+     "a": "Park Jun-yong",
+     "b": "Marco Tulio",
      "section": "Prelims",
      "weight": "Middleweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Marco Tulio",
-      "record": "14-3-0"
-     },
-     "fb": {
       "name": "Park Jun-yong",
       "url": "https://en.wikipedia.org/wiki/Jun_Yong_Park",
       "record": "19-7-0",
@@ -2091,6 +2087,16 @@
        "Reach": "73 in",
        "Team": "Korean Top Team"
       }
+     },
+     "fb": {
+      "name": "Marco Tulio",
+      "record": "14-3-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
