@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796502036593,
+ "generatedMs": 1796502646015,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1790,15 +1790,15 @@
      "notes": "",
      "fa": {
       "name": "Luke Riley",
-      "record": "14-0-0"
+      "record": "15-0-0"
      },
      "fb": {
       "name": "Gabriel Santos",
-      "record": "12-2-0"
+      "record": "12-3-0"
      },
      "result": {
       "winner": "a",
-      "method": "Decision (split)",
+      "method": "Decision (unanimous)",
       "round": "3",
       "time": "5:00"
      },
