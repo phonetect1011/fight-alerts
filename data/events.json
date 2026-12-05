@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796490637675,
+ "generatedMs": 1796491241818,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1983,26 +1983,32 @@
      }
     },
     {
-     "a": "Modestino Rodrigues",
-     "b": "Matthieu Letho Duclos",
+     "a": "Matthieu Letho Duclos",
+     "b": "Modestino Rodrigues",
      "section": "Prelims",
      "weight": "Middleweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Modestino Rodrigues",
-      "record": "8-2-0"
-     },
-     "fb": {
       "name": "Matthieu Letho Duclos",
       "record": "12-3-0"
      },
+     "fb": {
+      "name": "Modestino Rodrigues",
+      "record": "8-2-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
+     },
      "pred": {
-      "fav": "b",
-      "pctA": 49,
-      "pctB": 51,
-      "oddsA": 1.92,
-      "oddsB": 1.9,
+      "fav": "a",
+      "pctA": 51,
+      "pctB": 49,
+      "oddsA": 1.9,
+      "oddsB": 1.92,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 10 bookmakers",
