@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796487638548,
+ "generatedMs": 1796488246786,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2010,13 +2010,17 @@
      }
     },
     {
-     "a": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
+     "a": "Jafel Filho",
+     "b": "Bruno Gustavo da Silva",
      "section": "Prelims",
      "weight": "Flyweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Jafel Filho",
+      "record": "18-5-0"
+     },
+     "fb": {
       "name": "Bruno Gustavo da Silva",
       "url": "https://en.wikipedia.org/wiki/Bruno_Gustavo_da_Silva",
       "record": "15-9-2",
@@ -2027,16 +2031,18 @@
        "Team": "American Top Team"
       }
      },
-     "fb": {
-      "name": "Jafel Filho",
-      "record": "17-5-0"
+     "result": {
+      "winner": "a",
+      "method": "Submission (triangle choke)",
+      "round": "1",
+      "time": "3:23"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 40,
-      "pctB": 60,
-      "oddsA": 2.25,
-      "oddsB": 1.67,
+      "fav": "a",
+      "pctA": 60,
+      "pctB": 40,
+      "oddsA": 1.67,
+      "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2052,15 +2058,15 @@
      "notes": "",
      "fa": {
       "name": "Pavel Andrusca",
-      "record": "9-0-0"
+      "record": "10-0-0"
      },
      "fb": {
       "name": "Mehemmedeli Osmanli",
-      "record": "13-2-0"
+      "record": "13-3-0"
      },
      "result": {
       "winner": "a",
-      "method": "Decision (unanimous)",
+      "method": "Decision (split)",
       "round": "3",
       "time": "5:00"
      }
