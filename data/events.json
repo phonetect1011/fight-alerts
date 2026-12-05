@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796504451322,
+ "generatedMs": 1796505041062,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1750,7 +1750,7 @@
      "fa": {
       "name": "Ian Machado Garry",
       "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry",
-      "record": "17-2-0",
+      "record": "18-2-0",
       "stats": {
        "Age": "29",
        "Height": "6 ft 3 in",
@@ -1771,7 +1771,7 @@
      },
      "result": {
       "winner": "a",
-      "method": "TKO (body kick and punches)",
+      "method": "TKO (front kick to the body and punches)",
       "round": "4",
       "time": "3:48"
      },
