@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796487035679,
+ "generatedMs": 1796487638548,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1730,10 +1730,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 61,
-      "pctB": 39,
-      "oddsA": 1.56,
-      "oddsB": 2.45,
+      "pctA": 60,
+      "pctB": 40,
+      "oddsA": 1.6,
+      "oddsB": 2.4,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -1771,10 +1771,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 58,
-      "pctB": 42,
-      "oddsA": 1.65,
-      "oddsB": 2.3,
+      "pctA": 57,
+      "pctB": 43,
+      "oddsA": 1.69,
+      "oddsB": 2.2,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1801,7 +1801,7 @@
       "pctA": 53,
       "pctB": 47,
       "oddsA": 1.8,
-      "oddsB": 2.04,
+      "oddsB": 2.03,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1833,11 +1833,11 @@
       "fav": "b",
       "pctA": 41,
       "pctB": 59,
-      "oddsA": 2.35,
-      "oddsB": 1.61,
+      "oddsA": 2.31,
+      "oddsB": 1.62,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 16 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1865,10 +1865,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 27,
-      "pctB": 73,
-      "oddsA": 3.5,
-      "oddsB": 1.31,
+      "pctA": 28,
+      "pctB": 72,
+      "oddsA": 3.45,
+      "oddsB": 1.33,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1899,10 +1899,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 62,
-      "pctB": 38,
-      "oddsA": 1.54,
-      "oddsB": 2.5,
+      "pctA": 63,
+      "pctB": 37,
+      "oddsA": 1.53,
+      "oddsB": 2.56,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 16 bookmakers",
@@ -1926,8 +1926,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
+      "pctA": 58,
+      "pctB": 42,
       "oddsA": 1.67,
       "oddsB": 2.25,
       "tier": "Slight favourite",
@@ -1999,10 +1999,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 47,
-      "pctB": 53,
-      "oddsA": 2.05,
-      "oddsB": 1.8,
+      "pctA": 49,
+      "pctB": 51,
+      "oddsA": 1.92,
+      "oddsB": 1.9,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 10 bookmakers",
@@ -2033,13 +2033,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 45,
-      "pctB": 55,
-      "oddsA": 2.12,
-      "oddsB": 1.72,
-      "tier": "Pick'em",
+      "pctA": 40,
+      "pctB": 60,
+      "oddsA": 2.25,
+      "oddsB": 1.67,
+      "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2058,16 +2058,11 @@
       "name": "Mehemmedeli Osmanli",
       "record": "13-2-0"
      },
-     "pred": {
-      "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
-      "oddsA": 1.75,
-      "oddsB": 2.1,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 14 bookmakers",
-      "source": "Bookmaker odds"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
@@ -2126,17 +2121,6 @@
       "method": "Decision (unanimous)",
       "round": "3",
       "time": "5:00"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 71,
-      "pctB": 29,
-      "oddsA": 1.34,
-      "oddsB": 3.34,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 15 bookmakers",
-      "source": "Bookmaker odds"
      }
     }
    ],
@@ -5246,6 +5230,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796466060773,
- "oddsCreditsLeft": "466"
+ "oddsUpdatedMs": 1796487659933,
+ "oddsCreditsLeft": "464"
 }
