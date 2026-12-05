@@ -4,7 +4,7 @@ ESPN records: filled 64, still missing 20
   + Gabriel Santos: 12-2-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Levan Chokheli: 15-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Mairon Santos: 18-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Magomed Tuchalov: 7-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
+  + Magomed Tuchalov: 8-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Uran Satybaldiev: 10-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Ivan Gnizditskiy: 7-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Hecher Sosa: 15-2-0  (UFC Fight Night: Adesanya vs. Kopylov)
