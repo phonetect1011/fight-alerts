@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796506843879,
+ "generatedMs": 1796507438492,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1697,17 +1697,28 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
+     "a": "Roman Kopylov",
+     "b": "Israel Adesanya",
      "section": "Main card",
      "weight": "Middleweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Roman Kopylov",
+      "url": "https://en.wikipedia.org/wiki/Roman_Kopylov",
+      "record": "17-5-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 0 in",
+       "Reach": "75 in",
+       "Team": "Ratiborets"
+      }
+     },
+     "fb": {
       "name": "Israel Adesanya",
       "url": "https://en.wikipedia.org/wiki/Israel_Adesanya",
       "nickname": "The Last Stylebender",
-      "record": "24-6-0",
+      "record": "24-7-0",
       "stats": {
        "Age": "37",
        "Height": "6 ft 4 in",
@@ -1717,23 +1728,18 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Israel_Adesanya_at_UFC_230.jpg/500px-Israel_Adesanya_at_UFC_230.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMMAnytt · CC BY 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Roman Kopylov",
-      "url": "https://en.wikipedia.org/wiki/Roman_Kopylov",
-      "record": "16-5-0",
-      "stats": {
-       "Age": "35",
-       "Height": "6 ft 0 in",
-       "Reach": "75 in",
-       "Team": "Ratiborets"
-      }
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "5:00"
      },
      "pred": {
-      "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.6,
-      "oddsB": 2.4,
+      "fav": "b",
+      "pctA": 40,
+      "pctB": 60,
+      "oddsA": 2.4,
+      "oddsB": 1.6,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2184,7 +2190,7 @@
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "prelimsEstimated": true
   },
   {
