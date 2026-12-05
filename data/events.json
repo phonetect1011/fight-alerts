@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796499638559,
+ "generatedMs": 1796500237544,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1817,7 +1817,7 @@
      "notes": "",
      "fa": {
       "name": "Levan Chokheli",
-      "record": "15-3-0"
+      "record": "16-3-0"
      },
      "fb": {
       "name": "Islam Dulatov",
@@ -1828,6 +1828,12 @@
        "Height": "6 ft 3 in",
        "Reach": "75 in"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
       "fav": "b",
