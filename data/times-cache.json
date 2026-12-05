@@ -102,6 +102,29 @@
    }
   ]
  },
+ "2026-12-19": {
+  "checked": 1796432478926,
+  "events": [
+   {
+    "strEvent": "26th Anniversary",
+    "strLeague": "wXw",
+    "strTimeLocal": "",
+    "strTimestamp": "2026-12-19T00:00:00"
+   },
+   {
+    "strEvent": "Anthony Cacace vs Nick Ball",
+    "strLeague": "Boxing",
+    "strTimeLocal": "",
+    "strTimestamp": "2026-12-19T00:00:00"
+   },
+   {
+    "strEvent": "PFL Lyon Lapilus vs McKee",
+    "strLeague": "Professional Fighters League",
+    "strTimeLocal": null,
+    "strTimestamp": "2026-12-19T00:00:00"
+   }
+  ]
+ },
  "_ufc_com": {
   "cards": [
    {
