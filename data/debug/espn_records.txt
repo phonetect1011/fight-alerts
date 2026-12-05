@@ -1,4 +1,4 @@
-ESPN records: filled 63, still missing 20
+ESPN records: filled 63, still missing 21
 
   + Luke Riley: 14-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Gabriel Santos: 12-2-0  (UFC Fight Night: Adesanya vs. Kopylov)
@@ -35,6 +35,7 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   - Ayoub Grimes: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Zamzam Al Hammadi: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Lilia Osmani: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
+  - Christopher Ewert: not found on ESPN  (UFC 335: Oliveira vs. Lopes)
   + Ethyn Ewing: 10-2-0  (UFC 335: Oliveira vs. Lopes)
   + Chris Padilla: 18-6-1  (UFC 335: Oliveira vs. Lopes)
   + Cody Haddon: 9-1-0  (UFC 335: Oliveira vs. Lopes)

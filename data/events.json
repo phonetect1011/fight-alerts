@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796474440209,
+ "generatedMs": 1796475037928,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2784,6 +2784,28 @@
       "why": "",
       "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Damian Pinas",
+     "b": "Christopher Ewert",
+     "section": "Main card",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Damian Pinas",
+      "url": "https://en.wikipedia.org/wiki/Damian_Pinas",
+      "record": "11-1-0",
+      "stats": {
+       "Age": "24",
+       "Height": "6 ft 1 in",
+       "Reach": "79 in",
+       "Team": "Stay Thai Fit"
+      }
+     },
+     "fb": {
+      "name": "Christopher Ewert"
      }
     },
     {
