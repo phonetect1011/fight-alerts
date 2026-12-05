@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796497256025,
+ "generatedMs": 1796497837184,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1855,13 +1855,19 @@
      "fb": {
       "name": "Akbar Abdullaev",
       "url": "https://en.wikipedia.org/wiki/Akbar_Abdullaev",
-      "record": "14-0-0",
+      "record": "14-1-0",
       "stats": {
        "Age": "29",
        "Height": "5 ft 9 in",
        "Reach": "70 in",
        "Team": "Tiger Muay Thai"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (head kick)",
+      "round": "2",
+      "time": "0:44"
      },
      "pred": {
       "fav": "b",
