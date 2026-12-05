@@ -1,6 +1,6 @@
 {
  "2026-12-04": {
-  "checked": 1796430669056,
+  "checked": 1796474492674,
   "events": [
    {
     "strEvent": "World Tag League Day 9",
@@ -23,7 +23,7 @@
   ]
  },
  "2026-12-05": {
-  "checked": 1796430669056,
+  "checked": 1796474492674,
   "events": [
    {
     "strEvent": "Contenders",
@@ -46,7 +46,7 @@
   ]
  },
  "2026-12-11": {
-  "checked": 1796430669056,
+  "checked": 1796474492674,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -69,7 +69,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796430669056,
+  "checked": 1796474492674,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -259,6 +259,6 @@
     "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796470270218
+  "checked": 1796474492674
  }
 }
