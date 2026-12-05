@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796503844403,
+ "generatedMs": 1796504451322,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1763,11 +1763,17 @@
      "fb": {
       "name": "Yaroslav Amosov",
       "url": "https://en.wikipedia.org/wiki/Yaroslav_Amosov",
-      "record": "30-1-0",
+      "record": "30-2-0",
       "stats": {
        "Age": "33",
        "Team": "American Top Team"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (body kick and punches)",
+      "round": "4",
+      "time": "3:48"
      },
      "pred": {
       "fav": "a",
