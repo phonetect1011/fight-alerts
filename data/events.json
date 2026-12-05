@@ -1,10 +1,10 @@
 {
- "generatedMs": 1796496038233,
+ "generatedMs": 1796496634652,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
    "ok": true,
-   "events": 8,
+   "events": 9,
    "message": ""
   },
   "BKFC": {
@@ -1896,6 +1896,12 @@
        "Reach": "75 in",
        "Team": "MMA Factory"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
       "fav": "a",
@@ -5253,6 +5259,19 @@
    "url": "https://en.wikipedia.org/wiki/UFC_337",
    "date": "2027-02-20",
    "startMs": 1803175200000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [],
+   "finished": false
+  },
+  {
+   "id": "ufc-ufc-fight-night-300",
+   "promotion": "UFC",
+   "title": "UFC Fight Night 300",
+   "url": "https://en.wikipedia.org/wiki/List_of_UFC_events",
+   "date": "2027-02-27",
+   "startMs": 1803776400000,
    "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
