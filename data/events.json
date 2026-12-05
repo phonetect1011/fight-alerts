@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796493034322,
+ "generatedMs": 1796493653226,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1956,7 +1956,13 @@
      },
      "fb": {
       "name": "Hecher Sosa",
-      "record": "15-1-0"
+      "record": "15-2-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
@@ -1973,7 +1979,7 @@
      "fb": {
       "name": "Mateusz Rębecki",
       "url": "https://en.wikipedia.org/wiki/Mateusz_R%C4%99becki",
-      "record": "21-5-0",
+      "record": "21-6-0",
       "stats": {
        "Age": "34",
        "Height": "5 ft 7 in",
