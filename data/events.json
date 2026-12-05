@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796430649916,
+ "generatedMs": 1796431249703,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -865,8 +865,8 @@
    "title": "ONE Samurai 6",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Samurai_6",
    "date": "2026-12-02",
-   "startMs": 1796200200000,
-   "timeEstimated": false,
+   "startMs": 1796198400000,
+   "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1074,8 +1074,7 @@
      }
     }
    ],
-   "finished": true,
-   "timeSource": "TheSportsDB"
+   "finished": true
   },
   {
    "id": "one-one-friday-fights-181-petsangwan-vs-jomhod-the-inner-circle-41",
