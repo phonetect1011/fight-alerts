@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796543436028,
+ "generatedMs": 1796550638762,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2446,7 +2446,15 @@
       }
      },
      "fb": {
-      "name": "Jared Gordon"
+      "name": "Jared Gordon",
+      "url": "https://en.wikipedia.org/wiki/Jared_Gordon",
+      "record": "21-10-0",
+      "stats": {
+       "Age": "38",
+       "Height": "5 ft 9 in",
+       "Reach": "68 in",
+       "Team": "Kill Cliff FC"
+      }
      },
      "pred": {
       "fav": "a",
