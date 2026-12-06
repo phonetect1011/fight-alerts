@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796565036641,
+ "generatedMs": 1796572240232,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2428,43 +2428,36 @@
      }
     },
     {
-     "a": "King Green",
-     "b": "Jared Gordon",
+     "a": "Kyler Phillips",
+     "b": "Ethyn Ewing",
      "section": "Main card",
-     "weight": "Catchweight (165 lbs)",
+     "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "King Green",
-      "url": "https://en.wikipedia.org/wiki/King_Green",
-      "record": "36-18-1",
+      "name": "Kyler Phillips",
+      "url": "https://en.wikipedia.org/wiki/Kyler_Phillips",
+      "record": "12-5-0",
       "stats": {
-       "Age": "40",
-       "Height": "5 ft 10 in",
-       "Reach": "71 in",
-       "Team": "Pinnacle MMA"
+       "Age": "31",
+       "Height": "5 ft 8 in",
+       "Reach": "72 in",
+       "Team": "MMA Lab"
       }
      },
      "fb": {
-      "name": "Jared Gordon",
-      "url": "https://en.wikipedia.org/wiki/Jared_Gordon",
-      "record": "21-10-0",
-      "stats": {
-       "Age": "38",
-       "Height": "5 ft 9 in",
-       "Reach": "68 in",
-       "Team": "Kill Cliff FC"
-      }
+      "name": "Ethyn Ewing",
+      "record": "10-2-0"
      },
      "pred": {
-      "fav": "a",
-      "pctA": 69,
-      "pctB": 31,
-      "oddsA": 1.38,
-      "oddsB": 3.13,
+      "fav": "b",
+      "pctA": 30,
+      "pctB": 70,
+      "oddsA": 3.17,
+      "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 2 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
