@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796529038425,
+ "generatedMs": 1796536238300,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -14,7 +14,7 @@
   },
   "ONE": {
    "ok": true,
-   "events": 6,
+   "events": 5,
    "message": ""
   },
   "RAF": {
@@ -29,352 +29,6 @@
   }
  },
  "events": [
-  {
-   "id": "one-one-friday-fights-180-denkriangkrai-vs-thway-lin-htet-the-inner-circle-40",
-   "promotion": "ONE",
-   "title": "ONE Friday Fights 180: Denkriangkrai vs. Thway Lin Htet / The Inner Circle 40",
-   "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_180_%26_The_Inner_Circle_40",
-   "date": "2026-11-27",
-   "startMs": 1795782600000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Denkriangkrai MavinnMuaythai",
-     "b": "Thway Lin Htet",
-     "section": "ONE Friday Fights 180",
-     "weight": "Strawweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Denkriangkrai MavinnMuaythai",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Thway Lin Htet",
-      "country": "MMR"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Saencherngnoi Tor.Muangsema",
-     "b": "Petthanawat Sor.Jaruwan",
-     "section": "ONE Friday Fights 180",
-     "weight": "Featherweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Saencherngnoi Tor.Muangsema",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Petthanawat Sor.Jaruwan",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Jaxson Hayman",
-     "b": "Sixten Larsson",
-     "section": "ONE Friday Fights 180",
-     "weight": "Lightweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Jaxson Hayman",
-      "country": "Australia",
-      "flag": "🇦🇺"
-     },
-     "fb": {
-      "name": "Sixten Larsson",
-      "country": "Sweden",
-      "flag": "🇸🇪"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (elbows and punches)",
-      "round": "3",
-      "time": "2:20"
-     }
-    },
-    {
-     "a": "Alistair Fitzharris",
-     "b": "Bhupen Mutum",
-     "section": "ONE Friday Fights 180",
-     "weight": "Flyweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Alistair Fitzharris",
-      "country": "United Kingdom",
-      "flag": "🇬🇧"
-     },
-     "fb": {
-      "name": "Bhupen Mutum",
-      "country": "India",
-      "flag": "🇮🇳"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "5:00"
-     }
-    },
-    {
-     "a": "Panpet Sor.Dechapan",
-     "b": "Youssef Erraji",
-     "section": "ONE Friday Fights 180",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "An illegal knee to the head to a downed Panpet being knocked unconscious.",
-     "fa": {
-      "name": "Panpet Sor.Dechapan",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Youssef Erraji",
-      "country": "Morocco",
-      "flag": "🇲🇦"
-     },
-     "result": {
-      "winner": "a",
-      "method": "DQ (illegal knee to the head)",
-      "round": "1",
-      "time": "2:54"
-     }
-    },
-    {
-     "a": "Norika Ryu",
-     "b": "Aarti Khatri",
-     "section": "ONE Friday Fights 180",
-     "weight": "Women's Atomweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Norika Ryu",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     },
-     "fb": {
-      "name": "Aarti Khatri",
-      "country": "India",
-      "flag": "🇮🇳"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Submission (americana)",
-      "round": "3",
-      "time": "1:35"
-     }
-    },
-    {
-     "a": "Fuga Onodera",
-     "b": "Efe Caliskan",
-     "section": "ONE Friday Fights 180",
-     "weight": "Featherweight Muay Thai",
-     "title": false,
-     "notes": "Caliskan missed weight (157.8 lb).",
-     "fa": {
-      "name": "Fuga Onodera",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     },
-     "fb": {
-      "name": "Efe Caliskan",
-      "country": "Turkey",
-      "flag": "🇹🇷"
-     },
-     "result": {
-      "winner": "a",
-      "method": "KO (punch to the body)",
-      "round": "2",
-      "time": "0:46"
-     }
-    },
-    {
-     "a": "Taku Takaiwa",
-     "b": "Chen Jiayi",
-     "section": "ONE Friday Fights 180",
-     "weight": "Flyweight Kickboxing",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Taku Takaiwa",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     },
-     "fb": {
-      "name": "Chen Jiayi",
-      "country": "China",
-      "flag": "🇨🇳"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Detchawalit Silkmuaythai",
-     "b": "Yodkhunpon Sitmonchai",
-     "section": "The Inner Circle 40",
-     "weight": "Bantamweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Detchawalit Silkmuaythai",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Yodkhunpon Sitmonchai",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Yodkhunpon_Sitmonchai",
-      "record": "105-40-1",
-      "stats": {
-       "Age": "32",
-       "Height": "176cm",
-       "Reach": "68 in",
-       "Team": "Sitmonchai"
-      }
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (3 knockdowns)",
-      "round": "2",
-      "time": "1:03"
-     }
-    },
-    {
-     "a": "Kongklai Sor.Sommai",
-     "b": "Worapon Lukjaoporongtom",
-     "section": "The Inner Circle 40",
-     "weight": "Bantamweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Kongklai Sor.Sommai",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Kongklai_Sor.Sommai",
-      "record": "99-34-4",
-      "stats": {
-       "Age": "28",
-       "Height": "173cm",
-       "Team": "Keatkhamtorn Gym"
-      }
-     },
-     "fb": {
-      "name": "Worapon Lukjaoporongtom",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (split)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Harry Purvis",
-     "b": "Rungrawee Sitsongpeenong",
-     "section": "The Inner Circle 40",
-     "weight": "Lightweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Harry Purvis",
-      "country": "United Kingdom",
-      "flag": "🇬🇧"
-     },
-     "fb": {
-      "name": "Rungrawee Sitsongpeenong",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Rungrawee_Sitsongpeenong",
-      "record": "158-51-2",
-      "stats": {
-       "Age": "30",
-       "Height": "179 cm",
-       "Team": "P.K.Saenchai"
-      }
-     },
-     "result": {
-      "winner": "a",
-      "method": "KO (punch to the body)",
-      "round": "3",
-      "time": "0:57"
-     }
-    },
-    {
-     "a": "Tom Keogh",
-     "b": "Abdelali Zahidi",
-     "section": "The Inner Circle 40",
-     "weight": "Featherweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Tom Keogh",
-      "country": "IRE"
-     },
-     "fb": {
-      "name": "Abdelali Zahidi",
-      "country": "Morocco",
-      "flag": "🇲🇦"
-     },
-     "result": {
-      "winner": "a",
-      "method": "KO (spinning back elbow)",
-      "round": "2",
-      "time": "2:22"
-     }
-    },
-    {
-     "a": "Petprapaporn Sor.Dechapan",
-     "b": "Enzo Clarisse",
-     "section": "The Inner Circle 40",
-     "weight": "Strawweight Muay Thai",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Petprapaporn Sor.Dechapan",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Enzo Clarisse",
-      "country": "France",
-      "flag": "🇫🇷"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    }
-   ],
-   "finished": true
-  },
   {
    "id": "raf-raf-15-cejudo-vs-song",
    "promotion": "RAF",
@@ -1691,9 +1345,9 @@
    "title": "UFC Fight Night: Adesanya vs. Kopylov",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
    "date": "2026-12-05",
-   "startMs": 1796490000000,
-   "timeEstimated": true,
-   "prelimsMs": 1796479200000,
+   "startMs": 1796493600000,
+   "timeEstimated": false,
+   "prelimsMs": 1796482800000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -2092,7 +1746,8 @@
     }
    ],
    "finished": true,
-   "prelimsEstimated": true
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "one-one-friday-fights-182-the-inner-circle-42",
@@ -2653,7 +2308,7 @@
       "pctA": 57,
       "pctB": 43,
       "oddsA": 1.67,
-      "oddsB": 2.21,
+      "oddsB": 2.23,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2741,11 +2396,11 @@
       "fav": "a",
       "pctA": 65,
       "pctB": 35,
-      "oddsA": 1.45,
+      "oddsA": 1.46,
       "oddsB": 2.7,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2773,36 +2428,35 @@
      }
     },
     {
-     "a": "Kyler Phillips",
-     "b": "Ethyn Ewing",
+     "a": "King Green",
+     "b": "Jared Gordon",
      "section": "Main card",
-     "weight": "Bantamweight",
+     "weight": "Catchweight (165 lbs)",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Kyler Phillips",
-      "url": "https://en.wikipedia.org/wiki/Kyler_Phillips",
-      "record": "12-5-0",
+      "name": "King Green",
+      "url": "https://en.wikipedia.org/wiki/King_Green",
+      "record": "36-18-1",
       "stats": {
-       "Age": "31",
-       "Height": "5 ft 8 in",
-       "Reach": "72 in",
-       "Team": "MMA Lab"
+       "Age": "40",
+       "Height": "5 ft 10 in",
+       "Reach": "71 in",
+       "Team": "Pinnacle MMA"
       }
      },
      "fb": {
-      "name": "Ethyn Ewing",
-      "record": "10-2-0"
+      "name": "Jared Gordon"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 30,
-      "pctB": 70,
-      "oddsA": 3.2,
-      "oddsB": 1.36,
+      "fav": "a",
+      "pctA": 69,
+      "pctB": 31,
+      "oddsA": 1.38,
+      "oddsB": 3.13,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 2 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2834,11 +2488,11 @@
       "fav": "b",
       "pctA": 33,
       "pctB": 67,
-      "oddsA": 2.95,
-      "oddsB": 1.4,
+      "oddsA": 2.94,
+      "oddsB": 1.41,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2868,10 +2522,10 @@
       "pctA": 27,
       "pctB": 73,
       "oddsA": 3.5,
-      "oddsB": 1.31,
+      "oddsB": 1.3,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2899,13 +2553,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.17,
-      "oddsB": 1.7,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.25,
+      "oddsB": 1.67,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2940,7 +2594,7 @@
       "oddsB": 3.75,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4553,6 +4207,67 @@
        "Age": "22"
       }
      }
+    },
+    {
+     "a": "Kyle Dake",
+     "b": "Abubakr Abakarov",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": true,
+     "notes": "For the RAF Cruiserweight Championship.",
+     "fa": {
+      "name": "Kyle Dake",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kyle_Dake",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 10 in",
+       "Team": "USA"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Wrestling_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_freestyle_74_kg_Award_Ceremony_%E2%80%93_Kyle_Dake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: National Olympic Committee of the Republic of Uzbekistan · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Abubakr Abakarov",
+      "country": "Turkmenistan",
+      "flag": "🇹🇲",
+      "url": "https://en.wikipedia.org/wiki/Abubakr_Abakarov",
+      "stats": {
+       "Age": "27",
+       "Height": "185 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Abubakr_Abakarov_3.JPG/500px-Abubakr_Abakarov_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Johnni DiJulius",
+     "b": "Darrion Caldwell",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Johnni DiJulius",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Darrion Caldwell",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Darrion_Caldwell",
+      "record": "15-7-0",
+      "stats": {
+       "Age": "38",
+       "Height": "5 ft 10 in",
+       "Team": "Sanford MMA"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Darrion_Caldwell_in_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Bruno Massami · CC BY 3.0 (Wikimedia Commons)"
+     }
     }
    ],
    "finished": false
@@ -5128,6 +4843,41 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
      }
+    },
+    {
+     "a": "Kennedy Blades",
+     "b": "Aspen Ladd",
+     "section": "Main card",
+     "weight": "Women's Middleweight",
+     "title": true,
+     "notes": "For the RAF Women's Middleweight Championship.",
+     "fa": {
+      "name": "Kennedy Blades",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
+      "stats": {
+       "Age": "23",
+       "Height": "5 ft 11 in"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Aspen Ladd",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Aspen_Ladd",
+      "record": "12-5-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 6 in",
+       "Team": "MMAGOLD"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aspen_Ladd_UFC229_weigh-in.jpg/500px-Aspen_Ladd_UFC229_weigh-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     }
     }
    ],
    "finished": false
@@ -5210,6 +4960,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796514665827,
- "oddsCreditsLeft": "462"
+ "oddsUpdatedMs": 1796536293484,
+ "oddsCreditsLeft": "460"
 }
