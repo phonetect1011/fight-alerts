@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796572240232,
+ "generatedMs": 1796579437787,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1345,9 +1345,9 @@
    "title": "UFC Fight Night: Adesanya vs. Kopylov",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov",
    "date": "2026-12-05",
-   "startMs": 1796493600000,
-   "timeEstimated": false,
-   "prelimsMs": 1796482800000,
+   "startMs": 1796490000000,
+   "timeEstimated": true,
+   "prelimsMs": 1796479200000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -1746,8 +1746,7 @@
     }
    ],
    "finished": true,
-   "prelimsEstimated": false,
-   "timeSource": "UFC.com"
+   "prelimsEstimated": true
   },
   {
    "id": "one-one-friday-fights-182-the-inner-circle-42",
@@ -2308,7 +2307,7 @@
       "pctA": 57,
       "pctB": 43,
       "oddsA": 1.67,
-      "oddsB": 2.23,
+      "oddsB": 2.21,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2351,9 +2350,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 36,
-      "pctB": 64,
-      "oddsA": 2.6,
+      "pctA": 37,
+      "pctB": 63,
+      "oddsA": 2.59,
       "oddsB": 1.5,
       "tier": "Slight favourite",
       "why": "",
@@ -2394,10 +2393,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 65,
-      "pctB": 35,
-      "oddsA": 1.46,
-      "oddsB": 2.7,
+      "pctA": 66,
+      "pctB": 34,
+      "oddsA": 1.44,
+      "oddsB": 2.83,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2489,8 +2488,8 @@
       "fav": "b",
       "pctA": 33,
       "pctB": 67,
-      "oddsA": 2.94,
-      "oddsB": 1.41,
+      "oddsA": 2.87,
+      "oddsB": 1.42,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2554,13 +2553,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.25,
-      "oddsB": 1.67,
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.15,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2591,11 +2590,11 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.28,
-      "oddsB": 3.75,
+      "oddsA": 1.29,
+      "oddsB": 3.6,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4961,6 +4960,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796557860568,
- "oddsCreditsLeft": "458"
+ "oddsUpdatedMs": 1796579503286,
+ "oddsCreditsLeft": "456"
 }
