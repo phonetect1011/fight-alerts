@@ -138,23 +138,6 @@
    },
    {
     "times": {
-     "main": 1796493600000,
-     "prelims": 1796482800000
-    },
-    "title": "Adesanya vs Kopylov",
-    "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
-   },
-   {
-    "times": {
-     "early": 1797112800000,
-     "main": 1797127200000,
-     "prelims": 1797120000000
-    },
-    "title": "Oliveira vs Lopes",
-    "url": "https://www.ufc.com/event/ufc-335"
-   },
-   {
-    "times": {
      "main": 1800147600000,
      "prelims": 1800136800000
     },
@@ -201,6 +184,22 @@
     },
     "title": "TBD vs TBD",
     "url": "https://www.ufc.com/event/ufc-337"
+   },
+   {
+    "times": {
+     "main": 1803776400000,
+     "prelims": 1803765600000
+    },
+    "title": "TBD vs TBD",
+    "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+   },
+   {
+    "times": {
+     "main": 1796493600000,
+     "prelims": 1796482800000
+    },
+    "title": "Adesanya vs Kopylov",
+    "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
    },
    {
     "times": {
@@ -259,15 +258,8 @@
     },
     "title": "Allen vs Duncan",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
-   },
-   {
-    "times": {
-     "main": 1791072000000
-    },
-    "title": "Silva vs Wang",
-    "url": "https://www.ufc.com/event/ufc-332"
    }
   ],
-  "checked": 1796593855089
+  "checked": 1796601061886
  }
 }

@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796593836312,
+ "generatedMs": 1796601039882,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2307,7 +2307,7 @@
       "pctA": 57,
       "pctB": 43,
       "oddsA": 1.67,
-      "oddsB": 2.21,
+      "oddsB": 2.23,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2350,9 +2350,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 37,
-      "pctB": 63,
-      "oddsA": 2.59,
+      "pctA": 36,
+      "pctB": 64,
+      "oddsA": 2.6,
       "oddsB": 1.5,
       "tier": "Slight favourite",
       "why": "",
@@ -2393,10 +2393,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 66,
-      "pctB": 34,
-      "oddsA": 1.44,
-      "oddsB": 2.83,
+      "pctA": 67,
+      "pctB": 33,
+      "oddsA": 1.42,
+      "oddsB": 2.89,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2452,7 +2452,7 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.17,
+      "oddsA": 3.23,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
@@ -2488,7 +2488,7 @@
       "fav": "b",
       "pctA": 33,
       "pctB": 67,
-      "oddsA": 2.87,
+      "oddsA": 2.9,
       "oddsB": 1.42,
       "tier": "Clear favourite",
       "why": "",
@@ -2521,7 +2521,7 @@
       "fav": "b",
       "pctA": 27,
       "pctB": 73,
-      "oddsA": 3.5,
+      "oddsA": 3.58,
       "oddsB": 1.3,
       "tier": "Clear favourite",
       "why": "",
@@ -2553,10 +2553,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.15,
-      "oddsB": 1.69,
+      "pctA": 42,
+      "pctB": 58,
+      "oddsA": 2.24,
+      "oddsB": 1.65,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2591,7 +2591,7 @@
       "pctA": 74,
       "pctB": 26,
       "oddsA": 1.29,
-      "oddsB": 3.6,
+      "oddsB": 3.67,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -4960,6 +4960,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796579503286,
- "oddsCreditsLeft": "456"
+ "oddsUpdatedMs": 1796601061746,
+ "oddsCreditsLeft": "454"
 }
