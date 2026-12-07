@@ -69,7 +69,7 @@
   ]
  },
  "2026-12-18": {
-  "checked": 1796629887264,
+  "checked": 1796680265094,
   "events": [
    {
     "strEvent": "We Love Wrestling Live In Borken",
@@ -80,7 +80,7 @@
   ]
  },
  "2026-12-19": {
-  "checked": 1796629887264,
+  "checked": 1796680265094,
   "events": [
    {
     "strEvent": "26th Anniversary",
@@ -237,6 +237,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1796673062973
+  "checked": 1796680265094
  }
 }
