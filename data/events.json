@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796622640911,
+ "generatedMs": 1796629837514,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2367,6 +2367,32 @@
       "name": "Dzhabir Dzhabrailov",
       "country": "Turkey",
       "flag": "🇹🇷"
+     }
+    },
+    {
+     "a": "Ok Rae-yoon",
+     "b": "Enzo Sanchez",
+     "section": "Main card",
+     "weight": "Lightweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ok Rae-yoon",
+      "country": "South Korea",
+      "flag": "🇰🇷",
+      "url": "https://en.wikipedia.org/wiki/Ok_Rae-yoon",
+      "record": "17-6-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 0 in",
+       "Reach": "75 in",
+       "Team": "Busan Team MAD"
+      }
+     },
+     "fb": {
+      "name": "Enzo Sanchez",
+      "country": "Argentina",
+      "flag": "🇦🇷"
      }
     },
     {
