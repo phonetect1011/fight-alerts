@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796608238937,
+ "generatedMs": 1796615446349,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -736,8 +736,8 @@
    "title": "ONE Friday Fights 181: Petsangwan vs. Jomhod / The Inner Circle 41",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_181_%26_The_Inner_Circle_41",
    "date": "2026-12-04",
-   "startMs": 1796391000000,
-   "timeEstimated": false,
+   "startMs": 1796387400000,
+   "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1076,8 +1076,7 @@
      }
     }
    ],
-   "finished": true,
-   "timeSource": "TheSportsDB"
+   "finished": true
   },
   {
    "id": "bkfc-bkfc-fight-night-hershey-pague-vs-richman",
@@ -2530,6 +2529,41 @@
      }
     },
     {
+     "a": "Quentin Pasley",
+     "b": "Junior Tafa",
+     "section": "Early prelims",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Quentin Pasley",
+      "record": "4-0-0"
+     },
+     "fb": {
+      "name": "Junior Tafa",
+      "url": "https://en.wikipedia.org/wiki/Junior_Tafa",
+      "nickname": "The Juggernaut",
+      "record": "7-6-0",
+      "stats": {
+       "Age": "30",
+       "Height": "6 ft 3 in",
+       "Reach": "72 in",
+       "Team": "Soma Fight Club"
+      }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 74,
+      "pctB": 26,
+      "oddsA": 1.29,
+      "oddsB": 3.67,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 12 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
      "a": "Jacqueline Cavalcanti",
      "b": "Michelle Montague",
      "section": "Early prelims",
@@ -2564,37 +2598,27 @@
      }
     },
     {
-     "a": "Quentin Pasley",
-     "b": "Junior Tafa",
+     "a": "Malcolm Wellmaker",
+     "b": "John Yannis",
      "section": "Early prelims",
-     "weight": "Light Heavyweight",
+     "weight": "Featherweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Quentin Pasley",
-      "record": "4-0-0"
+      "name": "Malcolm Wellmaker"
      },
      "fb": {
-      "name": "Junior Tafa",
-      "url": "https://en.wikipedia.org/wiki/Junior_Tafa",
-      "nickname": "The Juggernaut",
-      "record": "7-6-0",
-      "stats": {
-       "Age": "30",
-       "Height": "6 ft 3 in",
-       "Reach": "72 in",
-       "Team": "Soma Fight Club"
-      }
+      "name": "John Yannis"
      },
      "pred": {
       "fav": "a",
-      "pctA": 74,
-      "pctB": 26,
-      "oddsA": 1.29,
-      "oddsB": 3.67,
-      "tier": "Clear favourite",
+      "pctA": 61,
+      "pctB": 39,
+      "oddsA": 1.54,
+      "oddsB": 2.48,
+      "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 6 bookmakers",
       "source": "Bookmaker odds"
      }
     },
