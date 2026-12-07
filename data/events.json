@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796680247084,
+ "generatedMs": 1796687147051,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1919,6 +1919,47 @@
      }
     },
     {
+     "a": "King Green",
+     "b": "Jared Gordon",
+     "section": "Main card",
+     "weight": "Catchweight (165 lbs)",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "King Green",
+      "url": "https://en.wikipedia.org/wiki/King_Green",
+      "record": "36-18-1",
+      "stats": {
+       "Age": "40",
+       "Height": "5 ft 10 in",
+       "Reach": "71 in",
+       "Team": "Pinnacle MMA"
+      }
+     },
+     "fb": {
+      "name": "Jared Gordon",
+      "url": "https://en.wikipedia.org/wiki/Jared_Gordon",
+      "record": "21-10-0",
+      "stats": {
+       "Age": "38",
+       "Height": "5 ft 9 in",
+       "Reach": "68 in",
+       "Team": "Kill Cliff FC"
+      }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 68,
+      "pctB": 32,
+      "oddsA": 1.42,
+      "oddsB": 2.94,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 8 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
      "a": "Damian Pinas",
      "b": "Christopher Ewert",
      "section": "Main card",
@@ -1938,24 +1979,24 @@
      },
      "fb": {
       "name": "Christopher Ewert",
-      "record": "7-1-0"
+      "record": "9-2-0"
      },
      "pred": {
       "fav": "a",
-      "pctA": 80,
-      "pctB": 20,
+      "pctA": 81,
+      "pctB": 19,
       "oddsA": 1.12,
       "oddsB": 6.25,
       "tier": "Heavy favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
     {
      "a": "Kyler Phillips",
      "b": "Ethyn Ewing",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
      "notes": "",
@@ -2012,11 +2053,11 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 34,
-      "pctB": 66,
-      "oddsA": 2.8,
-      "oddsB": 1.44,
-      "tier": "Clear favourite",
+      "pctA": 39,
+      "pctB": 61,
+      "oddsA": 2.51,
+      "oddsB": 1.53,
+      "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
@@ -2116,7 +2157,7 @@
       "fav": "b",
       "pctA": 41,
       "pctB": 59,
-      "oddsA": 2.3,
+      "oddsA": 2.35,
       "oddsB": 1.62,
       "tier": "Slight favourite",
       "why": "",
@@ -2141,11 +2182,46 @@
       "fav": "a",
       "pctA": 60,
       "pctB": 40,
-      "oddsA": 1.56,
-      "oddsB": 2.42,
+      "oddsA": 1.57,
+      "oddsB": 2.4,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 11 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Angela Hill",
+     "b": "Shanelle Dyer",
+     "section": "Early prelims",
+     "weight": "Women's Strawweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Angela Hill",
+      "url": "https://en.wikipedia.org/wiki/Angela_Hill",
+      "record": "19-16-0",
+      "stats": {
+       "Age": "41",
+       "Height": "5 ft 3 in",
+       "Team": "Alliance MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Angela_Hill_victorious_at_Friday_Night_Fights.jpg/500px-Angela_Hill_victorious_at_Friday_Night_Fights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Friday Night Fights MuayThai · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Shanelle Dyer",
+      "record": "8-1-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 32,
+      "pctB": 68,
+      "oddsA": 3.0,
+      "oddsB": 1.39,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3345,10 +3421,10 @@
       "pctA": 58,
       "pctB": 42,
       "oddsA": 1.65,
-      "oddsB": 2.3,
+      "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 3 bookmakers",
+      "crowd": "Average of 6 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3958,8 +4034,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
+      "pctA": 61,
+      "pctB": 39,
       "oddsA": 1.58,
       "oddsB": 2.39,
       "tier": "Slight favourite",
@@ -4555,6 +4631,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796665858951,
- "oddsCreditsLeft": "448"
+ "oddsUpdatedMs": 1796687176088,
+ "oddsCreditsLeft": "446"
 }
