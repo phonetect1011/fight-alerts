@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796637039844,
+ "generatedMs": 1796644240312,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1819,13 +1819,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
-      "oddsA": 1.67,
-      "oddsB": 2.21,
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.65,
+      "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1871,7 +1871,7 @@
       "oddsB": 1.5,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1911,10 +1911,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.87,
+      "oddsB": 2.88,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1942,13 +1942,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 81,
-      "pctB": 19,
+      "pctA": 80,
+      "pctB": 20,
       "oddsA": 1.12,
       "oddsB": 6.25,
       "tier": "Heavy favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1978,11 +1978,11 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.16,
+      "oddsA": 3.15,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2012,13 +2012,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 33,
-      "pctB": 67,
-      "oddsA": 2.89,
+      "pctA": 34,
+      "pctB": 66,
+      "oddsA": 2.85,
       "oddsB": 1.42,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2047,7 +2047,7 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.55,
+      "oddsA": 3.6,
       "oddsB": 1.3,
       "tier": "Clear favourite",
       "why": "",
@@ -2080,10 +2080,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 74,
-      "pctB": 26,
-      "oddsA": 1.29,
-      "oddsB": 3.7,
+      "pctA": 75,
+      "pctB": 25,
+      "oddsA": 1.28,
+      "oddsB": 3.8,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2114,10 +2114,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.23,
-      "oddsB": 1.65,
+      "pctA": 42,
+      "pctB": 58,
+      "oddsA": 2.25,
+      "oddsB": 1.63,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2141,8 +2141,8 @@
       "fav": "a",
       "pctA": 61,
       "pctB": 39,
-      "oddsA": 1.54,
-      "oddsB": 2.46,
+      "oddsA": 1.56,
+      "oddsB": 2.45,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 8 bookmakers",
@@ -2269,7 +2269,7 @@
       "flag": "🇨🇳",
       "url": "https://en.wikipedia.org/wiki/Zhao_Chongyang",
       "nickname": "The Harvester",
-      "record": "41-19-0",
+      "record": "42-19-0",
       "stats": {
        "Age": "29",
        "Height": "1.72 m",
@@ -3899,10 +3899,10 @@
       "pctA": 54,
       "pctB": 46,
       "oddsA": 1.75,
-      "oddsB": 2.06,
+      "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3943,10 +3943,10 @@
       "pctA": 60,
       "pctB": 40,
       "oddsA": 1.58,
-      "oddsB": 2.39,
+      "oddsB": 2.38,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4537,6 +4537,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796622661787,
- "oddsCreditsLeft": "452"
+ "oddsUpdatedMs": 1796644272155,
+ "oddsCreditsLeft": "450"
 }
