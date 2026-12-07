@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796644240312,
+ "generatedMs": 1796651442878,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2275,6 +2275,24 @@
        "Height": "1.72 m",
        "Team": "X-Level Fighting Club"
       }
+     }
+    },
+    {
+     "a": "Olivia Bahsous",
+     "b": "Rabiatul Yunus",
+     "section": "The Inner Circle 43",
+     "weight": "Women's 102 lbs Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Olivia Bahsous",
+      "country": "Canada",
+      "flag": "🇨🇦"
+     },
+     "fb": {
+      "name": "Rabiatul Yunus",
+      "country": "Malaysia",
+      "flag": "🇲🇾"
      }
     }
    ],
