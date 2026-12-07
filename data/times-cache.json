@@ -1,27 +1,4 @@
 {
- "2026-12-04": {
-  "checked": 1796474492674,
-  "events": [
-   {
-    "strEvent": "World Tag League Day 9",
-    "strLeague": "NJPW",
-    "strTimeLocal": "18:30:00",
-    "strTimestamp": "2026-12-04T09:30:00"
-   },
-   {
-    "strEvent": "ONE Friday Fights 181 Petsangwan vs Jomhod",
-    "strLeague": "ONE",
-    "strTimeLocal": "20:30:00",
-    "strTimestamp": "2026-12-04T13:30:00"
-   },
-   {
-    "strEvent": "ONE The Inner Circle 41",
-    "strLeague": "ONE",
-    "strTimeLocal": "18:30:00",
-    "strTimestamp": "2026-12-04T11:30:00"
-   }
-  ]
- },
  "2026-12-05": {
   "checked": 1796572260134,
   "events": [
@@ -260,6 +237,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1796601061886
+  "checked": 1796608259635
  }
 }
