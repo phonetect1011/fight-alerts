@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796729450324,
+ "generatedMs": 1796736664816,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2043,7 +2043,7 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.89,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2084,10 +2084,10 @@
       "pctA": 68,
       "pctB": 32,
       "oddsA": 1.42,
-      "oddsB": 2.94,
+      "oddsB": 2.95,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2118,7 +2118,7 @@
       "pctA": 82,
       "pctB": 18,
       "oddsA": 1.12,
-      "oddsB": 6.38,
+      "oddsB": 6.5,
       "tier": "Heavy favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -2187,7 +2187,7 @@
       "fav": "b",
       "pctA": 38,
       "pctB": 62,
-      "oddsA": 2.51,
+      "oddsA": 2.5,
       "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
@@ -2256,7 +2256,7 @@
       "pctA": 74,
       "pctB": 26,
       "oddsA": 1.29,
-      "oddsB": 3.6,
+      "oddsB": 3.62,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2352,10 +2352,10 @@
       "pctA": 32,
       "pctB": 68,
       "oddsA": 3.0,
-      "oddsB": 1.38,
+      "oddsB": 1.39,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2503,6 +2503,24 @@
       "name": "Rabiatul Yunus",
       "country": "Malaysia",
       "flag": "🇲🇾"
+     }
+    },
+    {
+     "a": "Jaradchai Maxjandee",
+     "b": "Sandro Bosi",
+     "section": "The Inner Circle 43",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Jaradchai Maxjandee",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Sandro Bosi",
+      "country": "France",
+      "flag": "🇫🇷"
      }
     }
    ],
@@ -4765,6 +4783,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796715143285,
- "oddsCreditsLeft": "444"
+ "oddsUpdatedMs": 1796736748062,
+ "oddsCreditsLeft": "442"
 }
