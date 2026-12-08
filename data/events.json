@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796700663303,
+ "generatedMs": 1796707847093,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1298,7 +1298,7 @@
      "section": "ONE Friday Fights 182",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Korpai Sor. Yingcharoenkarnchang",
       "country": "Thailand",
@@ -1307,6 +1307,138 @@
      "fb": {
       "name": "Sonrak Fairtex",
       "country": "MMR"
+     }
+    },
+    {
+     "a": "Khunponnoi Sor.Sommai",
+     "b": "Saw Min Min",
+     "section": "ONE Friday Fights 182",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Khunponnoi Sor.Sommai",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Saw Min Min",
+      "country": "MMR"
+     }
+    },
+    {
+     "a": "Petchsiam Jor.Pattreya",
+     "b": "Jung Hyun-woo",
+     "section": "ONE Friday Fights 182",
+     "weight": "Strawweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Petchsiam Jor.Pattreya",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "url": "https://en.wikipedia.org/wiki/Petchsiam_Jor.Pattreya",
+      "record": "78-19-1",
+      "stats": {
+       "Age": "22",
+       "Height": "170cm",
+       "Team": "Chor.Patthriya"
+      }
+     },
+     "fb": {
+      "name": "Jung Hyun-woo",
+      "country": "South Korea",
+      "flag": "🇰🇷"
+     }
+    },
+    {
+     "a": "Rasul Rahimov",
+     "b": "Moses Mokharidx",
+     "section": "ONE Friday Fights 182",
+     "weight": "Bantamweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Rasul Rahimov",
+      "country": "Azerbaijan",
+      "flag": "🇦🇿"
+     },
+     "fb": {
+      "name": "Moses Mokharidx",
+      "country": "South Africa",
+      "flag": "🇿🇦"
+     }
+    },
+    {
+     "a": "Chalamkhao Sitkhunma",
+     "b": "Jordan Willson",
+     "section": "ONE Friday Fights 182",
+     "weight": "Bantamweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chalamkhao Sitkhunma",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Jordan Willson",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Bakjo Sitkhunma",
+     "b": "Fergus Smith",
+     "section": "ONE Friday Fights 182",
+     "weight": "Strawweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Bakjo Sitkhunma",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Fergus Smith",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "A'Keitheon Whitner",
+     "b": "Go Todoroki",
+     "section": "ONE Friday Fights 182",
+     "weight": "Featherweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "A'Keitheon Whitner",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Go Todoroki",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Doniyor Akhmatov",
+     "b": "Tomoki Sato",
+     "section": "ONE Friday Fights 182",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Doniyor Akhmatov",
+      "country": "Uzbekistan",
+      "flag": "🇺🇿"
+     },
+     "fb": {
+      "name": "Tomoki Sato",
+      "country": "Japan",
+      "flag": "🇯🇵"
      }
     },
     {
@@ -1384,6 +1516,24 @@
      }
     },
     {
+     "a": "Aziz Calim",
+     "b": "Idzham Ramlan",
+     "section": "The Inner Circle 42",
+     "weight": "Strawweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Aziz Calim",
+      "country": "Indonesia",
+      "flag": "🇮🇩"
+     },
+     "fb": {
+      "name": "Idzham Ramlan",
+      "country": "Malaysia",
+      "flag": "🇲🇾"
+     }
+    },
+    {
      "a": "Songchainoi Kiatsongrit",
      "b": "Rifdean Masdor",
      "section": "The Inner Circle 42",
@@ -1414,7 +1564,7 @@
      "section": "The Inner Circle 42",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "|}",
      "fa": {
       "name": "Johan Ghazali",
       "country": "Malaysia",
@@ -1433,24 +1583,6 @@
       "name": "Johan Estupiñan",
       "country": "Colombia",
       "flag": "🇨🇴"
-     }
-    },
-    {
-     "a": "Aziz Calim",
-     "b": "Idzham Ramlan",
-     "section": "The Inner Circle 42",
-     "weight": "Strawweight Kickboxing",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Aziz Calim",
-      "country": "Indonesia",
-      "flag": "🇮🇩"
-     },
-     "fb": {
-      "name": "Idzham Ramlan",
-      "country": "Malaysia",
-      "flag": "🇲🇾"
      }
     }
    ],
