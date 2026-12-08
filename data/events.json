@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796751053665,
+ "generatedMs": 1796758248925,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -197,7 +197,14 @@
      "fa": {
       "name": "Duangdawnoi Looksaikongdin",
       "country": "Thailand",
-      "flag": "🇹🇭"
+      "flag": "🇹🇭",
+      "url": "https://en.wikipedia.org/wiki/Duangdawnoi_Looksaikongdin",
+      "record": "36-14-3",
+      "stats": {
+       "Age": "28",
+       "Height": "158cm",
+       "Team": "Looksaikongdin Boxing Camp"
+      }
      },
      "fb": {
       "name": "Misaki Morita",
@@ -1951,9 +1958,9 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
-      "oddsA": 1.67,
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.65,
       "oddsB": 2.23,
       "tier": "Slight favourite",
       "why": "",
@@ -1997,10 +2004,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 37,
-      "pctB": 63,
-      "oddsA": 2.6,
-      "oddsB": 1.5,
+      "pctA": 38,
+      "pctB": 62,
+      "oddsA": 2.5,
+      "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2081,13 +2088,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 68,
-      "pctB": 32,
+      "pctA": 67,
+      "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.95,
+      "oddsB": 2.92,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 10 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2115,13 +2122,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 82,
-      "pctB": 18,
-      "oddsA": 1.12,
-      "oddsB": 6.5,
+      "pctA": 86,
+      "pctB": 14,
+      "oddsA": 1.1,
+      "oddsB": 7.0,
       "tier": "Heavy favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2151,7 +2158,7 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.19,
+      "oddsA": 3.2,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
@@ -2188,7 +2195,7 @@
       "pctA": 38,
       "pctB": 62,
       "oddsA": 2.5,
-      "oddsB": 1.53,
+      "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2220,7 +2227,7 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.62,
+      "oddsA": 3.65,
       "oddsB": 1.29,
       "tier": "Clear favourite",
       "why": "",
@@ -2289,8 +2296,8 @@
       "fav": "b",
       "pctA": 41,
       "pctB": 59,
-      "oddsA": 2.35,
-      "oddsB": 1.6,
+      "oddsA": 2.3,
+      "oddsB": 1.63,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2314,13 +2321,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.57,
-      "oddsB": 2.4,
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.64,
+      "oddsB": 2.26,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4783,6 +4790,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796736748062,
- "oddsCreditsLeft": "442"
+ "oddsUpdatedMs": 1796758268934,
+ "oddsCreditsLeft": "440"
 }
