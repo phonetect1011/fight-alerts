@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796743849077,
+ "generatedMs": 1796751053665,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2527,9 +2527,9 @@
    "finished": false
   },
   {
-   "id": "one-one-fight-night-50",
+   "id": "one-one-fight-night-50-bravo-vs-kouyate",
    "promotion": "ONE",
-   "title": "ONE Fight Night 50",
+   "title": "ONE Fight Night 50: Bravo vs. Kouyate",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Fight_Night_50",
    "date": "2026-12-19",
    "startMs": 1797642000000,
@@ -2540,7 +2540,7 @@
     {
      "a": "Bampara Kouyate",
      "b": "Ricardo Bravo",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Featherweight Muay Thai",
      "title": false,
      "notes": "",
@@ -2558,7 +2558,7 @@
     {
      "a": "Diogo Reis",
      "b": "Carlos Oliveira",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Flyweight Submission Grappling",
      "title": true,
      "notes": "For the ONE Flyweight Submission Grappling World Championship.",
@@ -2583,7 +2583,7 @@
     {
      "a": "Suablack Tor.Pran49",
      "b": "Jhordan Estupiñan",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
@@ -2599,26 +2599,27 @@
      }
     },
     {
-     "a": "Maurice Abévi",
-     "b": "Dzhabir Dzhabrailov",
-     "section": "Main card",
-     "weight": "Welterweight MMA",
+     "a": "Antonio Cesar",
+     "b": "Viet Anh Do",
+     "section": "ONE Fight Night 50",
+     "weight": "Flyweight MMA",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Maurice Abévi",
-      "country": "CHE"
+      "name": "Antonio Cesar",
+      "country": "Brazil",
+      "flag": "🇧🇷"
      },
      "fb": {
-      "name": "Dzhabir Dzhabrailov",
-      "country": "Turkey",
-      "flag": "🇹🇷"
+      "name": "Viet Anh Do",
+      "country": "Vietnam",
+      "flag": "🇻🇳"
      }
     },
     {
      "a": "Ok Rae-yoon",
      "b": "Enzo Sanchez",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Lightweight MMA",
      "title": false,
      "notes": "",
@@ -2642,16 +2643,16 @@
      }
     },
     {
-     "a": "Selina Flores",
+     "a": "Yu Yau Pui",
      "b": "Kana Morimoto",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Women's Atomweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Selina Flores",
-      "country": "United States",
-      "flag": "🇺🇸"
+      "name": "Yu Yau Pui",
+      "country": "Hong Kong",
+      "flag": "🇭🇰"
      },
      "fb": {
       "name": "Kana Morimoto",
@@ -2667,9 +2668,27 @@
      }
     },
     {
+     "a": "João Pedro Dantas",
+     "b": "Adlan Umarov",
+     "section": "ONE Fight Night 50",
+     "weight": "Featherweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "João Pedro Dantas",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     },
+     "fb": {
+      "name": "Adlan Umarov",
+      "country": "Kazakhstan",
+      "flag": "🇰🇿"
+     }
+    },
+    {
      "a": "Ferrari Fairtex",
      "b": "Denis Souza Jr.",
-     "section": "Main card",
+     "section": "ONE Fight Night 50",
      "weight": "Bantamweight Kickboxing",
      "title": false,
      "notes": "",
@@ -2699,39 +2718,20 @@
      }
     },
     {
-     "a": "Antonio Cesar",
-     "b": "Viet Anh Do",
-     "section": "Main card",
-     "weight": "Flyweight MMA",
+     "a": "Maurice Abévi",
+     "b": "Dzhabir Dzhabrailov",
+     "section": "ONE Fight Night 50",
+     "weight": "Welterweight MMA",
      "title": false,
-     "notes": "",
+     "notes": "|}",
      "fa": {
-      "name": "Antonio Cesar",
-      "country": "Brazil",
-      "flag": "🇧🇷"
+      "name": "Maurice Abévi",
+      "country": "CHE"
      },
      "fb": {
-      "name": "Viet Anh Do",
-      "country": "Vietnam",
-      "flag": "🇻🇳"
-     }
-    },
-    {
-     "a": "João Pedro Dantas",
-     "b": "Adlan Umarov",
-     "section": "Main card",
-     "weight": "Featherweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "João Pedro Dantas",
-      "country": "Brazil",
-      "flag": "🇧🇷"
-     },
-     "fb": {
-      "name": "Adlan Umarov",
-      "country": "Kazakhstan",
-      "flag": "🇰🇿"
+      "name": "Dzhabir Dzhabrailov",
+      "country": "Turkey",
+      "flag": "🇹🇷"
      }
     }
    ],
