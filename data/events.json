@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796707847093,
+ "generatedMs": 1796715048336,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1957,7 +1957,7 @@
       "oddsB": 2.23,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2115,13 +2115,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 81,
-      "pctB": 19,
+      "pctA": 82,
+      "pctB": 18,
       "oddsA": 1.12,
-      "oddsB": 6.25,
+      "oddsB": 6.38,
       "tier": "Heavy favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2185,8 +2185,8 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 39,
-      "pctB": 61,
+      "pctA": 38,
+      "pctB": 62,
       "oddsA": 2.51,
       "oddsB": 1.53,
       "tier": "Slight favourite",
@@ -2220,11 +2220,11 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.6,
-      "oddsB": 1.3,
+      "oddsA": 3.62,
+      "oddsB": 1.29,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2255,8 +2255,8 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.28,
-      "oddsB": 3.75,
+      "oddsA": 1.29,
+      "oddsB": 3.6,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2290,10 +2290,10 @@
       "pctA": 41,
       "pctB": 59,
       "oddsA": 2.35,
-      "oddsB": 1.62,
+      "oddsB": 1.6,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2305,10 +2305,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Malcolm Wellmaker"
+      "name": "Malcolm Wellmaker",
+      "record": "10-3-0"
      },
      "fb": {
-      "name": "John Yannis"
+      "name": "John Yannis",
+      "record": "10-5-0"
      },
      "pred": {
       "fav": "a",
@@ -2350,10 +2352,10 @@
       "pctA": 32,
       "pctB": 68,
       "oddsA": 3.0,
-      "oddsB": 1.39,
+      "oddsB": 1.38,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 10 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4407,7 +4409,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4763,6 +4765,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796687176088,
- "oddsCreditsLeft": "446"
+ "oddsUpdatedMs": 1796715143285,
+ "oddsCreditsLeft": "444"
 }

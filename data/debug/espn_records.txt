@@ -1,4 +1,4 @@
-ESPN records: filled 65, still missing 22
+ESPN records: filled 67, still missing 20
 
   + Luke Riley: 15-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Gabriel Santos: 12-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
@@ -41,8 +41,8 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   + Cody Haddon: 9-1-0  (UFC 335: Oliveira vs. Lopes)
   + Quentin Pasley: 4-0-0  (UFC 335: Oliveira vs. Lopes)
   + Michelle Montague: 8-0-0  (UFC 335: Oliveira vs. Lopes)
-  - Malcolm Wellmaker: not found on ESPN  (UFC 335: Oliveira vs. Lopes)
-  - John Yannis: not found on ESPN  (UFC 335: Oliveira vs. Lopes)
+  + Malcolm Wellmaker: 10-3-0  (UFC 335: Oliveira vs. Lopes)
+  + John Yannis: 10-5-0  (UFC 335: Oliveira vs. Lopes)
   + Shanelle Dyer: 8-1-0  (UFC 335: Oliveira vs. Lopes)
   - Roque Conceição Jr.: not found on ESPN  (UFC 335: Oliveira vs. Lopes)
   + Nilson Rojas: 9-1-0  (UFC 335: Oliveira vs. Lopes)
