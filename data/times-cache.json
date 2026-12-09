@@ -1,6 +1,6 @@
 {
  "2026-12-11": {
-  "checked": 1796808671742,
+  "checked": 1796858463760,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -11,8 +11,8 @@
    {
     "strEvent": "SmackDown #1425",
     "strLeague": "WWE",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-11T00:00:00"
+    "strTimeLocal": "20:00:00",
+    "strTimestamp": "2026-12-11T12:00:00"
    },
    {
     "strEvent": "158 A Night On The Naughty List",
@@ -23,7 +23,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796808671742,
+  "checked": 1796858463760,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -34,8 +34,8 @@
    {
     "strEvent": "Wrestlepalooza",
     "strLeague": "WWE",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-12T00:00:00"
+    "strTimeLocal": "20:00:00",
+    "strTimestamp": "2026-12-12T12:00:00"
    },
    {
     "strEvent": "UFC 335 Oliveira vs Lopes",
@@ -204,16 +204,8 @@
     },
     "title": "Buckley vs Malott",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
-   },
-   {
-    "times": {
-     "main": 1791676800000,
-     "prelims": 1791666000000
-    },
-    "title": "Allen vs Duncan",
-    "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1796851256865
+  "checked": 1796858463760
  }
 }
