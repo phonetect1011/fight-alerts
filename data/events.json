@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796772654781,
+ "generatedMs": 1796779845759,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1958,9 +1958,9 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 58,
-      "pctB": 42,
-      "oddsA": 1.65,
+      "pctA": 57,
+      "pctB": 43,
+      "oddsA": 1.67,
       "oddsB": 2.23,
       "tier": "Slight favourite",
       "why": "",
@@ -2050,7 +2050,7 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.9,
+      "oddsB": 2.91,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2156,10 +2156,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 30,
-      "pctB": 70,
-      "oddsA": 3.2,
-      "oddsB": 1.36,
+      "pctA": 29,
+      "pctB": 71,
+      "oddsA": 3.23,
+      "oddsB": 1.35,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2296,8 +2296,8 @@
       "fav": "b",
       "pctA": 41,
       "pctB": 59,
-      "oddsA": 2.3,
-      "oddsB": 1.63,
+      "oddsA": 2.33,
+      "oddsB": 1.62,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2323,8 +2323,8 @@
       "fav": "a",
       "pctA": 58,
       "pctB": 42,
-      "oddsA": 1.64,
-      "oddsB": 2.26,
+      "oddsA": 1.65,
+      "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2872,7 +2872,7 @@
       "rank": "C",
       "url": "https://en.wikipedia.org/wiki/Real_Woods",
       "stats": {
-       "Age": "26",
+       "Age": "27",
        "Height": "5 ft 7 in"
       }
      },
@@ -4149,10 +4149,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
-      "oddsA": 1.75,
-      "oddsB": 2.06,
+      "pctA": 53,
+      "pctB": 47,
+      "oddsA": 1.8,
+      "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -4790,6 +4790,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796758268934,
- "oddsCreditsLeft": "440"
+ "oddsUpdatedMs": 1796779868916,
+ "oddsCreditsLeft": "438"
 }
