@@ -1,6 +1,6 @@
 {
  "2026-12-11": {
-  "checked": 1796858463760,
+  "checked": 1796901665660,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -23,7 +23,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796858463760,
+  "checked": 1796901665660,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -212,6 +212,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    }
   ],
-  "checked": 1796894464274
+  "checked": 1796901665660
  }
 }
