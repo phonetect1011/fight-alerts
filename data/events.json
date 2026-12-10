@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796908844551,
+ "generatedMs": 1796916043831,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1271,9 +1271,9 @@
    "prelimsEstimated": true
   },
   {
-   "id": "one-one-friday-fights-182-the-inner-circle-42",
+   "id": "one-one-friday-fights-182-dedduanglek-vs-dotsenko-the-inner-circle-42",
    "promotion": "ONE",
-   "title": "ONE Friday Fights 182 / The Inner Circle 42",
+   "title": "ONE Friday Fights 182: Dedduanglek vs. Dotsenko / The Inner Circle 42",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_182_%26_The_Inner_Circle_42",
    "date": "2026-12-11",
    "startMs": 1796992200000,
@@ -1378,20 +1378,20 @@
     },
     {
      "a": "Chalamkhao Sitkhunma",
-     "b": "Jordan Willson",
+     "b": "Slatan Jitmuangnon",
      "section": "ONE Friday Fights 182",
      "weight": "Bantamweight Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "Only 142 lbs limit, Chalamkhao missed weight (144.2 lb).",
      "fa": {
       "name": "Chalamkhao Sitkhunma",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Jordan Willson",
-      "country": "United States",
-      "flag": "🇺🇸"
+      "name": "Slatan Jitmuangnon",
+      "country": "Thailand",
+      "flag": "🇹🇭"
      }
     },
     {
@@ -1454,12 +1454,11 @@
      "section": "The Inner Circle 42",
      "weight": "Featherweight MMA",
      "title": true,
-     "notes": "For the ONE Featherweight World Championship.",
+     "notes": "For the vacant ONE Featherweight World Championship. Tang missed weight (159.4 lb) and was stripped the title and Baatarkhuu only eligible win the title.",
      "fa": {
       "name": "Tang Kai",
       "country": "China",
       "flag": "🇨🇳",
-      "rank": "C",
       "url": "https://en.wikipedia.org/wiki/Tang_Kai",
       "record": "20-3-0",
       "stats": {
