@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796923250766,
+ "generatedMs": 1796930451377,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1580,8 +1580,8 @@
       "record": "7-3-0",
       "stats": {
        "Age": "20",
-       "Height": "170 cm",
-       "Reach": "165 cm",
+       "Height": "171 cm",
+       "Reach": "173 cm",
        "Team": "Rentap Muaythai Gym"
       }
      },
@@ -2003,10 +2003,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 38,
-      "pctB": 62,
-      "oddsA": 2.5,
-      "oddsB": 1.54,
+      "pctA": 39,
+      "pctB": 61,
+      "oddsA": 2.47,
+      "oddsB": 1.55,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2090,7 +2090,7 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.95,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2121,10 +2121,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 84,
-      "pctB": 16,
-      "oddsA": 1.09,
-      "oddsB": 7.0,
+      "pctA": 85,
+      "pctB": 15,
+      "oddsA": 1.08,
+      "oddsB": 8.5,
       "tier": "Heavy favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2261,7 +2261,7 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.28,
+      "oddsA": 1.29,
       "oddsB": 3.75,
       "tier": "Clear favourite",
       "why": "",
@@ -2296,7 +2296,7 @@
       "pctA": 41,
       "pctB": 59,
       "oddsA": 2.35,
-      "oddsB": 1.6,
+      "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2320,9 +2320,9 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 58,
-      "pctB": 42,
-      "oddsA": 1.64,
+      "pctA": 59,
+      "pctB": 41,
+      "oddsA": 1.62,
       "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
@@ -4471,13 +4471,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.2,
-      "oddsB": 1.67,
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.19,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4902,6 +4902,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796908866360,
- "oddsCreditsLeft": "426"
+ "oddsUpdatedMs": 1796930473341,
+ "oddsCreditsLeft": "424"
 }
