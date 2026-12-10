@@ -46,18 +46,24 @@
   ]
  },
  "2026-12-18": {
-  "checked": 1796823075300,
+  "checked": 1796872869819,
   "events": [
    {
     "strEvent": "We Love Wrestling Live In Borken",
     "strLeague": "wXw",
     "strTimeLocal": "",
     "strTimestamp": "2026-12-18T00:00:00"
+   },
+   {
+    "strEvent": "SmackDown #1426",
+    "strLeague": "WWE",
+    "strTimeLocal": "",
+    "strTimestamp": "2026-12-18T00:00:00"
    }
   ]
  },
  "2026-12-19": {
-  "checked": 1796823075300,
+  "checked": 1796872869819,
   "events": [
    {
     "strEvent": "26th Anniversary",
@@ -206,6 +212,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    }
   ],
-  "checked": 1796865669754
+  "checked": 1796872869819
  }
 }
