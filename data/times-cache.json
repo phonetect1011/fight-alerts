@@ -210,8 +210,16 @@
     },
     "title": "Buckley vs Malott",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
+   },
+   {
+    "times": {
+     "main": 1791676800000,
+     "prelims": 1791666000000
+    },
+    "title": "Allen vs Duncan",
+    "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1796937657962
+  "checked": 1796944862089
  }
 }
