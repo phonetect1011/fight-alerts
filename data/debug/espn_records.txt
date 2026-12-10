@@ -1,4 +1,4 @@
-ESPN records: filled 67, still missing 20
+ESPN records: filled 69, still missing 28
 
   + Luke Riley: 15-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Gabriel Santos: 12-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
@@ -88,3 +88,13 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   + Marwan Rahiki: 9-1-0  (UFC Fight Night: Salkilld vs. Saint Denis)
   - Yoo Joo-sang: not found on ESPN  (UFC Fight Night: Salkilld vs. Saint Denis)
   + Kaan Ofli: 15-4-1  (UFC Fight Night: Salkilld vs. Saint Denis)
+  - Carlos Vera: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Jovan Leka: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Thomas Petersen: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Taner Trembley: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Manolo Zecchini: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Mitch Raposo: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Sean King III: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  - Ollie Schmid: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
+  + Cezary Oleksiejczuk: 17-3-0  (UFC Fight Night: Pyfer vs. Nickal)
+  + Ryan Loder: 8-3-0  (UFC Fight Night: Pyfer vs. Nickal)

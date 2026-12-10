@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796858441904,
+ "generatedMs": 1796865641387,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1958,10 +1958,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 57,
-      "pctB": 43,
+      "pctA": 58,
+      "pctB": 42,
       "oddsA": 1.65,
-      "oddsB": 2.23,
+      "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -2262,8 +2262,8 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.29,
-      "oddsB": 3.62,
+      "oddsA": 1.28,
+      "oddsB": 3.75,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2296,8 +2296,8 @@
       "fav": "b",
       "pctA": 41,
       "pctB": 59,
-      "oddsA": 2.33,
-      "oddsB": 1.6,
+      "oddsA": 2.35,
+      "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2323,7 +2323,7 @@
       "fav": "a",
       "pctA": 58,
       "pctB": 42,
-      "oddsA": 1.65,
+      "oddsA": 1.64,
       "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
@@ -2358,7 +2358,7 @@
       "fav": "b",
       "pctA": 31,
       "pctB": 69,
-      "oddsA": 3.03,
+      "oddsA": 3.1,
       "oddsB": 1.38,
       "tier": "Clear favourite",
       "why": "",
@@ -4472,13 +4472,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.19,
-      "oddsB": 1.69,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.2,
+      "oddsB": 1.67,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4582,6 +4582,111 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bo_Nickal_%2852791819473%29.jpg/500px-Bo_Nickal_%2852791819473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Noah Riffe · Public domain (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Cody Garbrandt",
+     "b": "Carlos Vera",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cody Garbrandt",
+      "url": "https://en.wikipedia.org/wiki/Cody_Garbrandt",
+      "nickname": "No Love",
+      "record": "15-8-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 7 in",
+       "Reach": "65+1/2 in",
+       "Team": "Xtreme Couture"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cody_Garbrandt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Carlos Vera"
+     }
+    },
+    {
+     "a": "Jovan Leka",
+     "b": "Thomas Petersen",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jovan Leka"
+     },
+     "fb": {
+      "name": "Thomas Petersen"
+     }
+    },
+    {
+     "a": "Taner Trembley",
+     "b": "Manolo Zecchini",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Taner Trembley"
+     },
+     "fb": {
+      "name": "Manolo Zecchini"
+     }
+    },
+    {
+     "a": "Mitch Raposo",
+     "b": "Alex Perez",
+     "section": "Main card",
+     "weight": "Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mitch Raposo"
+     },
+     "fb": {
+      "name": "Alex Perez",
+      "url": "https://en.wikipedia.org/wiki/Alex_Perez_%28fighter%29",
+      "record": "26-11-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 6 in",
+       "Reach": "65 in",
+       "Team": "Team Oyama"
+      }
+     }
+    },
+    {
+     "a": "Sean King III",
+     "b": "Ollie Schmid",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Sean King III"
+     },
+     "fb": {
+      "name": "Ollie Schmid"
+     }
+    },
+    {
+     "a": "Cezary Oleksiejczuk",
+     "b": "Ryan Loder",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cezary Oleksiejczuk",
+      "record": "17-3-0"
+     },
+     "fb": {
+      "name": "Ryan Loder",
+      "record": "8-3-0"
      }
     }
    ],
@@ -4790,6 +4895,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796844257527,
- "oddsCreditsLeft": "432"
+ "oddsUpdatedMs": 1796865669624,
+ "oddsCreditsLeft": "430"
 }
