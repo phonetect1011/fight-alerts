@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797006651406,
+ "generatedMs": 1797007244449,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1073,6 +1073,12 @@
       "name": "Denis Dotsenko",
       "country": "Ukraine",
       "flag": "🇺🇦"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (nose injury)",
+      "round": "3",
+      "time": "0:45"
      }
     },
     {
@@ -1090,6 +1096,12 @@
      "fb": {
       "name": "Sonrak Fairtex",
       "country": "MMR"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (spinning backfist)",
+      "round": "2",
+      "time": "2:12"
      }
     },
     {
@@ -1107,6 +1119,12 @@
      "fb": {
       "name": "Saw Min Min",
       "country": "MMR"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1132,24 +1150,36 @@
       "name": "Jung Hyun-woo",
       "country": "South Korea",
       "flag": "🇰🇷"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Rasul Rahimov",
-     "b": "Moses Mokharidx",
+     "a": "Moses Mokharidx",
+     "b": "Rasul Rahimov",
      "section": "ONE Friday Fights 182",
      "weight": "Bantamweight MMA",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Moses Mokharidx",
+      "country": "South Africa",
+      "flag": "🇿🇦"
+     },
+     "fb": {
       "name": "Rasul Rahimov",
       "country": "Azerbaijan",
       "flag": "🇦🇿"
      },
-     "fb": {
-      "name": "Moses Mokharidx",
-      "country": "South Africa",
-      "flag": "🇿🇦"
+     "result": {
+      "winner": "a",
+      "method": "KO (punch)",
+      "round": "1",
+      "time": "0:15"
      }
     },
     {
@@ -1168,24 +1198,36 @@
       "name": "Slatan Jitmuangnon",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punches)",
+      "round": "3",
+      "time": "2:54"
      }
     },
     {
-     "a": "Bakjo Sitkhunma",
-     "b": "Fergus Smith",
+     "a": "Fergus Smith",
+     "b": "Bakjo Sitkhunma",
      "section": "ONE Friday Fights 182",
      "weight": "Strawweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Fergus Smith",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
       "name": "Bakjo Sitkhunma",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
-     "fb": {
-      "name": "Fergus Smith",
-      "country": "United Kingdom",
-      "flag": "🇬🇧"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1204,6 +1246,12 @@
       "name": "Go Todoroki",
       "country": "Japan",
       "flag": "🇯🇵"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "1",
+      "time": "2:10"
      }
     },
     {
@@ -1222,24 +1270,36 @@
       "name": "Tomoki Sato",
       "country": "Japan",
       "flag": "🇯🇵"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punch to the body)",
+      "round": "3",
+      "time": "1:07"
      }
     },
     {
-     "a": "Aziz Calim",
-     "b": "Idzham Ramlan",
+     "a": "Idzham Ramlan",
+     "b": "Aziz Calim",
      "section": "ONE Friday Fights 182",
      "weight": "Strawweight Kickboxing",
      "title": false,
      "notes": "|}",
      "fa": {
+      "name": "Idzham Ramlan",
+      "country": "Malaysia",
+      "flag": "🇲🇾"
+     },
+     "fb": {
       "name": "Aziz Calim",
       "country": "Indonesia",
       "flag": "🇮🇩"
      },
-     "fb": {
-      "name": "Idzham Ramlan",
-      "country": "Malaysia",
-      "flag": "🇲🇾"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1392,7 +1452,7 @@
      }
     }
    ],
-   "finished": false
+   "finished": true
   },
   {
    "id": "bkfc-bkfc-97-hollywood-fl-henry-vs-collard",
