@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796995852350,
+ "generatedMs": 1796996448662,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1212,7 +1212,7 @@
      "section": "ONE Friday Fights 182",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Doniyor Akhmatov",
       "country": "Uzbekistan",
@@ -1222,6 +1222,24 @@
       "name": "Tomoki Sato",
       "country": "Japan",
       "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Aziz Calim",
+     "b": "Idzham Ramlan",
+     "section": "ONE Friday Fights 182",
+     "weight": "Strawweight Kickboxing",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Aziz Calim",
+      "country": "Indonesia",
+      "flag": "🇮🇩"
+     },
+     "fb": {
+      "name": "Idzham Ramlan",
+      "country": "Malaysia",
+      "flag": "🇲🇾"
      }
     },
     {
@@ -1258,6 +1276,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Enkh-orgil_%28cropped%29.jpg/500px-Enkh-orgil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Unknown authorUnknown author · CC0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "5:00"
      }
     },
     {
@@ -1295,24 +1319,12 @@
        "Height": "168cm",
        "Team": "Tianjin Afu Fight Club"
       }
-     }
-    },
-    {
-     "a": "Aziz Calim",
-     "b": "Idzham Ramlan",
-     "section": "The Inner Circle 42",
-     "weight": "Strawweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Aziz Calim",
-      "country": "Indonesia",
-      "flag": "🇮🇩"
      },
-     "fb": {
-      "name": "Idzham Ramlan",
-      "country": "Malaysia",
-      "flag": "🇲🇾"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "3:00"
      }
     },
     {
@@ -1338,16 +1350,27 @@
       "name": "Rifdean Masdor",
       "country": "Malaysia",
       "flag": "🇲🇾"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Johan Ghazali",
-     "b": "Johan Estupiñan",
+     "a": "Johan Estupiñan",
+     "b": "Johan Ghazali",
      "section": "The Inner Circle 42",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "|}",
      "fa": {
+      "name": "Johan Estupiñan",
+      "country": "Colombia",
+      "flag": "🇨🇴"
+     },
+     "fb": {
       "name": "Johan Ghazali",
       "country": "Malaysia",
       "flag": "🇲🇾",
@@ -1361,10 +1384,11 @@
        "Team": "Rentap Muaythai Gym"
       }
      },
-     "fb": {
-      "name": "Johan Estupiñan",
-      "country": "Colombia",
-      "flag": "🇨🇴"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     }
    ],
