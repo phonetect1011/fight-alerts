@@ -1,6 +1,6 @@
 {
  "2026-12-11": {
-  "checked": 1796952088370,
+  "checked": 1796995871272,
   "events": [
    {
     "strEvent": "Tyson Fury vs Anthony Joshua",
@@ -11,8 +11,8 @@
    {
     "strEvent": "SmackDown #1425",
     "strLeague": "WWE",
-    "strTimeLocal": "20:00:00",
-    "strTimestamp": "2026-12-11T12:00:00"
+    "strTimeLocal": "19:00:00",
+    "strTimestamp": "2026-12-11T11:00:00"
    },
    {
     "strEvent": "158 A Night On The Naughty List",
@@ -23,7 +23,7 @@
   ]
  },
  "2026-12-12": {
-  "checked": 1796952088370,
+  "checked": 1796995871272,
   "events": [
    {
     "strEvent": "Caged Steel 44",
@@ -220,6 +220,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1796992270276
+  "checked": 1796995871272
  }
 }
