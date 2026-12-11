@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797014438796,
+ "generatedMs": 1797021054843,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1139,9 +1139,10 @@
       "country": "Thailand",
       "flag": "🇹🇭",
       "url": "https://en.wikipedia.org/wiki/Petchsiam_Jor.Pattreya",
+      "nickname": "Panda (เเพนด้า)",
       "record": "79-19-1",
       "stats": {
-       "Age": "22",
+       "Age": "21",
        "Height": "170cm",
        "Team": "Chor.Patthriya"
       }
@@ -1839,7 +1840,7 @@
       "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1882,7 +1883,7 @@
       "pctA": 38,
       "pctB": 62,
       "oddsA": 2.48,
-      "oddsB": 1.55,
+      "oddsB": 1.56,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -1928,7 +1929,7 @@
       "oddsB": 2.92,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1969,7 +1970,7 @@
       "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2033,11 +2034,11 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.23,
-      "oddsB": 1.36,
+      "oddsA": 3.25,
+      "oddsB": 1.35,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2073,7 +2074,7 @@
       "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2102,11 +2103,11 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.67,
-      "oddsB": 1.29,
+      "oddsA": 3.75,
+      "oddsB": 1.28,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2137,11 +2138,11 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.28,
+      "oddsA": 1.29,
       "oddsB": 3.75,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2175,7 +2176,7 @@
       "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2202,7 +2203,7 @@
       "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2231,13 +2232,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 31,
-      "pctB": 69,
-      "oddsA": 3.1,
+      "pctA": 30,
+      "pctB": 70,
+      "oddsA": 3.15,
       "oddsB": 1.38,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2418,7 +2419,7 @@
      "section": "The Inner Circle 43",
      "weight": "Women's 102 lbs Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Olivia Bahsous",
       "country": "Canada",
@@ -2428,6 +2429,23 @@
       "name": "Rabiatul Yunus",
       "country": "Malaysia",
       "flag": "🇲🇾"
+     }
+    },
+    {
+     "a": "Jeremy Mercera",
+     "b": "Karim El Omrani",
+     "section": "The Inner Circle 43",
+     "weight": "Heavyweight Kickboxing",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Jeremy Mercera",
+      "country": "CUW"
+     },
+     "fb": {
+      "name": "Karim El Omrani",
+      "country": "Morocco",
+      "flag": "🇲🇦"
      }
     }
    ],
@@ -4927,6 +4945,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796995258276,
- "oddsCreditsLeft": "418"
+ "oddsUpdatedMs": 1797021135818,
+ "oddsCreditsLeft": "416"
 }
