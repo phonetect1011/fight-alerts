@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796994639330,
+ "generatedMs": 1796995238594,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1353,7 +1353,7 @@
       "flag": "🇲🇾",
       "url": "https://en.wikipedia.org/wiki/Johan_Ghazali",
       "nickname": "Jojo Ghazali",
-      "record": "7-3-0",
+      "record": "28-12-1",
       "stats": {
        "Age": "20",
        "Height": "171 cm",
@@ -1725,7 +1725,7 @@
       "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 15 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1811,10 +1811,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.9,
+      "oddsB": 2.92,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1855,7 +1855,7 @@
       "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1883,9 +1883,9 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 85,
-      "pctB": 15,
-      "oddsA": 1.07,
+      "pctA": 88,
+      "pctB": 12,
+      "oddsA": 1.08,
       "oddsB": 8.5,
       "tier": "Heavy favourite",
       "why": "",
@@ -1919,11 +1919,11 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.2,
+      "oddsA": 3.23,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1959,7 +1959,7 @@
       "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1988,11 +1988,11 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.6,
-      "oddsB": 1.28,
+      "oddsA": 3.67,
+      "oddsB": 1.29,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2023,11 +2023,11 @@
       "fav": "a",
       "pctA": 74,
       "pctB": 26,
-      "oddsA": 1.29,
+      "oddsA": 1.28,
       "oddsB": 3.75,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2061,7 +2061,7 @@
       "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2088,7 +2088,7 @@
       "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2123,7 +2123,7 @@
       "oddsB": 1.38,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4788,6 +4788,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796973660074,
- "oddsCreditsLeft": "420"
+ "oddsUpdatedMs": 1796995258276,
+ "oddsCreditsLeft": "418"
 }
