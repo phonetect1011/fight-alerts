@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796997039960,
+ "generatedMs": 1796997663634,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2184,6 +2184,49 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
+     "a": "Jaradchai Maxjandee",
+     "b": "Sandro Bosi",
+     "section": "ONE Friday Fights 183",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jaradchai Maxjandee",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Sandro Bosi",
+      "country": "France",
+      "flag": "🇫🇷"
+     }
+    },
+    {
+     "a": "Teeyai Torfunfarm",
+     "b": "Akram Hamidi",
+     "section": "ONE Friday Fights 183",
+     "weight": "Atomweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Teeyai Torfunfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Akram Hamidi",
+      "country": "Algeria",
+      "flag": "🇩🇿",
+      "url": "https://en.wikipedia.org/wiki/Akram_Hamidi",
+      "record": "35-5-1",
+      "stats": {
+       "Age": "27",
+       "Height": "1.70 m",
+       "Team": "Elite boxing 67"
+      }
+     }
+    },
+    {
      "a": "Nico Carrillo",
      "b": "Nabil Anane",
      "section": "The Inner Circle 43",
@@ -2285,7 +2328,7 @@
      "section": "The Inner Circle 43",
      "weight": "Women's 102 lbs Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "|}",
      "fa": {
       "name": "Olivia Bahsous",
       "country": "Canada",
@@ -2295,24 +2338,6 @@
       "name": "Rabiatul Yunus",
       "country": "Malaysia",
       "flag": "🇲🇾"
-     }
-    },
-    {
-     "a": "Jaradchai Maxjandee",
-     "b": "Sandro Bosi",
-     "section": "The Inner Circle 43",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Jaradchai Maxjandee",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Sandro Bosi",
-      "country": "France",
-      "flag": "🇫🇷"
      }
     }
    ],
