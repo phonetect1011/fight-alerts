@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797005442015,
+ "generatedMs": 1797006039962,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1623,17 +1623,23 @@
      }
     },
     {
-     "a": "Elias Boudegzdame",
-     "b": "Mehdi Saadi",
+     "a": "Mehdi Saadi",
+     "b": "Elias Boudegzdame",
      "section": "Main card",
      "weight": "Featherweight",
      "title": false,
      "notes": "2026 PFL MENA Featherweight Tournament Final.",
      "fa": {
-      "name": "Elias Boudegzdame"
+      "name": "Mehdi Saadi"
      },
      "fb": {
-      "name": "Mehdi Saadi"
+      "name": "Elias Boudegzdame"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "1",
+      "time": "0:22"
      }
     },
     {
@@ -1648,6 +1654,12 @@
      },
      "fb": {
       "name": "Ahmed Taha"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (elbows and punches)",
+      "round": "2",
+      "time": "2:02"
      }
     },
     {
@@ -1662,6 +1674,12 @@
      },
      "fb": {
       "name": "Moaz Altadmori"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical Submission (arm-triangle choke)",
+      "round": "1",
+      "time": "4:00"
      }
     },
     {
@@ -1676,6 +1694,12 @@
      },
      "fb": {
       "name": "Ayoub Grimes"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (rear-naked choke)",
+      "round": "2",
+      "time": "2:39"
      }
     },
     {
@@ -1690,6 +1714,12 @@
      },
      "fb": {
       "name": "Lilia Osmani"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     }
    ],
