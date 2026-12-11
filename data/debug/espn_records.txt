@@ -1,4 +1,4 @@
-ESPN records: filled 77, still missing 20
+ESPN records: filled 75, still missing 18
 
   + Luke Riley: 15-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
   + Gabriel Santos: 12-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
@@ -22,15 +22,13 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   - Ylies Djiroun: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Mohammad Fahmi: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Ahmed Albrahim: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
-  - Hassan Ahmed Mohamed: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
+  - Musab Al-Farqani: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Elias Boudegzdame: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Mehdi Saadi: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Malik Basahel: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Ahmed Taha: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Talal Alqallaf: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Moaz Altadmori: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
-  - Fatima Al Ammari: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
-  - Anna Wakim: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Hamad Marhoon: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Ayoub Grimes: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
   - Zamzam Al Hammadi: not found on ESPN  (PFL MENA 12: MMA's Most Wanted)
@@ -69,8 +67,6 @@ PFL MENA 12: MMA's Most Wanted: ESPN has no bouts for 2026-12-11
   + Ramiro Jiménez: 11-0-0  (UFC Fight Night: Bonfim vs. Brady)
   + Anna Melisano: 6-2-0  (UFC Fight Night: Bonfim vs. Brady)
   + Marina Spasić: 7-2-0  (UFC Fight Night: Bonfim vs. Brady)
-  + Ty Miller: 8-0-0  (UFC Fight Night: Bonfim vs. Brady)
-  + Christopher Alvidrez: 7-1-0  (UFC Fight Night: Bonfim vs. Brady)
   + Melissa Mullins: 7-3-0  (UFC Fight Night: Bonfim vs. Brady)
   + Lance Gibson Jr.: 10-2-0  (UFC 336: Van vs. Kape)
   + José Montanha: 7-1-0  (UFC 336: Van vs. Kape)

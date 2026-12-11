@@ -1,5 +1,5 @@
 {
- "generatedMs": 1796944841049,
+ "generatedMs": 1796952038238,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1810,7 +1810,7 @@
     },
     {
      "a": "Ahmed Albrahim",
-     "b": "Hassan Ahmed Mohamed",
+     "b": "Musab Al-Farqani",
      "section": "Main card",
      "weight": "Welterweight",
      "title": false,
@@ -1819,7 +1819,7 @@
       "name": "Ahmed Albrahim"
      },
      "fb": {
-      "name": "Hassan Ahmed Mohamed"
+      "name": "Musab Al-Farqani"
      }
     },
     {
@@ -1865,20 +1865,6 @@
      }
     },
     {
-     "a": "Fatima Al Ammari",
-     "b": "Anna Wakim",
-     "section": "Prelims",
-     "weight": "Catchweight (139 lb) (Amateur)",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Fatima Al Ammari"
-     },
-     "fb": {
-      "name": "Anna Wakim"
-     }
-    },
-    {
      "a": "Hamad Marhoon",
      "b": "Ayoub Grimes",
      "section": "Prelims",
@@ -1895,8 +1881,8 @@
     {
      "a": "Zamzam Al Hammadi",
      "b": "Lilia Osmani",
-     "section": "Prelims",
-     "weight": "Women's Strawweight (Amateur)",
+     "section": "Amateur bout",
+     "weight": "Women's Strawweight",
      "title": false,
      "notes": "",
      "fa": {
@@ -1963,7 +1949,7 @@
       "oddsB": 2.25,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 15 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2003,8 +1989,8 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 39,
-      "pctB": 61,
+      "pctA": 38,
+      "pctB": 62,
       "oddsA": 2.47,
       "oddsB": 1.55,
       "tier": "Slight favourite",
@@ -2049,10 +2035,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.91,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2093,7 +2079,7 @@
       "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2123,7 +2109,7 @@
       "fav": "a",
       "pctA": 85,
       "pctB": 15,
-      "oddsA": 1.08,
+      "oddsA": 1.07,
       "oddsB": 8.5,
       "tier": "Heavy favourite",
       "why": "",
@@ -2157,11 +2143,11 @@
       "fav": "b",
       "pctA": 30,
       "pctB": 70,
-      "oddsA": 3.2,
+      "oddsA": 3.19,
       "oddsB": 1.36,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2197,7 +2183,7 @@
       "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2226,11 +2212,11 @@
       "fav": "b",
       "pctA": 26,
       "pctB": 74,
-      "oddsA": 3.65,
+      "oddsA": 3.6,
       "oddsB": 1.29,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2262,10 +2248,10 @@
       "pctA": 74,
       "pctB": 26,
       "oddsA": 1.29,
-      "oddsB": 3.75,
+      "oddsB": 3.73,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2299,7 +2285,7 @@
       "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2326,7 +2312,7 @@
       "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2361,7 +2347,7 @@
       "oddsB": 1.38,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3754,22 +3740,6 @@
      }
     },
     {
-     "a": "Ty Miller",
-     "b": "Christopher Alvidrez",
-     "section": "Main card",
-     "weight": "Welterweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Ty Miller",
-      "record": "8-0-0"
-     },
-     "fb": {
-      "name": "Christopher Alvidrez",
-      "record": "7-1-0"
-     }
-    },
-    {
      "a": "Smilla Sundell",
      "b": "Melissa Mullins",
      "section": "Main card",
@@ -4096,6 +4066,146 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Darrion_Caldwell_in_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Bruno Massami · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Chris Weidman",
+     "b": "Brendan Allen",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chris Weidman",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Chris_Weidman",
+      "record": "16-8-0",
+      "stats": {
+       "Age": "42",
+       "Height": "6 ft 2 in",
+       "Reach": "78 in",
+       "Team": "Gym-O"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Chris_Weidman_at_UFC_230.jpg/500px-Chris_Weidman_at_UFC_230.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Brendan Allen",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Brendan_Allen",
+      "record": "28-7-0",
+      "stats": {
+       "Age": "30",
+       "Height": "6 ft 2 in",
+       "Reach": "75 in",
+       "Team": "Kill Cliff FC (2020–2025) VFS Academy"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/BrendanAllen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: WEIGHING IN · CC BY 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Lucía Yépez",
+     "b": "Victoria Anthony",
+     "section": "Main card",
+     "weight": "Women's Strawweight",
+     "title": true,
+     "notes": "For the RAF Women's Strawweight Championship.",
+     "fa": {
+      "name": "Lucía Yépez",
+      "country": "Ecuador",
+      "flag": "🇪🇨",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Luc%C3%ADa_Y%C3%A9pez",
+      "nickname": "La Tigra",
+      "stats": {
+       "Age": "25"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg/500px-Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Musangtonshi · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Victoria Anthony",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Anthony",
+      "nickname": "Vortex",
+      "record": "3-1-0",
+      "stats": {
+       "Age": "35",
+       "Height": "4 ft 10 in",
+       "Team": "Sunkist Kids"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/VictoriaAnthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: California Wrestling Hall of Fame · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Abdulrashid Sadulaev",
+     "b": "Stephen Buchanan",
+     "section": "Main card",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Abdulrashid Sadulaev",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Abdulrashid_Sadulaev",
+      "nickname": "The Russian Tank",
+      "stats": {
+       "Age": "30",
+       "Height": "1.77 m"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Abdulrashid_Sadulaev_2021.jpg/500px-Abdulrashid_Sadulaev_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Unknown (RIA Novosti) · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Stephen Buchanan",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Buchanan_%28wrestler%29",
+      "stats": {
+       "Age": "26"
+      }
+     }
+    },
+    {
+     "a": "Umar Nurmagomedov",
+     "b": "Farid Basharat",
+     "section": "Main card",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Umar Nurmagomedov",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
+      "record": "20-2-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 8 in",
+       "Reach": "69 in",
+       "Team": "American Kickboxing Academy"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/UmarNurmagomedov.png/500px-UmarNurmagomedov.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Новости ННТ · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Farid Basharat",
+      "country": "Afghanistan",
+      "flag": "🇦🇫",
+      "url": "https://en.wikipedia.org/wiki/Farid_Basharat",
+      "record": "16-0-0",
+      "stats": {
+       "Age": "29",
+       "Height": "5 ft 8 in",
+       "Reach": "71 in",
+       "Team": "Xtreme Couture"
+      }
      }
     }
    ],
@@ -4471,13 +4581,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.19,
-      "oddsB": 1.69,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.2,
+      "oddsB": 1.67,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4902,6 +5012,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1796930473341,
- "oddsCreditsLeft": "424"
+ "oddsUpdatedMs": 1796952088223,
+ "oddsCreditsLeft": "422"
 }
