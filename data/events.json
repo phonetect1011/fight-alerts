@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797116458963,
+ "generatedMs": 1797117044641,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2247,6 +2247,12 @@
      "fb": {
       "name": "Shanelle Dyer",
       "record": "8-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
       "fav": "b",
