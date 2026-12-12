@@ -46,7 +46,7 @@
   ]
  },
  "2026-12-18": {
-  "checked": 1797021135960,
+  "checked": 1797064855251,
   "events": [
    {
     "strEvent": "We Love Wrestling Live In Borken",
@@ -63,7 +63,7 @@
   ]
  },
  "2026-12-19": {
-  "checked": 1797021135960,
+  "checked": 1797064855251,
   "events": [
    {
     "strEvent": "26th Anniversary",
@@ -80,8 +80,8 @@
    {
     "strEvent": "PFL Lyon Lapilus vs McKee",
     "strLeague": "Professional Fighters League",
-    "strTimeLocal": null,
-    "strTimestamp": "2026-12-19T00:00:00"
+    "strTimeLocal": "17:00:00",
+    "strTimestamp": "2026-12-19T16:00:00"
    }
   ]
  },
