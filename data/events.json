@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797079839179,
+ "generatedMs": 1797087035347,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1855,7 +1855,7 @@
       "pctA": 58,
       "pctB": 42,
       "oddsA": 1.65,
-      "oddsB": 2.26,
+      "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -1898,9 +1898,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 38,
-      "pctB": 62,
-      "oddsA": 2.48,
+      "pctA": 39,
+      "pctB": 61,
+      "oddsA": 2.45,
       "oddsB": 1.56,
       "tier": "Slight favourite",
       "why": "",
@@ -1984,8 +1984,8 @@
       "fav": "a",
       "pctA": 67,
       "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.9,
+      "oddsA": 1.43,
+      "oddsB": 2.88,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2018,7 +2018,7 @@
       "fav": "a",
       "pctA": 88,
       "pctB": 12,
-      "oddsA": 1.08,
+      "oddsA": 1.09,
       "oddsB": 8.0,
       "tier": "Heavy favourite",
       "why": "",
@@ -2052,7 +2052,7 @@
       "fav": "b",
       "pctA": 29,
       "pctB": 71,
-      "oddsA": 3.3,
+      "oddsA": 3.27,
       "oddsB": 1.35,
       "tier": "Clear favourite",
       "why": "",
@@ -2089,7 +2089,7 @@
       "pctA": 38,
       "pctB": 62,
       "oddsA": 2.5,
-      "oddsB": 1.54,
+      "oddsB": 1.55,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2156,8 +2156,8 @@
       "fav": "a",
       "pctA": 75,
       "pctB": 25,
-      "oddsA": 1.29,
-      "oddsB": 3.75,
+      "oddsA": 1.28,
+      "oddsB": 3.8,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2252,8 +2252,8 @@
       "fav": "b",
       "pctA": 29,
       "pctB": 71,
-      "oddsA": 3.27,
-      "oddsB": 1.35,
+      "oddsA": 3.35,
+      "oddsB": 1.33,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2279,8 +2279,8 @@
       "fav": "a",
       "pctA": 65,
       "pctB": 35,
-      "oddsA": 1.47,
-      "oddsB": 2.73,
+      "oddsA": 1.46,
+      "oddsB": 2.75,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2328,7 +2328,7 @@
      "section": "ONE Friday Fights 183",
      "weight": "Atomweight Muay Thai",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Teeyai Torfunfarm",
       "country": "Thailand",
@@ -2345,6 +2345,144 @@
        "Height": "1.70 m",
        "Team": "Elite boxing 67"
       }
+     }
+    },
+    {
+     "a": "Petninmungkorn Champkhaomootod",
+     "b": "Saw Kyaw Phawt",
+     "section": "ONE Friday Fights 183",
+     "weight": "Atomweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Petninmungkorn Champkhaomootod",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Saw Kyaw Phawt",
+      "country": "MMR"
+     }
+    },
+    {
+     "a": "Konstantin Shakhtarin",
+     "b": "Amir Vahabnia",
+     "section": "ONE Friday Fights 183",
+     "weight": "Featherweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Konstantin Shakhtarin",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Konstantin_Shakhtarin",
+      "stats": {
+       "Age": "24",
+       "Height": "1.83 m",
+       "Team": "Arkangel Mikhail"
+      }
+     },
+     "fb": {
+      "name": "Amir Vahabnia",
+      "country": "Iran",
+      "flag": "🇮🇷"
+     }
+    },
+    {
+     "a": "Sunday Sor.Sombatfarm",
+     "b": "Alex Usieto",
+     "section": "ONE Friday Fights 183",
+     "weight": "Strawweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Sunday Sor.Sombatfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Alex Usieto",
+      "country": "Spain",
+      "flag": "🇪🇸"
+     }
+    },
+    {
+     "a": "Michel Dirlenbach",
+     "b": "Michael Baranov",
+     "section": "ONE Friday Fights 183",
+     "weight": "Featherweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Michel Dirlenbach",
+      "country": "Germany",
+      "flag": "🇩🇪"
+     },
+     "fb": {
+      "name": "Michael Baranov",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     }
+    },
+    {
+     "a": "Nongfahsai TOP P.K.Saenchai",
+     "b": "Looknam Kor.Khomkleaw",
+     "section": "ONE Friday Fights 183",
+     "weight": "Women's Atomweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nongfahsai TOP P.K.Saenchai",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Looknam Kor.Khomkleaw",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    },
+    {
+     "a": "Yodkatanyu Jitmuangnon",
+     "b": "Kyo Kawakami",
+     "section": "ONE Friday Fights 183",
+     "weight": "Flyweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Yodkatanyu Jitmuangnon",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Kyo Kawakami",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "url": "https://en.wikipedia.org/wiki/Kyo_Kawakami",
+      "record": "17-11-0",
+      "stats": {
+       "Age": "27",
+       "Height": "170cm",
+       "Team": "Ryusei Juku"
+      }
+     }
+    },
+    {
+     "a": "Superbest WinnerMuaythai",
+     "b": "Hiroyuki",
+     "section": "ONE Friday Fights 183",
+     "weight": "Strawweight Muay Thai",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Superbest WinnerMuaythai",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Hiroyuki",
+      "country": "Japan",
+      "flag": "🇯🇵"
      }
     },
     {
@@ -2444,12 +2582,29 @@
      }
     },
     {
+     "a": "Jeremy Mercera",
+     "b": "Karim El Omrani",
+     "section": "The Inner Circle 43",
+     "weight": "Heavyweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jeremy Mercera",
+      "country": "CUW"
+     },
+     "fb": {
+      "name": "Karim El Omrani",
+      "country": "Morocco",
+      "flag": "🇲🇦"
+     }
+    },
+    {
      "a": "Olivia Bahsous",
      "b": "Rabiatul Yunus",
      "section": "The Inner Circle 43",
      "weight": "Women's 102 lbs Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "|}",
      "fa": {
       "name": "Olivia Bahsous",
       "country": "Canada",
@@ -2459,23 +2614,6 @@
       "name": "Rabiatul Yunus",
       "country": "Malaysia",
       "flag": "🇲🇾"
-     }
-    },
-    {
-     "a": "Jeremy Mercera",
-     "b": "Karim El Omrani",
-     "section": "The Inner Circle 43",
-     "weight": "Heavyweight Kickboxing",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Jeremy Mercera",
-      "country": "CUW"
-     },
-     "fb": {
-      "name": "Karim El Omrani",
-      "country": "Morocco",
-      "flag": "🇲🇦"
      }
     }
    ],
@@ -4975,6 +5113,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797064273369,
- "oddsCreditsLeft": "412"
+ "oddsUpdatedMs": 1797087063427,
+ "oddsCreditsLeft": "410"
 }
