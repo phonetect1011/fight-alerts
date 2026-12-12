@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797059446755,
+ "generatedMs": 1797060048048,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2261,18 +2261,30 @@
      }
     },
     {
-     "a": "Roque Conceição Jr.",
+     "a": "Roque Conceição",
      "b": "Nilson Rojas",
      "section": "Early prelims",
      "weight": "Flyweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Roque Conceição Jr."
+      "name": "Roque Conceição",
+      "record": "12-3-0"
      },
      "fb": {
       "name": "Nilson Rojas",
       "record": "9-1-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 65,
+      "pctB": 35,
+      "oddsA": 1.47,
+      "oddsB": 2.73,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 13 bookmakers",
+      "source": "Bookmaker odds"
      }
     }
    ],
