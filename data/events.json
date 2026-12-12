@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797118247928,
+ "generatedMs": 1797118847044,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2199,26 +2199,32 @@
      }
     },
     {
-     "a": "Malcolm Wellmaker",
-     "b": "John Yannis",
+     "a": "John Yannis",
+     "b": "Malcolm Wellmaker",
      "section": "Early prelims",
      "weight": "Featherweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Malcolm Wellmaker",
-      "record": "10-3-0"
-     },
-     "fb": {
       "name": "John Yannis",
       "record": "10-5-0"
      },
+     "fb": {
+      "name": "Malcolm Wellmaker",
+      "record": "10-3-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
+     },
      "pred": {
-      "fav": "a",
-      "pctA": 59,
-      "pctB": 41,
-      "oddsA": 1.62,
-      "oddsB": 2.3,
+      "fav": "b",
+      "pctA": 41,
+      "pctB": 59,
+      "oddsA": 2.3,
+      "oddsB": 1.62,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
