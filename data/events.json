@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797114655331,
+ "generatedMs": 1797115237366,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2274,6 +2274,12 @@
      "fb": {
       "name": "Nilson Rojas",
       "record": "9-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
       "fav": "a",
