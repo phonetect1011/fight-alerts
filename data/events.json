@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797036638151,
+ "generatedMs": 1797037254142,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1653,6 +1653,12 @@
      },
      "fb": {
       "name": "Abdelkrim Zouad"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "5:00"
      }
     },
     {
@@ -1667,6 +1673,12 @@
      },
      "fb": {
       "name": "Mohammad Fahmi"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (guillotine choke)",
+      "round": "2",
+      "time": "2:28"
      }
     },
     {
@@ -1681,6 +1693,12 @@
      },
      "fb": {
       "name": "Musab Al-Farqani"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "1:53"
      }
     },
     {
@@ -1784,7 +1802,7 @@
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "prelimsEstimated": true
   },
   {
