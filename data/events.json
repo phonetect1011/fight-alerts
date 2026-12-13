@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797137437026,
+ "generatedMs": 1797138053583,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -9,12 +9,12 @@
   },
   "BKFC": {
    "ok": true,
-   "events": 6,
+   "events": 5,
    "message": ""
   },
   "ONE": {
    "ok": true,
-   "events": 4,
+   "events": 3,
    "message": ""
   },
   "RAF": {
@@ -24,644 +24,11 @@
   },
   "PFL": {
    "ok": true,
-   "events": 1,
+   "events": 3,
    "message": ""
   }
  },
  "events": [
-  {
-   "id": "one-one-friday-fights-181-petsangwan-vs-jomhod-the-inner-circle-41",
-   "promotion": "ONE",
-   "title": "ONE Friday Fights 181: Petsangwan vs. Jomhod / The Inner Circle 41",
-   "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_181_%26_The_Inner_Circle_41",
-   "date": "2026-12-04",
-   "startMs": 1796387400000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Petsangwan Sor.Samarngarment",
-     "b": "Jomhod Por.Amornlada",
-     "section": "ONE Friday Fights 181",
-     "weight": "Strawweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Petsangwan Sor.Samarngarment",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Jomhod Por.Amornlada",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (split)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Petsuphan Lookmuangpet",
-     "b": "Anusorn Jitmuangnon",
-     "section": "ONE Friday Fights 181",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Petsuphan Lookmuangpet",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Anusorn Jitmuangnon",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (punches)",
-      "round": "2",
-      "time": "2:02"
-     }
-    },
-    {
-     "a": "Kompikart Sor.Tawanrung",
-     "b": "Marley Zwanenberg",
-     "section": "ONE Friday Fights 181",
-     "weight": "Lightweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Kompikart Sor.Tawanrung",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Marley Zwanenberg",
-      "country": "Netherlands",
-      "flag": "🇳🇱"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (doctor stoppage)",
-      "round": "1",
-      "time": "2:03"
-     }
-    },
-    {
-     "a": "Burengnong Lukjaoporongtom",
-     "b": "Kritngern Gigpraram7",
-     "section": "ONE Friday Fights 181",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Burengnong Lukjaoporongtom",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Kritngern Gigpraram7",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "KO (punches)",
-      "round": "1",
-      "time": "1:53"
-     }
-    },
-    {
-     "a": "Eduard Khubezhov",
-     "b": "Oliver Axelsson",
-     "section": "ONE Friday Fights 181",
-     "weight": "Featherweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Eduard Khubezhov",
-      "country": "Russia",
-      "flag": "🇷🇺"
-     },
-     "fb": {
-      "name": "Oliver Axelsson",
-      "country": "Sweden",
-      "flag": "🇸🇪"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (punches)",
-      "round": "2",
-      "time": "3:36"
-     }
-    },
-    {
-     "a": "Kumanthong Jitmuangnon",
-     "b": "Berkbarn Lookmuangpet",
-     "section": "ONE Friday Fights 181",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "An accidental eye poke rendered Berkbarn unable to continue.",
-     "fa": {
-      "name": "Kumanthong Jitmuangnon",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Berkbarn Lookmuangpet",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "",
-      "method": "NC (accidental eye poke)",
-      "round": "3",
-      "time": "0:30"
-     }
-    },
-    {
-     "a": "Oscar Marquez",
-     "b": "Julian Mayorga",
-     "section": "ONE Friday Fights 181",
-     "weight": "Featherweight MMA",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Oscar Marquez",
-      "country": "Spain",
-      "flag": "🇪🇸"
-     },
-     "fb": {
-      "name": "Julian Mayorga",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "5:00"
-     }
-    },
-    {
-     "a": "Kosei Yoshida",
-     "b": "Walid Sakhraji",
-     "section": "ONE Friday Fights 181",
-     "weight": "Bantamweight Kickboxing",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Kosei Yoshida",
-      "country": "Japan",
-      "flag": "🇯🇵"
-     },
-     "fb": {
-      "name": "Walid Sakhraji",
-      "country": "Morocco",
-      "flag": "🇲🇦"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Panpayak Jitmuangnon",
-     "b": "Lamnamoonlek Or.Atchariya",
-     "section": "The Inner Circle 41",
-     "weight": "Flyweight Kickboxing",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Panpayak Jitmuangnon",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Panpayak_Jitmuangnon",
-      "nickname": "The Three-Time Fighter of the Year (ยอดมวย 3 พ.ศ.)",
-      "record": "252-43-3",
-      "stats": {
-       "Age": "30",
-       "Height": "174 cm",
-       "Reach": "175 cm",
-       "Team": "Phuket Fight Club"
-      }
-     },
-     "fb": {
-      "name": "Lamnamoonlek Or.Atchariya",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Lamnamoonlek_Or.Atchariya",
-      "record": "107-32-2",
-      "stats": {
-       "Age": "28",
-       "Height": "169cm",
-       "Team": "Tded99 วันของโอมMBK"
-      }
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Petmuangsri Torfunfarm",
-     "b": "Gingsanglek Tor.Laksong",
-     "section": "The Inner Circle 41",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Petmuangsri Torfunfarm",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Gingsanglek Tor.Laksong",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "url": "https://en.wikipedia.org/wiki/Gingsanglek_Tor.Laksong",
-      "stats": {
-       "Age": "26",
-       "Height": "168cm",
-       "Team": "Phor.Pinnapat Gym"
-      }
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (split)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Yonis Anane",
-     "b": "Abdessamie Rhenimi",
-     "section": "The Inner Circle 41",
-     "weight": "Flyweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Yonis Anane",
-      "country": "France",
-      "flag": "🇫🇷"
-     },
-     "fb": {
-      "name": "Abdessamie Rhenimi",
-      "country": "Morocco",
-      "flag": "🇲🇦"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (split)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Cherry Duangjaiphor",
-     "b": "Kritpet P.K.Saenchai",
-     "section": "The Inner Circle 41",
-     "weight": "Strawweight Muay Thai",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Cherry Duangjaiphor",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
-      "name": "Kritpet P.K.Saenchai",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "3",
-      "time": "3:00"
-     }
-    },
-    {
-     "a": "Ilyas Musaev",
-     "b": "Lauri Suomela",
-     "section": "The Inner Circle 41",
-     "weight": "Bantamweight Muay Thai",
-     "title": false,
-     "notes": "Musaev missed weight (149.2 lb). |}",
-     "fa": {
-      "name": "Ilyas Musaev",
-      "country": "Russia",
-      "flag": "🇷🇺"
-     },
-     "fb": {
-      "name": "Lauri Suomela",
-      "country": "Finland",
-      "flag": "🇫🇮"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO (3 knockdowns)",
-      "round": "2",
-      "time": "2:18"
-     }
-    }
-   ],
-   "finished": true
-  },
-  {
-   "id": "bkfc-bkfc-fight-night-hershey-pague-vs-richman",
-   "promotion": "BKFC",
-   "title": "BKFC Fight Night Hershey: Pague vs. Richman",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Bare_Knuckle_Fighting_Championship#BKFC_Fight_Night_Hershey%3A_Pague_vs._Richman",
-   "date": "2026-12-04",
-   "startMs": 1796432400000,
-   "timeEstimated": true,
-   "prelimsMs": 1796425200000,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Dustin Pague",
-     "b": "Mike Richman",
-     "section": "Main card",
-     "weight": "Middleweight 79 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Dustin Pague",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Mike Richman",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Mike_Richman",
-      "record": "18-8-0",
-      "stats": {
-       "Age": "41",
-       "Height": "5 ft 9 in",
-       "Reach": "71 in",
-       "Team": "The Academy"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mike_%22The_Marine%22_Richman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: Mike Richman · CC BY-SA 3.0 (Wikimedia Commons)"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "4",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Sam Alvey",
-     "b": "Jonathan Miller",
-     "section": "Main card",
-     "weight": "Ironweight 102 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Sam Alvey",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Sam_Alvey",
-      "nickname": "Smile'n",
-      "record": "34-18-1",
-      "stats": {
-       "Age": "40",
-       "Height": "6 ft 2 in",
-       "Reach": "75.5 in",
-       "Team": "Dan Henderson Fitness Center"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/SamAlvey.jpg/500px-SamAlvey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Jonathan Miller",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "2",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Matthew Semelsberger",
-     "b": "Michael Manno",
-     "section": "Main card",
-     "weight": "Middleweight 79 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Matthew Semelsberger",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Matthew_Semelsberger",
-      "nickname": "Semi the Jedi",
-      "record": "11-8-0",
-      "stats": {
-       "Age": "34",
-       "Height": "6 ft 1 in",
-       "Reach": "75 in",
-       "Team": "Clinch Academy"
-      }
-     },
-     "fb": {
-      "name": "Michael Manno",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "Decision (unanimous)",
-      "round": "5",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Benjamin Moser",
-     "b": "Julian Valencia",
-     "section": "Main card",
-     "weight": "Bantamweight 61 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Benjamin Moser",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Julian Valencia",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "KO",
-      "round": "1",
-      "time": "1:58"
-     }
-    },
-    {
-     "a": "Pat Carroll",
-     "b": "Nelson Best",
-     "section": "Main card",
-     "weight": "Heavyweight 120 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Pat Carroll",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Nelson Best",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "1",
-      "time": "1:46"
-     }
-    },
-    {
-     "a": "Blaine Shutt",
-     "b": "Hunter Starner",
-     "section": "Main card",
-     "weight": "Bantamweight 61 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Blaine Shutt",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Hunter Starner",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "2",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Eduardo Peralta",
-     "b": "Jay Haas",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Eduardo Peralta",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Jay Haas",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "2",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Elijah Harris",
-     "b": "Stevo Morris",
-     "section": "Prelims",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Elijah Harris",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Stevo Morris",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "1",
-      "time": "0:25"
-     }
-    },
-    {
-     "a": "Lex Ludlow",
-     "b": "Mike Liberto",
-     "section": "Prelims",
-     "weight": "Cruiserweight 93 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Lex Ludlow",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Mike Liberto",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "a",
-      "method": "TKO",
-      "round": "1",
-      "time": "2:00"
-     }
-    },
-    {
-     "a": "Brian Newman",
-     "b": "Dale Reed",
-     "section": "Prelims",
-     "weight": "Heavyweight 120 kg",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Brian Newman",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Dale Reed",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "result": {
-      "winner": "",
-      "method": "Draw (majority)",
-      "round": "3",
-      "time": "2:00"
-     }
-    }
-   ],
-   "finished": true,
-   "prelimsEstimated": true
-  },
   {
    "id": "ufc-ufc-fight-night-adesanya-vs-kopylov",
    "promotion": "UFC",
@@ -1798,10 +1165,10 @@
    "prelimsEstimated": true
   },
   {
-   "id": "pfl-pfl-mena-12-mma-s-most-wanted",
+   "id": "pfl-2026-in-professional-fighters-league",
    "promotion": "PFL",
-   "title": "PFL MENA 12: MMA's Most Wanted",
-   "url": "https://en.wikipedia.org/wiki/2026_in_Professional_Fighters_League#PFL_MENA_12%3A_MMA%27s_Most_Wanted",
+   "title": "2026 in Professional Fighters League",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Professional_Fighters_League",
    "date": "2026-12-11",
    "startMs": 1797037200000,
    "timeEstimated": true,
@@ -1973,6 +1340,283 @@
    "prelimsEstimated": true
   },
   {
+   "id": "pfl-pfl-africa-4-kigali",
+   "promotion": "PFL",
+   "title": "PFL Africa 4: Kigali",
+   "url": "https://en.wikipedia.org/wiki/PFL_Africa_4_%282026%29",
+   "date": "2026-12-12",
+   "startMs": 1797123600000,
+   "timeEstimated": true,
+   "prelimsMs": 1797116400000,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "David Samuel",
+     "b": "Shido Boris Esperança",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "2026 PFL Africa Welterweight Tournament Final.",
+     "fa": {
+      "name": "David Samuel",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/7/76/David_S._Goyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: RoadTrain · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Shido Boris Esperança"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (doctor stoppage)",
+      "round": "1",
+      "time": "4:11"
+     }
+    },
+    {
+     "a": "Patrick Ocheme",
+     "b": "Hussain Al Kurdi",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "2026 PFL Africa Lightweight Tournament Final.",
+     "fa": {
+      "name": "Patrick Ocheme"
+     },
+     "fb": {
+      "name": "Hussain Al Kurdi"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (doctor stoppage)",
+      "round": "2",
+      "time": "2:30"
+     }
+    },
+    {
+     "a": "Raphael Uchegbu",
+     "b": "Dwight Joseph",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "2026 PFL Africa Bantamweight Tournament Final.",
+     "fa": {
+      "name": "Raphael Uchegbu"
+     },
+     "fb": {
+      "name": "Dwight Joseph"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "5:00"
+     }
+    },
+    {
+     "a": "Benita van Rooij",
+     "b": "Juliet Ukah",
+     "section": "Main card",
+     "weight": "Catchweight (123 lb)",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Benita van Rooij"
+     },
+     "fb": {
+      "name": "Juliet Ukah"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical Submission (triangle choke)",
+      "round": "1",
+      "time": "3:12"
+     }
+    },
+    {
+     "a": "Justin Clarke",
+     "b": "Kevin Odongo",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Justin Clarke"
+     },
+     "fb": {
+      "name": "Kevin Odongo"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (retirement)",
+      "round": "1",
+      "time": "5:00"
+     }
+    },
+    {
+     "a": "Jordan Cabrel Fongno",
+     "b": "Emmanuel Lamptey",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jordan Cabrel Fongno"
+     },
+     "fb": {
+      "name": "Emmanuel Lamptey"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "2:18"
+     }
+    },
+    {
+     "a": "Rivaldo Pereira",
+     "b": "Mouhamed Ba",
+     "section": "Prelims",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "Ba missed weight (172.7 lb).",
+     "fa": {
+      "name": "Rivaldo Pereira"
+     },
+     "fb": {
+      "name": "Mouhamed Ba"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "3",
+      "time": "1:19"
+     }
+    },
+    {
+     "a": "Felista Mugo",
+     "b": "Sephora Kiala",
+     "section": "Prelims",
+     "weight": "Women's Strawweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Felista Mugo"
+     },
+     "fb": {
+      "name": "Sephora Kiala"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
+     }
+    },
+    {
+     "a": "Dona Salim Zigui",
+     "b": "Berci Noel Moufouha",
+     "section": "Prelims",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Dona Salim Zigui"
+     },
+     "fb": {
+      "name": "Berci Noel Moufouha"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (arm-triangle choke)",
+      "round": "1",
+      "time": "2:39"
+     }
+    },
+    {
+     "a": "Boule Godogo",
+     "b": "Ridouan Errami",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Boule Godogo"
+     },
+     "fb": {
+      "name": "Ridouan Errami"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
+     }
+    },
+    {
+     "a": "Eslam Abdul Baset",
+     "b": "Yahaya Yahuza",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Eslam Abdul Baset"
+     },
+     "fb": {
+      "name": "Yahaya Yahuza"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
+     }
+    },
+    {
+     "a": "Mor Dieye",
+     "b": "Cornel Thompson",
+     "section": "Prelims",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mor Dieye"
+     },
+     "fb": {
+      "name": "Cornel Thompson"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (guillotine choke)",
+      "round": "1",
+      "time": "1:02"
+     }
+    },
+    {
+     "a": "Bilal Lamkhanat",
+     "b": "Isaac Omeda",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Bilal Lamkhanat"
+     },
+     "fb": {
+      "name": "Isaac Omeda"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
+     }
+    }
+   ],
+   "finished": true,
+   "prelimsEstimated": true
+  },
+  {
    "id": "ufc-ufc-335-oliveira-vs-lopes",
    "promotion": "UFC",
    "title": "UFC 335: Oliveira vs. Lopes",
@@ -1984,30 +1628,16 @@
    "earlyPrelimsMs": 1797112800000,
    "bouts": [
     {
-     "a": "Charles Oliveira",
-     "b": "Diego Lopes",
+     "a": "Diego Lopes",
+     "b": "Charles Oliveira",
      "section": "Main card",
      "weight": "Lightweight",
      "title": true,
      "notes": "For the symbolic \"BMF\" title.",
      "fa": {
-      "name": "Charles Oliveira",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Charles_Oliveira",
-      "nickname": "do Bronxs",
-      "record": "37-11-0",
-      "stats": {
-       "Age": "37",
-       "Height": "5 ft 10 in",
-       "Reach": "74 in"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Charles_Oliveira_do_Bronxs.jpg/500px-Charles_Oliveira_do_Bronxs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Renan Silva · CC0 (Wikimedia Commons)"
-     },
-     "fb": {
       "name": "Diego Lopes",
       "url": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29",
-      "record": "28-8-0",
+      "record": "29-8-0",
       "stats": {
        "Age": "31",
        "Height": "5 ft 11 in",
@@ -2017,12 +1647,32 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_31%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
      },
+     "fb": {
+      "name": "Charles Oliveira",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Charles_Oliveira",
+      "nickname": "do Bronxs",
+      "record": "37-12-0",
+      "stats": {
+       "Age": "37",
+       "Height": "5 ft 10 in",
+       "Reach": "74 in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Charles_Oliveira_do_Bronxs.jpg/500px-Charles_Oliveira_do_Bronxs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Renan Silva · CC0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punches)",
+      "round": "1",
+      "time": "0:58"
+     },
      "pred": {
-      "fav": "a",
-      "pctA": 59,
-      "pctB": 41,
-      "oddsA": 1.61,
-      "oddsB": 2.35,
+      "fav": "b",
+      "pctA": 41,
+      "pctB": 59,
+      "oddsA": 2.35,
+      "oddsB": 1.61,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 15 bookmakers",
@@ -2428,7 +2078,7 @@
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "earlyPrelimsEstimated": false,
    "prelimsEstimated": false,
    "timeSource": "UFC.com"
@@ -3424,6 +3074,277 @@
     }
    ],
    "finished": false
+  },
+  {
+   "id": "pfl-pfl-lyon-lapilus-vs-mckee",
+   "promotion": "PFL",
+   "title": "PFL Lyon: Lapilus vs. McKee",
+   "url": "https://en.wikipedia.org/wiki/PFL_Lyon%3A_Lapilus_vs._McKee",
+   "date": "2026-12-19",
+   "startMs": 1797728400000,
+   "timeEstimated": true,
+   "prelimsMs": 1797696000000,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Taylor Lapilus",
+     "b": "Mitchell McKee",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": true,
+     "notes": "For the inaugural PFL Bantamweight Championship.",
+     "fa": {
+      "name": "Taylor Lapilus",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Lapilus",
+      "record": "24-4-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 6 in",
+       "Reach": "73 in",
+       "Team": "SBG Ireland"
+      }
+     },
+     "fb": {
+      "name": "Mitchell McKee",
+      "record": "11-0-0"
+     }
+    },
+    {
+     "a": "Bryan Battle",
+     "b": "Boris Mbarga Atangana",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Bryan Battle",
+      "url": "https://en.wikipedia.org/wiki/Bryan_Battle",
+      "record": "13-3-0",
+      "stats": {
+       "Age": "32",
+       "Height": "6 ft 2 in",
+       "Reach": "77 in",
+       "Team": "Carolina Combat Sports and Fitness"
+      }
+     },
+     "fb": {
+      "name": "Boris Mbarga Atangana",
+      "record": "9-0-0"
+     }
+    },
+    {
+     "a": "Abdoul Abdouraguimov",
+     "b": "Andreeas Binder",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Abdoul Abdouraguimov",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Abdoul.abduragimov.jpg/500px-Abdoul.abduragimov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoCredit": "Photo: Mustafa32755 · CC BY-SA 4.0 (Wikimedia Commons)",
+      "record": "20-1-0"
+     },
+     "fb": {
+      "name": "Andreeas Binder",
+      "record": "12-2-0"
+     }
+    },
+    {
+     "a": "Oualy Tandia",
+     "b": "Alex Lohoré",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Oualy Tandia",
+      "record": "6-0-0"
+     },
+     "fb": {
+      "name": "Alex Lohoré",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Alex_Lohore.png/500px-Alex_Lohore.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)",
+      "record": "26-12-0"
+     }
+    },
+    {
+     "a": "Fabian Edwards",
+     "b": "Ilian Bouafia",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Fabian Edwards",
+      "url": "https://en.wikipedia.org/wiki/Fabian_Edwards",
+      "record": "16-5-0",
+      "stats": {
+       "Age": "33",
+       "Height": "6 ft 1 in",
+       "Reach": "79+1/2 in",
+       "Team": "Ultimate Training Centre"
+      }
+     },
+     "fb": {
+      "name": "Ilian Bouafia",
+      "record": "8-1-0"
+     }
+    },
+    {
+     "a": "Baris Adiguzel",
+     "b": "Jack Cartwright",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Baris Adiguzel",
+      "record": "10-2-0"
+     },
+     "fb": {
+      "name": "Jack Cartwright",
+      "record": "14-2-0"
+     }
+    },
+    {
+     "a": "Bafode Gassama",
+     "b": "Coby Bradford",
+     "section": "Prelims",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Bafode Gassama",
+      "record": "4-0-0"
+     },
+     "fb": {
+      "name": "Coby Bradford",
+      "record": "6-4-0"
+     }
+    },
+    {
+     "a": "Dean Garnett",
+     "b": "Bryce Meredith",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Dean Garnett",
+      "record": "15-4-1"
+     },
+     "fb": {
+      "name": "Bryce Meredith",
+      "url": "https://en.wikipedia.org/wiki/Bryce_Meredith",
+      "record": "8-1-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 8 in",
+       "Team": "MMA Lab"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bryce_Meredith_in_2018.png/500px-Bryce_Meredith_in_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Mauricio Partida",
+     "b": "Luciano Pereira",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mauricio Partida",
+      "record": "11-0-0"
+     },
+     "fb": {
+      "name": "Luciano Pereira",
+      "record": "16-1-0"
+     }
+    },
+    {
+     "a": "Brandon Brachet",
+     "b": "Adam Meskini",
+     "section": "Prelims",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Brandon Brachet",
+      "record": "9-1-0"
+     },
+     "fb": {
+      "name": "Adam Meskini",
+      "record": "11-3-0"
+     }
+    },
+    {
+     "a": "Ciarán Clarke",
+     "b": "Mate Sanikidze",
+     "section": "Prelims",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ciarán Clarke",
+      "record": "10-1-0"
+     },
+     "fb": {
+      "name": "Mate Sanikidze"
+     }
+    },
+    {
+     "a": "Zakaria Hamou",
+     "b": "Amin Bouazza",
+     "section": "Prelims",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Zakaria Hamou",
+      "record": "4-0-0"
+     },
+     "fb": {
+      "name": "Amin Bouazza",
+      "record": "4-0-0"
+     }
+    },
+    {
+     "a": "Lorenzo Parente",
+     "b": "Stiven Shehu",
+     "section": "Prelims",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Lorenzo Parente",
+      "record": "4-0-0"
+     },
+     "fb": {
+      "name": "Stiven Shehu",
+      "record": "4-1-0"
+     }
+    },
+    {
+     "a": "Mathilde Aschenbrenner",
+     "b": "Shelda Chipito",
+     "section": "Prelims",
+     "weight": "Women's Strawweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mathilde Aschenbrenner",
+      "record": "3-0-0"
+     },
+     "fb": {
+      "name": "Shelda Chipito",
+      "record": "2-0-0"
+     }
+    }
+   ],
+   "finished": false,
+   "prelimsEstimated": false
   },
   {
    "id": "ufc-ufc-fight-night-rodr-guez-vs-garcia",
