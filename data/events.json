@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797120639045,
+ "generatedMs": 1797121240965,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2130,17 +2130,13 @@
      }
     },
     {
-     "a": "Quentin Pasley",
-     "b": "Junior Tafa",
+     "a": "Junior Tafa",
+     "b": "Quentin Pasley",
      "section": "Prelims",
      "weight": "Catchweight (222 lb)",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Quentin Pasley",
-      "record": "4-0-0"
-     },
-     "fb": {
       "name": "Junior Tafa",
       "url": "https://en.wikipedia.org/wiki/Junior_Tafa",
       "nickname": "The Juggernaut",
@@ -2152,12 +2148,22 @@
        "Team": "Soma Fight Club"
       }
      },
+     "fb": {
+      "name": "Quentin Pasley",
+      "record": "4-0-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "1",
+      "time": "3:54"
+     },
      "pred": {
-      "fav": "a",
-      "pctA": 75,
-      "pctB": 25,
-      "oddsA": 1.28,
-      "oddsB": 3.8,
+      "fav": "b",
+      "pctA": 25,
+      "pctB": 75,
+      "oddsA": 3.8,
+      "oddsB": 1.28,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -2188,7 +2194,7 @@
      },
      "result": {
       "winner": "a",
-      "method": "TKO (elbow injury)",
+      "method": "Technical Submission (kimura)",
       "round": "2",
       "time": "2:20"
      },
