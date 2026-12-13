@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797127841151,
+ "generatedMs": 1797128435775,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1488,7 +1488,7 @@
    "date": "2026-12-11",
    "startMs": 1797037200000,
    "timeEstimated": true,
-   "prelimsMs": null,
+   "prelimsMs": 1797030000000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -1515,6 +1515,12 @@
        "Reach": "75 in",
        "Team": "Team Bonafide"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1532,11 +1538,17 @@
       "name": "Joe Elmore",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "0:59"
      }
     },
     {
      "a": "Jessica Eye",
-     "b": "Desiree Yanez",
+     "b": "Sofia Landi",
      "section": "Main card",
      "weight": "W.Flyweight 57 kg",
      "title": false,
@@ -1557,63 +1569,14 @@
       "photoCredit": "Photo: Trixotoulis · CC BY-SA 4.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Desiree Yanez",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Francesco Ricchi",
-     "b": "Zeb Vincent",
-     "section": "Main card",
-     "weight": "Middleweight 79 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Francesco Ricchi",
-      "country": "Italy",
-      "flag": "🇮🇹"
+      "name": "Sofia Landi",
+      "country": "Argentina"
      },
-     "fb": {
-      "name": "Zeb Vincent",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Brandon Alfano",
-     "b": "Alex Davis",
-     "section": "Main card",
-     "weight": "Ironweight 102 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Brandon Alfano",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Alex Davis",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Murat Kazgan",
-     "b": "Israel Rodriguez",
-     "section": "Main card",
-     "weight": "Welterweight 75 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Murat Kazgan",
-      "country": "Turkey",
-      "flag": "🇹🇷"
-     },
-     "fb": {
-      "name": "Israel Rodriguez",
-      "country": "United States",
-      "flag": "🇺🇸"
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "5",
+      "time": "2:00"
      }
     },
     {
@@ -1632,6 +1595,84 @@
       "name": "Elvin Brito",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "",
+      "method": "Draw (majority)",
+      "round": "5",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Francesco Ricchi",
+     "b": "Zeb Vincent",
+     "section": "Main card",
+     "weight": "Middleweight 79 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Francesco Ricchi",
+      "country": "Italy",
+      "flag": "🇮🇹"
+     },
+     "fb": {
+      "name": "Zeb Vincent",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "4",
+      "time": "1:38"
+     }
+    },
+    {
+     "a": "Brandon Alfano",
+     "b": "Alex Davis",
+     "section": "Main card",
+     "weight": "Ironweight 102 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Brandon Alfano",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Alex Davis",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO",
+      "round": "1",
+      "time": "0:44"
+     }
+    },
+    {
+     "a": "Murat Kazgan",
+     "b": "Israel Rodriguez",
+     "section": "Main card",
+     "weight": "Welterweight 75 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Murat Kazgan",
+      "country": "Turkey",
+      "flag": "🇹🇷"
+     },
+     "fb": {
+      "name": "Israel Rodriguez",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO",
+      "round": "1",
+      "time": "1:41"
      }
     },
     {
@@ -1640,7 +1681,7 @@
      "section": "Main card",
      "weight": "Middleweight 79 kg",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Leo Acanda",
       "country": "United States",
@@ -1650,10 +1691,111 @@
       "name": "Justin Walters",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "1:09"
+     }
+    },
+    {
+     "a": "Lazar Stojadinovic",
+     "b": "Rey Trujillo",
+     "section": "Main card",
+     "weight": "Lightweight 70 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Lazar Stojadinovic",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Rey Trujillo",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Romain Courcier",
+     "b": "Alex Castro",
+     "section": "Prelims",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Romain Courcier",
+      "country": "France",
+      "flag": "🇫🇷"
+     },
+     "fb": {
+      "name": "Alex Castro",
+      "country": "Guam"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "1:59"
+     }
+    },
+    {
+     "a": "Billy Gonzalez",
+     "b": "Angelo Colon",
+     "section": "Prelims",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Billy Gonzalez",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Angelo Colon",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Rudoleh Cameron",
+     "b": "Carlo Ricci",
+     "section": "Prelims",
+     "weight": "Middleweight 79 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Rudoleh Cameron",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Carlo Ricci",
+      "country": "Venezuela"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO",
+      "round": "1",
+      "time": "0:27"
      }
     }
    ],
-   "finished": false
+   "finished": true,
+   "prelimsEstimated": true
   },
   {
    "id": "pfl-pfl-mena-12-mma-s-most-wanted",
