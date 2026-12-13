@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797159667930,
+ "generatedMs": 1797166863264,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2266,32 +2266,17 @@
      }
     },
     {
-     "a": "Prajanchai P.K.Saenchai",
-     "b": "Aliff Sor.Dechapan",
+     "a": "Aliff Sor.Dechapan",
+     "b": "Abdallah Ondash",
      "section": "The Inner Circle 43",
      "weight": "Strawweight Muay Thai",
      "title": true,
-     "notes": "For the unification ONE Strawweight Muay Thai World Championship.",
+     "notes": "For the ONE Strawweight Muay Thai World Championship.",
      "fa": {
-      "name": "Prajanchai P.K.Saenchai",
-      "country": "Thailand",
-      "flag": "🇹🇭",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Prajanchai_P.K.Saenchaimuaythaigym",
-      "record": "340-54-3",
-      "stats": {
-       "Age": "32",
-       "Height": "165 cm",
-       "Reach": "168 cm",
-       "Team": "P.K.Saenchai Muay Thai Gym"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prajanchai_Por._Petnamtong_5.jpg/500px-Prajanchai_Por._Petnamtong_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: B20180 · CC BY-SA 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
       "name": "Aliff Sor.Dechapan",
       "country": "Malaysia",
       "flag": "🇲🇾",
+      "rank": "C",
       "url": "https://en.wikipedia.org/wiki/Aliff_Sor.Dechapan",
       "stats": {
        "Age": "22",
@@ -2299,6 +2284,11 @@
        "Reach": "70 in",
        "Team": "Sor.Dechapan"
       }
+     },
+     "fb": {
+      "name": "Abdallah Ondash",
+      "country": "Lebanon",
+      "flag": "🇱🇧"
      }
     },
     {
