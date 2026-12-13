@@ -1,10 +1,10 @@
 {
- "generatedMs": 1797123655499,
+ "generatedMs": 1797124249203,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
    "ok": true,
-   "events": 9,
+   "events": 10,
    "message": ""
   },
   "BKFC": {
@@ -5142,6 +5142,19 @@
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
    "date": "2027-02-27",
    "startMs": 1803776400000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [],
+   "finished": false
+  },
+  {
+   "id": "ufc-ufc-fight-night-301",
+   "promotion": "UFC",
+   "title": "UFC Fight Night 301",
+   "url": "https://en.wikipedia.org/wiki/List_of_UFC_events",
+   "date": "2027-03-06",
+   "startMs": 1804381200000,
    "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
