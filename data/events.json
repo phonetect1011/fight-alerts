@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797135640811,
+ "generatedMs": 1797136254140,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -9,7 +9,7 @@
   },
   "BKFC": {
    "ok": true,
-   "events": 5,
+   "events": 6,
    "message": ""
   },
   "ONE": {
@@ -2062,6 +2062,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/SergeiPavlovich2018.png/500px-SergeiPavlovich2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Страна FM · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punches)",
+      "round": "2",
+      "time": "2:28"
      },
      "pred": {
       "fav": "b",
@@ -5460,6 +5466,48 @@
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [],
+   "finished": false
+  },
+  {
+   "id": "bkfc-bkfc-knucklemania-vii",
+   "promotion": "BKFC",
+   "title": "BKFC KnuckleMania VII",
+   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_KnuckleMania_VII",
+   "date": "2027-02-28",
+   "startMs": 1803862800000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Leonardo Perdomo",
+     "b": "Ben Rothwell",
+     "section": "Main card",
+     "weight": "Heavyweight 120 kg",
+     "title": true,
+     "notes": "For the vacant BKFC Heavyweight Championship.",
+     "fa": {
+      "name": "Leonardo Perdomo",
+      "country": "Cuba",
+      "flag": "🇨🇺"
+     },
+     "fb": {
+      "name": "Ben Rothwell",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Ben_Rothwell",
+      "record": "39-14-0",
+      "stats": {
+       "Age": "45",
+       "Height": "6 ft 4 in",
+       "Reach": "81 in",
+       "Team": "Roufusport"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ben_Rothwell_BKFC.jpg/500px-Ben_Rothwell_BKFC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Mike07754 · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    }
+   ],
    "finished": false
   },
   {
