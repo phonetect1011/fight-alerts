@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797133841600,
+ "generatedMs": 1797134454214,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2105,6 +2105,12 @@
        "Reach": "70 in",
        "Team": "Murcielago MMA"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
       "fav": "a",
