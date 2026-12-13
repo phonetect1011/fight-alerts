@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797135038276,
+ "generatedMs": 1797135640811,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -4706,19 +4706,163 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Abdulkarim Kurdanov",
+     "a": "Evgenii Kurdanov",
      "b": "Robbie Peralta",
      "section": "Main card",
      "weight": "TBA",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
-      "name": "Abdulkarim Kurdanov",
+      "name": "Evgenii Kurdanov",
       "country": "Russia",
       "flag": "🇷🇺"
      },
      "fb": {
       "name": "Robbie Peralta",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Ryan Petersen",
+     "b": "Josenaldo Silva",
+     "section": "Main card",
+     "weight": "Welterweight 75 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ryan Petersen",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Josenaldo Silva",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     }
+    },
+    {
+     "a": "Anthony Gonzalez",
+     "b": "Zach Russ",
+     "section": "Main card",
+     "weight": "Light Heavyweight 84 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Anthony Gonzalez",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Zach Russ",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Iman Williams",
+     "b": "Sean Schultz",
+     "section": "Main card",
+     "weight": "Cruiserweight 93 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Iman Williams",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Sean Schultz",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Eric Soto",
+     "b": "Juan Figuerva",
+     "section": "Main card",
+     "weight": "Heavyweight 120 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Eric Soto",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Juan Figuerva",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Mike Hansen",
+     "b": "Jared Lennon",
+     "section": "Main card",
+     "weight": "Bantamweight 61 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mike Hansen",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Jared Lennon",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Daniel Bradley",
+     "b": "Rodney Thomas",
+     "section": "Main card",
+     "weight": "Light Heavyweight 84 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Daniel Bradley",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Rodney Thomas",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Chase Gormley",
+     "b": "Lewis Rumsey",
+     "section": "Main card",
+     "weight": "Ironweight 102 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chase Gormley",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Lewis Rumsey",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Caleb Joseph Avila",
+     "b": "James Delsid",
+     "section": "Main card",
+     "weight": "Cruiserweight 93 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Caleb Joseph Avila",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "James Delsid",
       "country": "United States",
       "flag": "🇺🇸"
      }
@@ -5189,14 +5333,14 @@
      "notes": "For the BKFC Lightweight Championship.",
      "fa": {
       "name": "Ben Bonner",
-      "country": "England",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
       "rank": "C"
      },
      "fb": {
       "name": "Rico Franco",
-      "country": "England",
-      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
      }
     },
     {
@@ -5205,16 +5349,88 @@
      "section": "Main card",
      "weight": "Lightweight 70 kg",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Jimmy Sweeney",
-      "country": "Ireland",
-      "flag": "🇮🇪"
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
      },
      "fb": {
       "name": "James Lilley",
-      "country": "Wales",
-      "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿"
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Matty Hodgson",
+     "b": "Leigh Cohoon",
+     "section": "Main card",
+     "weight": "Light Heavyweight 84 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Matty Hodgson",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Leigh Cohoon",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Tommy Hawthorn",
+     "b": "Dan Morel",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Tommy Hawthorn",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Dan Morel",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Stew Martin",
+     "b": "Craig Kennerdale",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Stew Martin",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Craig Kennerdale",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Benjamin Lowe",
+     "b": "Harry Bray",
+     "section": "Main card",
+     "weight": "Middleweight 79 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Benjamin Lowe",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Harry Bray",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
      }
     }
    ],
