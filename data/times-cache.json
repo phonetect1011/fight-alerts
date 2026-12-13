@@ -114,9 +114,9 @@
    },
    {
     "times": {
-     "early": 1801346400000,
-     "main": 1801360800000,
-     "prelims": 1801353600000
+     "early": 1801342800000,
+     "main": 1801357200000,
+     "prelims": 1801350000000
     },
     "title": "Van vs Kape",
     "url": "https://www.ufc.com/event/ufc-336"
@@ -210,8 +210,16 @@
     },
     "title": "Buckley vs Malott",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
+   },
+   {
+    "times": {
+     "main": 1791676800000,
+     "prelims": 1791666000000
+    },
+    "title": "Allen vs Duncan",
+    "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1797128546728
+  "checked": 1797132666495
  }
 }
