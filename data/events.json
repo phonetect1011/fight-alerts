@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797125468878,
+ "generatedMs": 1797126041935,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -385,7 +385,7 @@
    "date": "2026-12-04",
    "startMs": 1796432400000,
    "timeEstimated": true,
-   "prelimsMs": null,
+   "prelimsMs": 1796425200000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -414,6 +414,12 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mike_%22The_Marine%22_Richman.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Mike Richman · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "4",
+      "time": "2:00"
      }
     },
     {
@@ -443,6 +449,12 @@
       "name": "Jonathan Miller",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "2:00"
      }
     },
     {
@@ -470,6 +482,12 @@
       "name": "Michael Manno",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "2:00"
      }
     },
     {
@@ -488,6 +506,12 @@
       "name": "Julian Valencia",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO",
+      "round": "1",
+      "time": "1:58"
      }
     },
     {
@@ -506,12 +530,66 @@
       "name": "Nelson Best",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "1",
+      "time": "1:46"
+     }
+    },
+    {
+     "a": "Blaine Shutt",
+     "b": "Hunter Starner",
+     "section": "Main card",
+     "weight": "Bantamweight 61 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Blaine Shutt",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Hunter Starner",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "2:00"
+     }
+    },
+    {
+     "a": "Eduardo Peralta",
+     "b": "Jay Haas",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Eduardo Peralta",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Jay Haas",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "2",
+      "time": "2:00"
      }
     },
     {
      "a": "Elijah Harris",
      "b": "Stevo Morris",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Featherweight 66 kg",
      "title": false,
      "notes": "",
@@ -524,48 +602,18 @@
       "name": "Stevo Morris",
       "country": "United States",
       "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Jay Haas",
-     "b": "Eduardo Peralta",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Jay Haas",
-      "country": "United States",
-      "flag": "🇺🇸"
      },
-     "fb": {
-      "name": "Eduardo Peralta",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Hunter Starner",
-     "b": "Blaine Shutt",
-     "section": "Main card",
-     "weight": "Bantamweight 61 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Hunter Starner",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Blaine Shutt",
-      "country": "United States",
-      "flag": "🇺🇸"
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "1",
+      "time": "0:25"
      }
     },
     {
      "a": "Lex Ludlow",
      "b": "Mike Liberto",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Cruiserweight 93 kg",
      "title": false,
      "notes": "",
@@ -578,48 +626,18 @@
       "name": "Mike Liberto",
       "country": "United States",
       "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Zach Pannell",
-     "b": "Zachary Shingara",
-     "section": "Main card",
-     "weight": "Lightweight 70 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Zach Pannell",
-      "country": "United States",
-      "flag": "🇺🇸"
      },
-     "fb": {
-      "name": "Zachary Shingara",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Colin Reeser",
-     "b": "Fabricio Berrun",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Colin Reeser",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Fabricio Berrun",
-      "country": "United States",
-      "flag": "🇺🇸"
+     "result": {
+      "winner": "a",
+      "method": "TKO",
+      "round": "1",
+      "time": "2:00"
      }
     },
     {
      "a": "Brian Newman",
      "b": "Dale Reed",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Heavyweight 120 kg",
      "title": false,
      "notes": "|}",
@@ -632,10 +650,17 @@
       "name": "Dale Reed",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "",
+      "method": "Draw (majority)",
+      "round": "3",
+      "time": "2:00"
      }
     }
    ],
-   "finished": false
+   "finished": true,
+   "prelimsEstimated": true
   },
   {
    "id": "ufc-ufc-fight-night-adesanya-vs-kopylov",
@@ -2086,7 +2111,7 @@
      },
      "result": {
       "winner": "",
-      "method": "NC (accidental knee to the groin)",
+      "method": "No Contest (accidental knee to the groin)",
       "round": "2",
       "time": "1:28"
      },
@@ -2152,7 +2177,7 @@
       "name": "Junior Tafa",
       "url": "https://en.wikipedia.org/wiki/Junior_Tafa",
       "nickname": "The Juggernaut",
-      "record": "7-6-0",
+      "record": "8-6-0",
       "stats": {
        "Age": "30",
        "Height": "6 ft 3 in",
