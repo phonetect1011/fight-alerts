@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797129046715,
+ "generatedMs": 1797129643117,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2169,7 +2169,7 @@
      "fa": {
       "name": "Damian Pinas",
       "url": "https://en.wikipedia.org/wiki/Damian_Pinas",
-      "record": "11-1-0",
+      "record": "12-1-0",
       "stats": {
        "Age": "24",
        "Height": "6 ft 1 in",
@@ -2180,6 +2180,12 @@
      "fb": {
       "name": "Christopher Ewert",
       "record": "9-2-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punch)",
+      "round": "1",
+      "time": "2:31"
      },
      "pred": {
       "fav": "a",
