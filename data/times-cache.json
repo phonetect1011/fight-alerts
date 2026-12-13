@@ -89,19 +89,10 @@
   "cards": [
    {
     "times": {
-     "early": 1797112800000,
-     "main": 1797127200000,
-     "prelims": 1797120000000
-    },
-    "title": "See these athletes in action at  UFC 335",
-    "url": "https://www.ufc.com/event/ufc-335"
-   },
-   {
-    "times": {
      "main": 1800147600000,
      "prelims": 1800136800000
     },
-    "title": "Rodriguez vs Garcia",
+    "title": "See these athletes in action at  UFC Fight Night",
     "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027"
    },
    {
@@ -139,8 +130,8 @@
    },
    {
     "times": {
-     "main": 1803160800000,
-     "prelims": 1803153600000
+     "main": 1803171600000,
+     "prelims": 1803164400000
     },
     "title": "TBD vs TBD",
     "url": "https://www.ufc.com/event/ufc-337"
@@ -152,6 +143,23 @@
     },
     "title": "TBD vs TBD",
     "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+   },
+   {
+    "times": {
+     "main": 1804381200000,
+     "prelims": 1804370400000
+    },
+    "title": "TBD vs TBD",
+    "url": "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
+   },
+   {
+    "times": {
+     "early": 1797112800000,
+     "main": 1797127200000,
+     "prelims": 1797120000000
+    },
+    "title": "Oliveira vs Lopes",
+    "url": "https://www.ufc.com/event/ufc-335"
    },
    {
     "times": {
@@ -210,16 +218,8 @@
     },
     "title": "Buckley vs Malott",
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
-   },
-   {
-    "times": {
-     "main": 1791676800000,
-     "prelims": 1791666000000
-    },
-    "title": "Allen vs Duncan",
-    "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
    }
   ],
-  "checked": 1797136389382
+  "checked": 1797145458164
  }
 }
