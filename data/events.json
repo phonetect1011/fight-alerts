@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797119443041,
+ "generatedMs": 1797120061833,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2165,13 +2165,17 @@
      }
     },
     {
-     "a": "Jacqueline Cavalcanti",
-     "b": "Michelle Montague",
+     "a": "Michelle Montague",
+     "b": "Jacqueline Cavalcanti",
      "section": "Early prelims",
      "weight": "Women's Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Michelle Montague",
+      "record": "8-0-0"
+     },
+     "fb": {
       "name": "Jacqueline Cavalcanti",
       "url": "https://en.wikipedia.org/wiki/Jacqueline_Cavalcanti",
       "record": "10-2-0",
@@ -2182,16 +2186,18 @@
        "Team": "Reborn Fight Team"
       }
      },
-     "fb": {
-      "name": "Michelle Montague",
-      "record": "8-0-0"
+     "result": {
+      "winner": "a",
+      "method": "TKO (elbow injury)",
+      "round": "2",
+      "time": "2:20"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 41,
-      "pctB": 59,
-      "oddsA": 2.36,
-      "oddsB": 1.62,
+      "fav": "a",
+      "pctA": 59,
+      "pctB": 41,
+      "oddsA": 1.62,
+      "oddsB": 2.36,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
