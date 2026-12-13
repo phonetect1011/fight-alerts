@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797122441660,
+ "generatedMs": 1797123038066,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2097,13 +2097,17 @@
      }
     },
     {
-     "a": "Chris Gutiérrez",
-     "b": "Cody Haddon",
+     "a": "Cody Haddon",
+     "b": "Chris Gutiérrez",
      "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Cody Haddon",
+      "record": "9-1-0"
+     },
+     "fb": {
       "name": "Chris Gutiérrez",
       "url": "https://en.wikipedia.org/wiki/Chris_Guti%C3%A9rrez",
       "record": "22-7-2",
@@ -2113,16 +2117,18 @@
        "Team": "Factory X"
       }
      },
-     "fb": {
-      "name": "Cody Haddon",
-      "record": "9-1-0"
+     "result": {
+      "winner": "a",
+      "method": "Submission (rear-naked choke)",
+      "round": "2",
+      "time": "1:36"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 24,
-      "pctB": 76,
-      "oddsA": 3.92,
-      "oddsB": 1.26,
+      "fav": "a",
+      "pctA": 76,
+      "pctB": 24,
+      "oddsA": 1.26,
+      "oddsB": 3.92,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
