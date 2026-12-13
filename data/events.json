@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797173914857,
+ "generatedMs": 1797180645804,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1807,7 +1807,7 @@
      },
      "result": {
       "winner": "a",
-      "method": "TKO (punch)",
+      "method": "TKO (punches)",
       "round": "1",
       "time": "2:31"
      }
@@ -5056,6 +5056,28 @@
      "fb": {
       "name": "Ryan Loder",
       "record": "8-3-0"
+     }
+    },
+    {
+     "a": "Miranda Maverick",
+     "b": "Eduarda Moura",
+     "section": "Main card",
+     "weight": "Women's Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Miranda Maverick",
+      "url": "https://en.wikipedia.org/wiki/Miranda_Maverick",
+      "record": "15-6-0",
+      "stats": {
+       "Age": "29",
+       "Height": "5 ft 3 in",
+       "Reach": "65 in",
+       "Team": "Team Elevation"
+      }
+     },
+     "fb": {
+      "name": "Eduarda Moura"
      }
     }
    ],
