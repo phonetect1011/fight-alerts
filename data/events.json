@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797131440402,
+ "generatedMs": 1797132038267,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2119,24 +2119,13 @@
      }
     },
     {
-     "a": "King Green",
-     "b": "Jared Gordon",
+     "a": "Jared Gordon",
+     "b": "King Green",
      "section": "Main card",
      "weight": "Catchweight (165 lb)",
      "title": false,
-     "notes": "",
+     "notes": "Green was deducted one point in round 1 due to an eye poke.",
      "fa": {
-      "name": "King Green",
-      "url": "https://en.wikipedia.org/wiki/King_Green",
-      "record": "36-18-1",
-      "stats": {
-       "Age": "40",
-       "Height": "5 ft 10 in",
-       "Reach": "71 in",
-       "Team": "Pinnacle MMA"
-      }
-     },
-     "fb": {
       "name": "Jared Gordon",
       "url": "https://en.wikipedia.org/wiki/Jared_Gordon",
       "record": "21-10-0",
@@ -2147,12 +2136,29 @@
        "Team": "Kill Cliff FC"
       }
      },
+     "fb": {
+      "name": "King Green",
+      "url": "https://en.wikipedia.org/wiki/King_Green",
+      "record": "36-18-1",
+      "stats": {
+       "Age": "40",
+       "Height": "5 ft 10 in",
+       "Reach": "71 in",
+       "Team": "Pinnacle MMA"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
+     },
      "pred": {
-      "fav": "a",
-      "pctA": 66,
-      "pctB": 34,
-      "oddsA": 1.45,
-      "oddsB": 2.8,
+      "fav": "b",
+      "pctA": 34,
+      "pctB": 66,
+      "oddsA": 2.8,
+      "oddsB": 1.45,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 13 bookmakers",
