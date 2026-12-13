@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797124842448,
+ "generatedMs": 1797125431407,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2066,7 +2066,7 @@
      "section": "Prelims",
      "weight": "Lightweight",
      "title": false,
-     "notes": "",
+     "notes": "Accidental knee to the groin rendered Padilla unable to continue.",
      "fa": {
       "name": "Chase Hooper",
       "url": "https://en.wikipedia.org/wiki/Chase_Hooper",
@@ -2083,6 +2083,12 @@
      "fb": {
       "name": "Chris Padilla",
       "record": "18-6-1"
+     },
+     "result": {
+      "winner": "",
+      "method": "NC (accidental knee to the groin)",
+      "round": "2",
+      "time": "1:28"
      },
      "pred": {
       "fav": "b",
@@ -2110,7 +2116,7 @@
      "fb": {
       "name": "Chris Gutiérrez",
       "url": "https://en.wikipedia.org/wiki/Chris_Guti%C3%A9rrez",
-      "record": "22-7-2",
+      "record": "22-8-2",
       "stats": {
        "Age": "35",
        "Height": "5 ft 8 in",
