@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797126641367,
+ "generatedMs": 1797127251533,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2052,13 +2052,17 @@
      }
     },
     {
-     "a": "Kyler Phillips",
-     "b": "Ethyn Ewing",
+     "a": "Ethyn Ewing",
+     "b": "Kyler Phillips",
      "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Ethyn Ewing",
+      "record": "10-2-0"
+     },
+     "fb": {
       "name": "Kyler Phillips",
       "url": "https://en.wikipedia.org/wiki/Kyler_Phillips",
       "record": "12-5-0",
@@ -2069,16 +2073,18 @@
        "Team": "MMA Lab"
       }
      },
-     "fb": {
-      "name": "Ethyn Ewing",
-      "record": "10-2-0"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 30,
-      "pctB": 70,
-      "oddsA": 3.17,
-      "oddsB": 1.36,
+      "fav": "a",
+      "pctA": 70,
+      "pctB": 30,
+      "oddsA": 1.36,
+      "oddsB": 3.17,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 14 bookmakers",
