@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797209450461,
+ "generatedMs": 1797216646257,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1623,7 +1623,7 @@
    "url": "https://en.wikipedia.org/wiki/UFC_335",
    "date": "2026-12-12",
    "startMs": 1797127200000,
-   "timeEstimated": false,
+   "timeEstimated": true,
    "prelimsMs": 1797120000000,
    "earlyPrelimsMs": 1797112800000,
    "bouts": [
@@ -2036,8 +2036,7 @@
    ],
    "finished": true,
    "earlyPrelimsEstimated": false,
-   "prelimsEstimated": false,
-   "timeSource": "UFC.com"
+   "prelimsEstimated": true
   },
   {
    "id": "one-one-friday-fights-183-the-inner-circle-43",
@@ -5133,6 +5132,45 @@
      }
     },
     {
+     "a": "Ciryl Gane",
+     "b": "Cain Velasquez",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ciryl Gane",
+      "country": "France",
+      "flag": "🇫🇷",
+      "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
+      "nickname": "Bon Gamin (Good Kid)",
+      "record": "15-2-0",
+      "stats": {
+       "Age": "36",
+       "Height": "6 ft 5 in",
+       "Reach": "81 in",
+       "Team": "MMA Factory"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_64%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cain Velasquez",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Cain_Velasquez",
+      "record": "14-3-0",
+      "stats": {
+       "Age": "44",
+       "Height": "6 ft 1 in",
+       "Reach": "77 in",
+       "Team": "American Kickboxing Academy"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cain_Velasquez.jpg/500px-Cain_Velasquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The Doppelganger (talk) (Adam Etheridge) · CC BY-SA 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
      "a": "Julianna Peña",
      "b": "Cris Cyborg",
      "section": "Main card",
@@ -5384,7 +5422,7 @@
       "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5427,11 +5465,11 @@
       "fav": "b",
       "pctA": 40,
       "pctB": 60,
-      "oddsA": 2.37,
-      "oddsB": 1.58,
+      "oddsA": 2.38,
+      "oddsB": 1.57,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     }
@@ -5507,6 +5545,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797195152418,
- "oddsCreditsLeft": "400"
+ "oddsUpdatedMs": 1797216671961,
+ "oddsCreditsLeft": "398"
 }
