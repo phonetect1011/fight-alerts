@@ -1,27 +1,4 @@
 {
- "2026-12-11": {
-  "checked": 1797087063570,
-  "events": [
-   {
-    "strEvent": "Tyson Fury vs Anthony Joshua",
-    "strLeague": "Boxing",
-    "strTimeLocal": "20:00:00",
-    "strTimestamp": "2026-12-11T20:00:00"
-   },
-   {
-    "strEvent": "SmackDown #1425",
-    "strLeague": "WWE",
-    "strTimeLocal": "19:00:00",
-    "strTimestamp": "2026-12-11T11:00:00"
-   },
-   {
-    "strEvent": "158 A Night On The Naughty List",
-    "strLeague": "EVE",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-11T00:00:00"
-   }
-  ]
- },
  "2026-12-12": {
   "checked": 1797173942800,
   "events": [
@@ -220,6 +197,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    }
   ],
-  "checked": 1797202260652
+  "checked": 1797209472784
  }
 }

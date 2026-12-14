@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797202237659,
+ "generatedMs": 1797209450461,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -210,7 +210,7 @@
       "url": "https://en.wikipedia.org/wiki/Ion_Cu%C8%9Belaba",
       "record": "20-13-1",
       "stats": {
-       "Age": "32",
+       "Age": "33",
        "Height": "6 ft 1 in",
        "Reach": "75 in",
        "Team": "MMA Factory"
@@ -5332,16 +5332,110 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-337",
+   "id": "ufc-ufc-337-strickland-vs-imavov-2",
    "promotion": "UFC",
-   "title": "UFC 337",
+   "title": "UFC 337: Strickland vs. Imavov 2",
    "url": "https://en.wikipedia.org/wiki/UFC_337",
    "date": "2027-02-20",
-   "startMs": 1803175200000,
-   "timeEstimated": true,
+   "startMs": 1803184200000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "Sean Strickland",
+     "b": "Nassourdine Imavov",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": true,
+     "notes": "For the UFC Middleweight Championship.",
+     "fa": {
+      "name": "Sean Strickland",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Sean_Strickland",
+      "record": "31-7-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 1 in",
+       "Reach": "76 in",
+       "Team": "Xtreme Couture"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sean_Strickland_at_UFN_200.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: MMAnytt · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Nassourdine Imavov",
+      "url": "https://en.wikipedia.org/wiki/Nassourdine_Imavov",
+      "record": "17-4-0",
+      "stats": {
+       "Age": "31",
+       "Height": "6 ft 3 in",
+       "Reach": "75 in",
+       "Team": "Venum Training Camp"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nassourdine_Imavov.jpg/500px-Nassourdine_Imavov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: JoeKhanMMA · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 54,
+      "pctB": 46,
+      "oddsA": 1.75,
+      "oddsB": 2.08,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 4 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Jorge Masvidal",
+     "b": "Mike Perry",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jorge Masvidal",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Masvidal",
+      "nickname": "Gamebred",
+      "record": "35-17-0",
+      "stats": {
+       "Age": "42",
+       "Height": "5 ft 11 in",
+       "Reach": "74 in",
+       "Team": "American Top Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jorge_Masvidal_2023.jpg/500px-Jorge_Masvidal_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Mike Perry",
+      "url": "https://en.wikipedia.org/wiki/Mike_Perry_%28fighter%29",
+      "nickname": "Platinum",
+      "record": "15-9-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 10 in",
+       "Reach": "71 in",
+       "Team": "MMA Masters"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mike_Perry_at_UFC_229.jpg/500px-Mike_Perry_at_UFC_229.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 40,
+      "pctB": 60,
+      "oddsA": 2.37,
+      "oddsB": 1.58,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 4 bookmakers",
+      "source": "Bookmaker odds"
+     }
+    }
+   ],
    "finished": false
   },
   {
