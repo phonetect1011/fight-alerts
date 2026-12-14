@@ -1,21 +1,5 @@
-ESPN records: filled 99, still missing 45
+ESPN records: filled 83, still missing 45
 
-  + Luke Riley: 15-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Gabriel Santos: 12-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Levan Chokheli: 16-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Mairon Santos: 19-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Magomed Tuchalov: 8-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Uran Satybaldiev: 10-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Ivan Gnizditskiy: 7-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Hecher Sosa: 15-2-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Elves Brener: 18-6-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Matthieu Letho Duclos: 12-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Modestino Rodrigues: 8-2-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Jafel Filho: 18-5-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Pavel Andrusca: 10-0-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Mehemmedeli Osmanli: 13-3-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Marco Tulio: 14-4-0  (UFC Fight Night: Adesanya vs. Kopylov)
-  + Anvarbek Daniyalbekov: 15-1-0  (UFC Fight Night: Adesanya vs. Kopylov)
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
   - Abdelkrim Zouad: not found on ESPN  (2026 in Professional Fighters League)
