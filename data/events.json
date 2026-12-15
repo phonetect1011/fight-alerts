@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797339040420,
+ "generatedMs": 1797346244317,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2381,10 +2381,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 58,
-      "pctB": 42,
-      "oddsA": 1.61,
-      "oddsB": 2.25,
+      "pctA": 62,
+      "pctB": 38,
+      "oddsA": 1.53,
+      "oddsB": 2.45,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -4069,10 +4069,10 @@
       "pctA": 54,
       "pctB": 46,
       "oddsA": 1.75,
-      "oddsB": 2.07,
+      "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4495,7 +4495,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4533,13 +4533,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
+      "pctA": 43,
+      "pctB": 57,
       "oddsA": 2.2,
-      "oddsB": 1.69,
+      "oddsB": 1.68,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4932,28 +4932,6 @@
       "name": "Ryan Loder",
       "record": "8-3-0"
      }
-    },
-    {
-     "a": "Miranda Maverick",
-     "b": "Eduarda Moura",
-     "section": "Main card",
-     "weight": "Women's Flyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Miranda Maverick",
-      "url": "https://en.wikipedia.org/wiki/Miranda_Maverick",
-      "record": "15-6-0",
-      "stats": {
-       "Age": "29",
-       "Height": "5 ft 3 in",
-       "Reach": "65 in",
-       "Team": "Team Elevation"
-      }
-     },
-     "fb": {
-      "name": "Eduarda Moura"
-     }
     }
    ],
    "finished": false
@@ -5130,11 +5108,11 @@
       "fav": "a",
       "pctA": 55,
       "pctB": 45,
-      "oddsA": 1.75,
-      "oddsB": 2.09,
+      "oddsA": 1.74,
+      "oddsB": 2.1,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 6 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5177,11 +5155,11 @@
       "fav": "b",
       "pctA": 39,
       "pctB": 61,
-      "oddsA": 2.39,
+      "oddsA": 2.4,
       "oddsB": 1.57,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 6 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     }
@@ -5257,6 +5235,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797324739725,
- "oddsCreditsLeft": "388"
+ "oddsUpdatedMs": 1797346331697,
+ "oddsCreditsLeft": "386"
 }

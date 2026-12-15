@@ -1,4 +1,4 @@
-ESPN records: filled 83, still missing 45
+ESPN records: filled 83, still missing 44
 
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
@@ -129,4 +129,3 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Ollie Schmid: 5-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Cezary Oleksiejczuk: 17-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Ryan Loder: 8-3-0  (UFC Fight Night: Pyfer vs. Nickal)
-  - Eduarda Moura: not found on ESPN  (UFC Fight Night: Pyfer vs. Nickal)
