@@ -1,27 +1,4 @@
 {
- "2026-12-12": {
-  "checked": 1797173942800,
-  "events": [
-   {
-    "strEvent": "Caged Steel 44",
-    "strLeague": "Caged Steel",
-    "strTimeLocal": "00:00:00",
-    "strTimestamp": "2026-12-12T00:00:00"
-   },
-   {
-    "strEvent": "Wrestlepalooza",
-    "strLeague": "WWE",
-    "strTimeLocal": "20:00:00",
-    "strTimestamp": "2026-12-12T12:00:00"
-   },
-   {
-    "strEvent": "UFC 335 Oliveira vs Lopes",
-    "strLeague": "UFC",
-    "strTimeLocal": "14:00:00",
-    "strTimestamp": "2026-12-12T22:00:00"
-   }
-  ]
- },
  "2026-12-18": {
   "checked": 1797288671586,
   "events": [
