@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797295840062,
+ "generatedMs": 1797303039730,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1626,8 +1626,8 @@
     }
    ],
    "finished": true,
-   "earlyPrelimsEstimated": false,
-   "prelimsEstimated": true
+   "prelimsEstimated": true,
+   "earlyPrelimsEstimated": true
   },
   {
    "id": "one-one-friday-fights-183-the-inner-circle-43",
@@ -2666,6 +2666,17 @@
      "fb": {
       "name": "Boris Mbarga Atangana",
       "record": "9-0-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 38,
+      "pctB": 62,
+      "oddsA": 2.53,
+      "oddsB": 1.57,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2684,6 +2695,17 @@
      "fb": {
       "name": "Andreeas Binder",
       "record": "12-2-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 76,
+      "pctB": 24,
+      "oddsA": 1.25,
+      "oddsB": 4.0,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2702,6 +2724,17 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Alex_Lohore.png/500px-Alex_Lohore.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)",
       "record": "26-12-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 68,
+      "pctB": 32,
+      "oddsA": 1.42,
+      "oddsB": 3.0,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2725,6 +2758,17 @@
      "fb": {
       "name": "Ilian Bouafia",
       "record": "8-1-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 65,
+      "pctB": 35,
+      "oddsA": 1.5,
+      "oddsB": 2.74,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2781,6 +2825,17 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bryce_Meredith_in_2018.png/500px-Bryce_Meredith_in_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 35,
+      "pctB": 65,
+      "oddsA": 2.77,
+      "oddsB": 1.49,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2860,6 +2915,17 @@
      "fb": {
       "name": "Stiven Shehu",
       "record": "4-1-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.67,
+      "oddsB": 2.3,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -3958,8 +4024,8 @@
       "fav": "a",
       "pctA": 54,
       "pctB": 46,
-      "oddsA": 1.77,
-      "oddsB": 2.05,
+      "oddsA": 1.75,
+      "oddsB": 2.07,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 13 bookmakers",
@@ -4617,11 +4683,11 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 42,
-      "pctB": 58,
-      "oddsA": 2.2,
-      "oddsB": 1.62,
-      "tier": "Slight favourite",
+      "pctA": 31,
+      "pctB": 69,
+      "oddsA": 3.0,
+      "oddsB": 1.33,
+      "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
       "source": "Bookmaker odds"
@@ -5147,6 +5213,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797281465267,
- "oddsCreditsLeft": "392"
+ "oddsUpdatedMs": 1797303065332,
+ "oddsCreditsLeft": "390"
 }
