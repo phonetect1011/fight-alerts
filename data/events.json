@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797317447460,
+ "generatedMs": 1797324641585,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1393,7 +1393,8 @@
       }
      },
      "fb": {
-      "name": "Christopher Ewert"
+      "name": "Christopher Ewert",
+      "record": "9-3-0"
      },
      "result": {
       "winner": "a",
@@ -1410,7 +1411,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ethyn Ewing"
+      "name": "Ethyn Ewing",
+      "record": "11-2-0"
      },
      "fb": {
       "name": "Kyler Phillips",
@@ -1451,7 +1453,8 @@
       "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Chris Padilla"
+      "name": "Chris Padilla",
+      "record": "18-6-1"
      },
      "result": {
       "winner": "",
@@ -1468,7 +1471,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Cody Haddon"
+      "name": "Cody Haddon",
+      "record": "10-1-0"
      },
      "fb": {
       "name": "Chris Gutiérrez",
@@ -1507,7 +1511,8 @@
       }
      },
      "fb": {
-      "name": "Quentin Pasley"
+      "name": "Quentin Pasley",
+      "record": "4-1-0"
      },
      "result": {
       "winner": "a",
@@ -1524,7 +1529,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Michelle Montague"
+      "name": "Michelle Montague",
+      "record": "9-0-0"
      },
      "fb": {
       "name": "Jacqueline Cavalcanti",
@@ -1552,10 +1558,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "John Yannis"
+      "name": "John Yannis",
+      "record": "11-5-0"
      },
      "fb": {
-      "name": "Malcolm Wellmaker"
+      "name": "Malcolm Wellmaker",
+      "record": "10-4-0"
      },
      "result": {
       "winner": "a",
@@ -1584,7 +1592,8 @@
       "photoCredit": "Photo: Friday Night Fights MuayThai · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Shanelle Dyer"
+      "name": "Shanelle Dyer",
+      "record": "8-2-0"
      },
      "result": {
       "winner": "a",
@@ -1601,10 +1610,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Roque Conceição"
+      "name": "Roque Conceição",
+      "record": "13-3-0"
      },
      "fb": {
-      "name": "Nilson Rojas"
+      "name": "Nilson Rojas",
+      "record": "9-2-0"
      },
      "result": {
       "winner": "a",
@@ -2151,8 +2162,8 @@
    "title": "RAF 16: Chimaev vs. Evans",
    "url": "https://en.wikipedia.org/wiki/RAF_16",
    "date": "2026-12-19",
-   "startMs": 1797728400000,
-   "timeEstimated": true,
+   "startMs": 1797724800000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -2230,6 +2241,17 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yoel_Romero.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Эркек · CC0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 87,
+      "pctB": 13,
+      "oddsA": 1.07,
+      "oddsB": 7.0,
+      "tier": "Heavy favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2356,6 +2378,17 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marlon_Moraes.jpg/500px-Marlon_Moraes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Sambo1096 · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.61,
+      "oddsB": 2.25,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2459,6 +2492,17 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ra%C3%BAl_Rosas_Jr._2024.png/500px-Ra%C3%BAl_Rosas_Jr._2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 21,
+      "pctB": 79,
+      "oddsA": 4.5,
+      "oddsB": 1.17,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2595,6 +2639,17 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png/500px-%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: ホタテマン0010 · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 84,
+      "pctB": 16,
+      "oddsA": 1.11,
+      "oddsB": 6.0,
+      "tier": "Heavy favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     }
    ],
@@ -2630,7 +2685,8 @@
       }
      },
      "fb": {
-      "name": "Mitchell McKee"
+      "name": "Mitchell McKee",
+      "record": "11-0-0"
      }
     },
     {
@@ -2652,7 +2708,8 @@
       }
      },
      "fb": {
-      "name": "Boris Mbarga Atangana"
+      "name": "Boris Mbarga Atangana",
+      "record": "9-0-0"
      },
      "pred": {
       "fav": "b",
@@ -2676,10 +2733,12 @@
      "fa": {
       "name": "Abdoul Abdouraguimov",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Abdoul.abduragimov.jpg/500px-Abdoul.abduragimov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoCredit": "Photo: Mustafa32755 · CC BY-SA 4.0 (Wikimedia Commons)"
+      "photoCredit": "Photo: Mustafa32755 · CC BY-SA 4.0 (Wikimedia Commons)",
+      "record": "20-1-0"
      },
      "fb": {
-      "name": "Andreeas Binder"
+      "name": "Andreeas Binder",
+      "record": "12-2-0"
      },
      "pred": {
       "fav": "a",
@@ -2701,12 +2760,14 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Oualy Tandia"
+      "name": "Oualy Tandia",
+      "record": "6-0-0"
      },
      "fb": {
       "name": "Alex Lohoré",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Alex_Lohore.png/500px-Alex_Lohore.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)"
+      "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)",
+      "record": "26-12-0"
      },
      "pred": {
       "fav": "a",
@@ -2739,7 +2800,8 @@
       }
      },
      "fb": {
-      "name": "Ilian Bouafia"
+      "name": "Ilian Bouafia",
+      "record": "8-1-0"
      },
      "pred": {
       "fav": "a",
@@ -2761,10 +2823,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Baris Adiguzel"
+      "name": "Baris Adiguzel",
+      "record": "10-2-0"
      },
      "fb": {
-      "name": "Jack Cartwright"
+      "name": "Jack Cartwright",
+      "record": "14-2-0"
      }
     },
     {
@@ -2775,10 +2839,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Bafode Gassama"
+      "name": "Bafode Gassama",
+      "record": "4-0-0"
      },
      "fb": {
-      "name": "Coby Bradford"
+      "name": "Coby Bradford",
+      "record": "6-4-0"
      }
     },
     {
@@ -2789,7 +2855,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Dean Garnett"
+      "name": "Dean Garnett",
+      "record": "15-4-1"
      },
      "fb": {
       "name": "Bryce Meredith",
@@ -2823,10 +2890,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Mauricio Partida"
+      "name": "Mauricio Partida",
+      "record": "11-0-0"
      },
      "fb": {
-      "name": "Luciano Pereira"
+      "name": "Luciano Pereira",
+      "record": "16-1-0"
      }
     },
     {
@@ -2837,10 +2906,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Brandon Brachet"
+      "name": "Brandon Brachet",
+      "record": "9-1-0"
      },
      "fb": {
-      "name": "Adam Meskini"
+      "name": "Adam Meskini",
+      "record": "11-3-0"
      }
     },
     {
@@ -2851,7 +2922,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ciarán Clarke"
+      "name": "Ciarán Clarke",
+      "record": "10-1-0"
      },
      "fb": {
       "name": "Mate Sanikidze"
@@ -2865,10 +2937,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Zakaria Hamou"
+      "name": "Zakaria Hamou",
+      "record": "4-0-0"
      },
      "fb": {
-      "name": "Amin Bouazza"
+      "name": "Amin Bouazza",
+      "record": "4-0-0"
      }
     },
     {
@@ -2879,10 +2953,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Lorenzo Parente"
+      "name": "Lorenzo Parente",
+      "record": "4-0-0"
      },
      "fb": {
-      "name": "Stiven Shehu"
+      "name": "Stiven Shehu",
+      "record": "4-1-0"
      },
      "pred": {
       "fav": "a",
@@ -2904,10 +2980,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Mathilde Aschenbrenner"
+      "name": "Mathilde Aschenbrenner",
+      "record": "3-0-0"
      },
      "fb": {
-      "name": "Shelda Chipito"
+      "name": "Shelda Chipito",
+      "record": "2-0-0"
      }
     }
    ],
@@ -3074,7 +3152,8 @@
       }
      },
      "fb": {
-      "name": "Louie Sutherland"
+      "name": "Louie Sutherland",
+      "record": "11-6-0"
      }
     },
     {
@@ -3096,7 +3175,8 @@
       }
      },
      "fb": {
-      "name": "Elisha Ellison"
+      "name": "Elisha Ellison",
+      "record": "5-3-0"
      }
     },
     {
@@ -3107,10 +3187,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Gilbert Urbina"
+      "name": "Gilbert Urbina",
+      "record": "8-5-0"
      },
      "fb": {
-      "name": "Robert Valentin"
+      "name": "Robert Valentin",
+      "record": "13-6-0"
      }
     },
     {
@@ -3121,10 +3203,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Alden Coria"
+      "name": "Alden Coria",
+      "record": "13-4-0"
      },
      "fb": {
-      "name": "Michael Aljarouj"
+      "name": "Michael Aljarouj",
+      "record": "13-4-0"
      }
     },
     {
@@ -3145,7 +3229,8 @@
       }
      },
      "fb": {
-      "name": "MarQuel Mederos"
+      "name": "MarQuel Mederos",
+      "record": "12-1-1"
      }
     },
     {
@@ -3169,7 +3254,8 @@
       "photoCredit": "Photo: Alidesign05 · CC BY-SA 4.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Piero Guaylupo"
+      "name": "Piero Guaylupo",
+      "record": "12-0-0"
      }
     },
     {
@@ -3180,10 +3266,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "John Garza"
+      "name": "John Garza",
+      "record": "6-2-0"
      },
      "fb": {
-      "name": "Toshiomi Kazama"
+      "name": "Toshiomi Kazama",
+      "record": "11-5-0"
      }
     },
     {
@@ -3194,10 +3282,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Steven Asplund"
+      "name": "Steven Asplund",
+      "record": "8-2-0"
      },
      "fb": {
-      "name": "Gökhan Saricam"
+      "name": "Gökhan Saricam",
+      "record": "12-2-0"
      }
     },
     {
@@ -3283,10 +3373,10 @@
       "pctA": 58,
       "pctB": 42,
       "oddsA": 1.64,
-      "oddsB": 2.3,
+      "oddsB": 2.29,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4752,7 +4842,8 @@
       "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Carlos Vera"
+      "name": "Carlos Vera",
+      "record": "12-4-0"
      }
     },
     {
@@ -4763,10 +4854,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Jovan Leka"
+      "name": "Jovan Leka",
+      "record": "14-2-0"
      },
      "fb": {
-      "name": "Thomas Petersen"
+      "name": "Thomas Petersen",
+      "record": "12-5-0"
      }
     },
     {
@@ -4777,10 +4870,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Taner Trembley"
+      "name": "Taner Trembley",
+      "record": "7-1-0"
      },
      "fb": {
-      "name": "Manolo Zecchini"
+      "name": "Manolo Zecchini",
+      "record": "11-5-0"
      }
     },
     {
@@ -4791,7 +4886,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Mitch Raposo"
+      "name": "Mitch Raposo",
+      "record": "12-3-0"
      },
      "fb": {
       "name": "Alex Perez",
@@ -4813,10 +4909,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Sean King III"
+      "name": "Sean King III",
+      "record": "7-0-0"
      },
      "fb": {
-      "name": "Ollie Schmid"
+      "name": "Ollie Schmid",
+      "record": "5-3-0"
      }
     },
     {
@@ -4827,10 +4925,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Cezary Oleksiejczuk"
+      "name": "Cezary Oleksiejczuk",
+      "record": "17-3-0"
      },
      "fb": {
-      "name": "Ryan Loder"
+      "name": "Ryan Loder",
+      "record": "8-3-0"
      }
     },
     {
@@ -5157,6 +5257,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797303065332,
- "oddsCreditsLeft": "390"
+ "oddsUpdatedMs": 1797324739725,
+ "oddsCreditsLeft": "388"
 }
