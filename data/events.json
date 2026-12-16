@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797425444407,
+ "generatedMs": 1797432641892,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2713,10 +2713,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 38,
-      "pctB": 62,
-      "oddsA": 2.57,
-      "oddsB": 1.56,
+      "pctA": 37,
+      "pctB": 63,
+      "oddsA": 2.61,
+      "oddsB": 1.54,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -2872,10 +2872,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 35,
-      "pctB": 65,
-      "oddsA": 2.77,
-      "oddsB": 1.49,
+      "pctA": 32,
+      "pctB": 68,
+      "oddsA": 2.98,
+      "oddsB": 1.42,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -3372,11 +3372,11 @@
       "fav": "a",
       "pctA": 58,
       "pctB": 42,
-      "oddsA": 1.65,
+      "oddsA": 1.64,
       "oddsB": 2.26,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4069,10 +4069,10 @@
       "pctA": 54,
       "pctB": 46,
       "oddsA": 1.75,
-      "oddsB": 2.07,
+      "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4112,11 +4112,11 @@
       "fav": "a",
       "pctA": 61,
       "pctB": 39,
-      "oddsA": 1.57,
-      "oddsB": 2.4,
+      "oddsA": 1.55,
+      "oddsB": 2.43,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 11 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4495,7 +4495,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 10 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4533,13 +4533,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
+      "pctA": 43,
+      "pctB": 57,
       "oddsA": 2.2,
-      "oddsB": 1.69,
+      "oddsB": 1.68,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5108,8 +5108,8 @@
       "fav": "a",
       "pctA": 55,
       "pctB": 45,
-      "oddsA": 1.74,
-      "oddsB": 2.12,
+      "oddsA": 1.73,
+      "oddsB": 2.13,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 8 bookmakers",
@@ -5153,10 +5153,10 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 39,
-      "pctB": 61,
-      "oddsA": 2.4,
-      "oddsB": 1.57,
+      "pctA": 38,
+      "pctB": 62,
+      "oddsA": 2.5,
+      "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 7 bookmakers",
@@ -5235,6 +5235,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797411063118,
- "oddsCreditsLeft": "380"
+ "oddsUpdatedMs": 1797432666385,
+ "oddsCreditsLeft": "378"
 }
