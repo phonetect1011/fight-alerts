@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797439841946,
+ "generatedMs": 1797447038695,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3319,6 +3319,28 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Karolina_Kowalkiewicz_wa%C5%BCenie_KSW_30.jpg/500px-Karolina_Kowalkiewicz_wa%C5%BCenie_KSW_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Roger Gor · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Jackson McVey",
+     "b": "Douglas da Lapa",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jackson McVey",
+      "url": "https://en.wikipedia.org/wiki/Jackson_McVey",
+      "record": "8-2-0",
+      "stats": {
+       "Age": "27",
+       "Height": "6 ft 4 in",
+       "Reach": "77 in",
+       "Team": "The MMA Lab"
+      }
+     },
+     "fb": {
+      "name": "Douglas da Lapa"
      }
     }
    ],

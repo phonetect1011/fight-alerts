@@ -1,4 +1,4 @@
-ESPN records: filled 83, still missing 44
+ESPN records: filled 83, still missing 45
 
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
@@ -91,6 +91,7 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Toshiomi Kazama: 11-5-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Steven Asplund: 8-2-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Gökhan Saricam: 12-2-0  (UFC Fight Night: Rodríguez vs. Garcia)
+  - Douglas da Lapa: not found on ESPN  (UFC Fight Night: Rodríguez vs. Garcia)
   + Daniil Donchenko: 16-2-0  (UFC Fight Night: Bonfim vs. Brady)
   + Eric McConico: 11-5-1  (UFC Fight Night: Bonfim vs. Brady)
   + Yadier del Valle: 11-1-0  (UFC Fight Night: Bonfim vs. Brady)
