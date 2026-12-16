@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797403852629,
+ "generatedMs": 1797411040793,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2771,10 +2771,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 65,
-      "pctB": 35,
-      "oddsA": 1.49,
-      "oddsB": 2.77,
+      "pctA": 66,
+      "pctB": 34,
+      "oddsA": 1.45,
+      "oddsB": 2.86,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -2962,10 +2962,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.61,
-      "oddsB": 2.45,
+      "pctA": 61,
+      "pctB": 39,
+      "oddsA": 1.59,
+      "oddsB": 2.49,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -4069,10 +4069,10 @@
       "pctA": 54,
       "pctB": 46,
       "oddsA": 1.75,
-      "oddsB": 2.08,
+      "oddsB": 2.07,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4495,7 +4495,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4533,13 +4533,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
+      "pctA": 44,
+      "pctB": 56,
       "oddsA": 2.2,
-      "oddsB": 1.68,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5109,10 +5109,10 @@
       "pctA": 55,
       "pctB": 45,
       "oddsA": 1.74,
-      "oddsB": 2.14,
+      "oddsB": 2.12,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5235,6 +5235,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797389467071,
- "oddsCreditsLeft": "382"
+ "oddsUpdatedMs": 1797411063118,
+ "oddsCreditsLeft": "380"
 }
