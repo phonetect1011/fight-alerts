@@ -1,4 +1,4 @@
-ESPN records: filled 83, still missing 45
+ESPN records: filled 83, still missing 51
 
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
@@ -130,3 +130,9 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Ollie Schmid: 5-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Cezary Oleksiejczuk: 17-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Ryan Loder: 8-3-0  (UFC Fight Night: Pyfer vs. Nickal)
+  - Allen Frye Jr.: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  - Carli Judice: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  - Ryan Gandra: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  - Luis Hernandez: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  - Adam Livingston: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  - Richie Miranda: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)

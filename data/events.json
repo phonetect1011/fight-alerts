@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797454241198,
+ "generatedMs": 1797461439903,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -5183,6 +5183,239 @@
       "why": "",
       "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Caio Borralho",
+     "b": "Gregory Rodrigues",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Caio Borralho",
+      "url": "https://en.wikipedia.org/wiki/Caio_Borralho",
+      "record": "19-2-0",
+      "stats": {
+       "Age": "33",
+       "Height": "6 ft 2 in",
+       "Reach": "75 in",
+       "Team": "Fighting Nerds"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Caio_Borralho_2025.jpg/500px-Caio_Borralho_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Sexto Round · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Gregory Rodrigues",
+      "url": "https://en.wikipedia.org/wiki/Gregory_Rodrigues",
+      "nickname": "Robocop",
+      "record": "20-6-0",
+      "stats": {
+       "Age": "34",
+       "Height": "6 ft 3 in",
+       "Reach": "75 in",
+       "Team": "Kill Cliff FC"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GregoryRodrigues.png/500px-GregoryRodrigues.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Show Me The Money · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Anthony Wint",
+     "b": "Allen Frye Jr.",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Anthony Wint",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Wint",
+      "record": "9-0-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 11 in",
+       "Team": "Kill Cliff FC"
+      }
+     },
+     "fb": {
+      "name": "Allen Frye Jr."
+     }
+    },
+    {
+     "a": "Charles Jourdain",
+     "b": "Rob Font",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Charles Jourdain",
+      "url": "https://en.wikipedia.org/wiki/Charles_Jourdain",
+      "record": "18-9-1",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 9 in",
+       "Reach": "69 in",
+       "Team": "Brazilian Top Team Canada"
+      }
+     },
+     "fb": {
+      "name": "Rob Font",
+      "url": "https://en.wikipedia.org/wiki/Rob_Font",
+      "record": "22-10-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 8 in",
+       "Reach": "71.5 in",
+       "Team": "Team Sityodtong Boston"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rob_Font.jpg/500px-Rob_Font.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Matchmakermike · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Maycee Barber",
+     "b": "Carli Judice",
+     "section": "Main card",
+     "weight": "Women's Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Maycee Barber",
+      "url": "https://en.wikipedia.org/wiki/Maycee_Barber",
+      "record": "15-3-0",
+      "stats": {
+       "Age": "28",
+       "Height": "5 ft 5 in",
+       "Team": "Team Alpha Male"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Thanksgiving_USO_Tour_FOS_Powidz_%2810120694%29%28cropped%29.jpg/500px-Thanksgiving_USO_Tour_FOS_Powidz_%2810120694%29%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: U.S. Army 1IDSB by Sgt. 1st Class Thanh Pham · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Carli Judice"
+     }
+    },
+    {
+     "a": "Ryan Gandra",
+     "b": "Brunno Ferreira",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ryan Gandra"
+     },
+     "fb": {
+      "name": "Brunno Ferreira",
+      "url": "https://en.wikipedia.org/wiki/Brunno_Ferreira",
+      "record": "15-5-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 10 in",
+       "Reach": "72 in",
+       "Team": "Brazilian TKO"
+      }
+     }
+    },
+    {
+     "a": "Jéssica Andrade",
+     "b": "Valesca Machado",
+     "section": "Main card",
+     "weight": "Women's Strawweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jéssica Andrade",
+      "url": "https://en.wikipedia.org/wiki/J%C3%A9ssica_Andrade",
+      "nickname": "Bate Estaca",
+      "record": "26-15-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 2 in",
+       "Team": "Paraná Vale Tudo"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jessica_Andrade_at_UFC_228.jpg/500px-Jessica_Andrade_at_UFC_228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Valesca Machado",
+      "url": "https://en.wikipedia.org/wiki/Valesca_Machado",
+      "record": "16-4-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 4 in",
+       "Team": "Team Alpha Male"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Tina_Black.png/500px-Tina_Black.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Maritza Sanchez · CC BY 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Luis Hernandez",
+     "b": "Mickey Gall",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Luis Hernandez"
+     },
+     "fb": {
+      "name": "Mickey Gall",
+      "url": "https://en.wikipedia.org/wiki/Mickey_Gall",
+      "record": "7-8-0",
+      "stats": {
+       "Age": "34",
+       "Height": "6 ft 2 in",
+       "Reach": "74 in",
+       "Team": "Sanford MMA"
+      }
+     }
+    },
+    {
+     "a": "Billy Quarantillo",
+     "b": "Adam Livingston",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Billy Quarantillo",
+      "url": "https://en.wikipedia.org/wiki/Billy_Quarantillo",
+      "record": "18-8-0",
+      "stats": {
+       "Age": "38",
+       "Height": "5 ft 10 in",
+       "Reach": "70 in",
+       "Team": "Gracie Tampa South"
+      }
+     },
+     "fb": {
+      "name": "Adam Livingston"
+     }
+    },
+    {
+     "a": "Mike Davis",
+     "b": "Richie Miranda",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mike Davis",
+      "url": "https://en.wikipedia.org/wiki/Mike_Davis_%28fighter%29",
+      "record": "12-4-0",
+      "stats": {
+       "Age": "34",
+       "Height": "6 ft 0 in",
+       "Team": "Fusion X-Cel"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mike_Davis_at_Vyralcon_2022_%283%29_%28cropped%29.jpg/500px-Mike_Davis_at_Vyralcon_2022_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: loganrickert · CC BY 2.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Richie Miranda"
      }
     }
    ],
