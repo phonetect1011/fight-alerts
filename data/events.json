@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797461439903,
+ "generatedMs": 1797468636467,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3000,7 +3000,7 @@
    "date": "2027-01-16",
    "startMs": 1800147600000,
    "timeEstimated": true,
-   "prelimsMs": null,
+   "prelimsMs": 1800136800000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -3070,38 +3070,6 @@
      }
     },
     {
-     "a": "Geoff Neal",
-     "b": "Chris Curtis",
-     "section": "Main card",
-     "weight": "Welterweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Geoff Neal",
-      "url": "https://en.wikipedia.org/wiki/Geoff_Neal",
-      "record": "16-8-0",
-      "stats": {
-       "Age": "36",
-       "Height": "5 ft 11 in",
-       "Reach": "75 in",
-       "Team": "Fortis MMA"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Geoff_Neal_at_UFC_228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Chris Curtis",
-      "url": "https://en.wikipedia.org/wiki/Chris_Curtis_%28fighter%29",
-      "record": "32-13-0",
-      "stats": {
-       "Age": "39",
-       "Height": "5 ft 10 in",
-       "Reach": "75 in",
-       "Team": "Xtreme Couture"
-      }
-     }
-    },
-    {
      "a": "Chidi Njokuani",
      "b": "Ignacio Bahamondes",
      "section": "Main card",
@@ -3134,81 +3102,35 @@
      }
     },
     {
-     "a": "Ryan Spann",
-     "b": "Louie Sutherland",
+     "a": "Geoff Neal",
+     "b": "Chris Curtis",
      "section": "Main card",
-     "weight": "Heavyweight",
+     "weight": "Welterweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ryan Spann",
-      "url": "https://en.wikipedia.org/wiki/Ryan_Spann",
-      "record": "24-12-0",
+      "name": "Geoff Neal",
+      "url": "https://en.wikipedia.org/wiki/Geoff_Neal",
+      "record": "16-8-0",
       "stats": {
-       "Age": "35",
-       "Height": "6 ft 5 in",
-       "Reach": "79 in",
+       "Age": "36",
+       "Height": "5 ft 11 in",
+       "Reach": "75 in",
        "Team": "Fortis MMA"
-      }
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Geoff_Neal_at_UFC_228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Louie Sutherland",
-      "record": "11-6-0"
-     }
-    },
-    {
-     "a": "Kennedy Nzechukwu",
-     "b": "Elisha Ellison",
-     "section": "Main card",
-     "weight": "Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Kennedy Nzechukwu",
-      "url": "https://en.wikipedia.org/wiki/Kennedy_Nzechukwu",
-      "record": "14-7-1",
+      "name": "Chris Curtis",
+      "url": "https://en.wikipedia.org/wiki/Chris_Curtis_%28fighter%29",
+      "record": "32-13-0",
       "stats": {
-       "Age": "34",
-       "Height": "6 ft 5 in",
-       "Reach": "83 in",
-       "Team": "War Room MMA"
+       "Age": "39",
+       "Height": "5 ft 10 in",
+       "Reach": "75 in",
+       "Team": "Xtreme Couture"
       }
-     },
-     "fb": {
-      "name": "Elisha Ellison",
-      "record": "5-3-0"
-     }
-    },
-    {
-     "a": "Gilbert Urbina",
-     "b": "Robert Valentin",
-     "section": "Main card",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Gilbert Urbina",
-      "record": "8-5-0"
-     },
-     "fb": {
-      "name": "Robert Valentin",
-      "record": "13-6-0"
-     }
-    },
-    {
-     "a": "Alden Coria",
-     "b": "Michael Aljarouj",
-     "section": "Main card",
-     "weight": "Flyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Alden Coria",
-      "record": "13-4-0"
-     },
-     "fb": {
-      "name": "Michael Aljarouj",
-      "record": "13-4-0"
      }
     },
     {
@@ -3259,25 +3181,9 @@
      }
     },
     {
-     "a": "John Garza",
-     "b": "Toshiomi Kazama",
-     "section": "Main card",
-     "weight": "Bantamweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "John Garza",
-      "record": "6-2-0"
-     },
-     "fb": {
-      "name": "Toshiomi Kazama",
-      "record": "11-5-0"
-     }
-    },
-    {
      "a": "Steven Asplund",
      "b": "Gökhan Saricam",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Heavyweight",
      "title": false,
      "notes": "",
@@ -3291,9 +3197,87 @@
      }
     },
     {
+     "a": "Gilbert Urbina",
+     "b": "Robert Valentin",
+     "section": "Prelims",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Gilbert Urbina",
+      "record": "8-5-0"
+     },
+     "fb": {
+      "name": "Robert Valentin",
+      "record": "13-6-0"
+     }
+    },
+    {
+     "a": "Ryan Spann",
+     "b": "Louie Sutherland",
+     "section": "Prelims",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ryan Spann",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Spann",
+      "record": "24-12-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 5 in",
+       "Reach": "79 in",
+       "Team": "Fortis MMA"
+      }
+     },
+     "fb": {
+      "name": "Louie Sutherland",
+      "record": "11-6-0"
+     }
+    },
+    {
+     "a": "Alden Coria",
+     "b": "Michael Aljarouj",
+     "section": "Prelims",
+     "weight": "Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Alden Coria",
+      "record": "13-4-0"
+     },
+     "fb": {
+      "name": "Michael Aljarouj",
+      "record": "13-4-0"
+     }
+    },
+    {
+     "a": "Kennedy Nzechukwu",
+     "b": "Elisha Ellison",
+     "section": "Prelims",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Kennedy Nzechukwu",
+      "url": "https://en.wikipedia.org/wiki/Kennedy_Nzechukwu",
+      "record": "14-7-1",
+      "stats": {
+       "Age": "34",
+       "Height": "6 ft 5 in",
+       "Reach": "83 in",
+       "Team": "War Room MMA"
+      }
+     },
+     "fb": {
+      "name": "Elisha Ellison",
+      "record": "5-3-0"
+     }
+    },
+    {
      "a": "Sam Hughes",
      "b": "Karolina Kowalkiewicz",
-     "section": "Main card",
+     "section": "Prelims",
      "weight": "Women's Strawweight",
      "title": false,
      "notes": "",
@@ -3322,29 +3306,24 @@
      }
     },
     {
-     "a": "Jackson McVey",
-     "b": "Douglas da Lapa",
-     "section": "Main card",
-     "weight": "Middleweight",
+     "a": "John Garza",
+     "b": "Toshiomi Kazama",
+     "section": "Prelims",
+     "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Jackson McVey",
-      "url": "https://en.wikipedia.org/wiki/Jackson_McVey",
-      "record": "8-2-0",
-      "stats": {
-       "Age": "27",
-       "Height": "6 ft 4 in",
-       "Reach": "77 in",
-       "Team": "The MMA Lab"
-      }
+      "name": "John Garza",
+      "record": "6-2-0"
      },
      "fb": {
-      "name": "Douglas da Lapa"
+      "name": "Toshiomi Kazama",
+      "record": "11-5-0"
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": true
   },
   {
    "id": "ufc-ufc-fight-night-bonfim-vs-brady",
@@ -3495,6 +3474,28 @@
      "fb": {
       "name": "Ezra Elliott",
       "record": "8-0-0"
+     }
+    },
+    {
+     "a": "Damian Piwowarczyk",
+     "b": "Felipe Franco",
+     "section": "Main card",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Damian Piwowarczyk",
+      "url": "https://en.wikipedia.org/wiki/Damian_Piwowarczyk",
+      "record": "12-4-0",
+      "stats": {
+       "Age": "29",
+       "Height": "6 ft 6 in",
+       "Reach": "78.7 in",
+       "Team": "Nemesis Pro Team"
+      }
+     },
+     "fb": {
+      "name": "Felipe Franco"
      }
     },
     {
@@ -4566,6 +4567,76 @@
      }
     },
     {
+     "a": "Modestas Bukauskas",
+     "b": "Jimmy Crute",
+     "section": "Main card",
+     "weight": "Light Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Modestas Bukauskas",
+      "url": "https://en.wikipedia.org/wiki/Modestas_Bukauskas",
+      "record": "21-7-0",
+      "stats": {
+       "Age": "32",
+       "Height": "6 ft 3 in",
+       "Reach": "78 in",
+       "Team": "Gintas Combat"
+      }
+     },
+     "fb": {
+      "name": "Jimmy Crute",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Crute",
+      "nickname": "The Brute",
+      "record": "14-4-2",
+      "stats": {
+       "Age": "30",
+       "Height": "6 ft 2 in",
+       "Reach": "74 in",
+       "Team": "Combat 1"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jimmy_Crute_at_UFC_234_%28cropped%29.jpg/500px-Jimmy_Crute_at_UFC_234_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Nina Nikolija Milošević",
+     "b": "Josiane Nunes",
+     "section": "Main card",
+     "weight": "Women's Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nina Nikolija Milošević",
+      "record": "10-1-0"
+     },
+     "fb": {
+      "name": "Josiane Nunes",
+      "url": "https://en.wikipedia.org/wiki/Josiane_Nunes",
+      "record": "10-4-0",
+      "stats": {
+       "Age": "32",
+       "Height": "5 ft 3 in",
+       "Reach": "67 in",
+       "Team": "Striker's House"
+      }
+     }
+    },
+    {
+     "a": "Ben Johnston",
+     "b": "Preston LaGrange",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ben Johnston"
+     },
+     "fb": {
+      "name": "Preston LaGrange"
+     }
+    },
+    {
      "a": "Jonathan Micallef",
      "b": "Sam Patterson",
      "section": "Main card",
@@ -4866,6 +4937,38 @@
      "fb": {
       "name": "Carlos Vera",
       "record": "12-4-0"
+     }
+    },
+    {
+     "a": "Manon Fiorot",
+     "b": "Wang Cong",
+     "section": "Main card",
+     "weight": "Women's Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Manon Fiorot",
+      "url": "https://en.wikipedia.org/wiki/Manon_Fiorot",
+      "record": "13-3-0",
+      "stats": {
+       "Age": "36",
+       "Height": "5 ft 7 in",
+       "Reach": "65 in",
+       "Team": "Maccabi Nice"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg/500px-MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Lucie Bertaud · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Wang Cong",
+      "url": "https://en.wikipedia.org/wiki/Wang_Cong",
+      "nickname": "The Joker",
+      "record": "10-2-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 7 in",
+       "Team": "Team Alpha Male"
+      }
      }
     },
     {
