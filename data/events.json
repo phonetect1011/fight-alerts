@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797602471080,
+ "generatedMs": 1797602875377,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2929,7 +2929,7 @@
     },
     {
      "a": "Ciarán Clarke",
-     "b": "Mate Sanikidze",
+     "b": "Gocha Shainidze",
      "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
@@ -2939,7 +2939,19 @@
       "record": "10-1-0"
      },
      "fb": {
-      "name": "Mate Sanikidze"
+      "name": "Gocha Shainidze",
+      "record": "10-0-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.22,
+      "oddsB": 1.69,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 3 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {

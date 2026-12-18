@@ -1,4 +1,4 @@
-ESPN records: filled 93, still missing 44
+ESPN records: filled 94, still missing 43
 
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
@@ -72,7 +72,7 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Brandon Brachet: 9-1-0  (PFL Lyon: Lapilus vs. McKee)
   + Adam Meskini: 11-3-0  (PFL Lyon: Lapilus vs. McKee)
   + Ciarán Clarke: 10-1-0  (PFL Lyon: Lapilus vs. McKee)
-  - Mate Sanikidze: not found on ESPN  (PFL Lyon: Lapilus vs. McKee)
+  + Gocha Shainidze: 10-0-0  (PFL Lyon: Lapilus vs. McKee)
   + Zakaria Hamou: 4-0-0  (PFL Lyon: Lapilus vs. McKee)
   + Amin Bouazza: 4-0-0  (PFL Lyon: Lapilus vs. McKee)
   + Lorenzo Parente: 4-0-0  (PFL Lyon: Lapilus vs. McKee)
