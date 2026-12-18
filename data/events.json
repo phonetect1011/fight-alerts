@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797575459622,
+ "generatedMs": 1797582658100,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1962,7 +1962,7 @@
      "section": "ONE Fight Night 50",
      "weight": "Featherweight Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "Kouyate missed weight (159.4 lb).",
      "fa": {
       "name": "Bampara Kouyate",
       "country": "France",
@@ -2005,7 +2005,7 @@
      "section": "ONE Fight Night 50",
      "weight": "Flyweight Muay Thai",
      "title": false,
-     "notes": "",
+     "notes": "Suablack missed weight (141.4 lb).",
      "fa": {
       "name": "Suablack Tor.Pran49",
       "country": "Thailand",
@@ -2092,7 +2092,7 @@
      "section": "ONE Fight Night 50",
      "weight": "Featherweight MMA",
      "title": false,
-     "notes": "",
+     "notes": "Dantas missed weight (155.4 lb).",
      "fa": {
       "name": "João Pedro Dantas",
       "country": "Brazil",
@@ -2110,7 +2110,7 @@
      "section": "ONE Fight Night 50",
      "weight": "Bantamweight Kickboxing",
      "title": false,
-     "notes": "",
+     "notes": "|}",
      "fa": {
       "name": "Ferrari Fairtex",
       "country": "Thailand",
@@ -2134,23 +2134,6 @@
        "Height": "174cm",
        "Team": "Coliseu Fight Club"
       }
-     }
-    },
-    {
-     "a": "Maurice Abévi",
-     "b": "Dzhabir Dzhabrailov",
-     "section": "ONE Fight Night 50",
-     "weight": "Welterweight MMA",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Maurice Abévi",
-      "country": "CHE"
-     },
-     "fb": {
-      "name": "Dzhabir Dzhabrailov",
-      "country": "Turkey",
-      "flag": "🇹🇷"
      }
     }
    ],
