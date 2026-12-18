@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797610852966,
+ "generatedMs": 1797611466404,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1635,42 +1635,43 @@
    "title": "ONE Friday Fights 183: Jaradchai vs. Bosi / The Inner Circle 43",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_183_%26_The_Inner_Circle_43",
    "date": "2026-12-18",
-   "startMs": 1797597000000,
-   "timeEstimated": true,
+   "startMs": 1797600600000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Jaradchai Maxjandee",
-     "b": "Sandro Bosi",
+     "a": "Sandro Bosi",
+     "b": "Jaradchai Maxjandee",
      "section": "ONE Friday Fights 183",
      "weight": "Flyweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Sandro Bosi",
+      "country": "France",
+      "flag": "🇫🇷"
+     },
+     "fb": {
       "name": "Jaradchai Maxjandee",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
-     "fb": {
-      "name": "Sandro Bosi",
-      "country": "France",
-      "flag": "🇫🇷"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
-     "a": "Teeyai Torfunfarm",
-     "b": "Akram Hamidi",
+     "a": "Akram Hamidi",
+     "b": "Teeyai Torfunfarm",
      "section": "ONE Friday Fights 183",
      "weight": "Atomweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Teeyai Torfunfarm",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
       "name": "Akram Hamidi",
       "country": "Algeria",
       "flag": "🇩🇿",
@@ -1681,6 +1682,17 @@
        "Height": "1.70 m",
        "Team": "Elite boxing 67"
       }
+     },
+     "fb": {
+      "name": "Teeyai Torfunfarm",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (elbow and punch to the body)",
+      "round": "1",
+      "time": "2:07"
      }
     },
     {
@@ -1698,6 +1710,12 @@
      "fb": {
       "name": "Saw Kyaw Phawt",
       "country": "MMR"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punches to the body)",
+      "round": "2",
+      "time": "2:19"
      }
     },
     {
@@ -1722,24 +1740,36 @@
       "name": "Amir Vahabnia",
       "country": "Iran",
       "flag": "🇮🇷"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (head kick)",
+      "round": "1",
+      "time": "0:55"
      }
     },
     {
-     "a": "Sunday Sor.Sombatfarm",
-     "b": "Alex Usieto",
+     "a": "Alex Usieto",
+     "b": "Sunday Sor.Sombatfarm",
      "section": "ONE Friday Fights 183",
      "weight": "Strawweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Alex Usieto",
+      "country": "Spain",
+      "flag": "🇪🇸"
+     },
+     "fb": {
       "name": "Sunday Sor.Sombatfarm",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
-     "fb": {
-      "name": "Alex Usieto",
-      "country": "Spain",
-      "flag": "🇪🇸"
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1758,24 +1788,36 @@
       "name": "Michael Baranov",
       "country": "Russia",
       "flag": "🇷🇺"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (knee to the body)",
+      "round": "3",
+      "time": "1:43"
      }
     },
     {
-     "a": "Nongfahsai TOP P.K.Saenchai",
-     "b": "Looknam Kor.Khomkleaw",
+     "a": "Looknam Kor.Khomkleaw",
+     "b": "Nongfahsai TOP P.K.Saenchai",
      "section": "ONE Friday Fights 183",
      "weight": "Women's Atomweight Muay Thai",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Nongfahsai TOP P.K.Saenchai",
+      "name": "Looknam Kor.Khomkleaw",
       "country": "Thailand",
       "flag": "🇹🇭"
      },
      "fb": {
-      "name": "Looknam Kor.Khomkleaw",
+      "name": "Nongfahsai TOP P.K.Saenchai",
       "country": "Thailand",
       "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1801,6 +1843,12 @@
        "Height": "170cm",
        "Team": "Ryusei Juku"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1819,6 +1867,12 @@
       "name": "Hiroyuki",
       "country": "Japan",
       "flag": "🇯🇵"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
@@ -1973,7 +2027,8 @@
      }
     }
    ],
-   "finished": false
+   "finished": true,
+   "timeSource": "TheSportsDB"
   },
   {
    "id": "one-one-fight-night-50-bravo-vs-kouyate",
@@ -2700,6 +2755,17 @@
      "fb": {
       "name": "Mitchell McKee",
       "record": "11-0-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 67,
+      "pctB": 33,
+      "oddsA": 1.42,
+      "oddsB": 2.9,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2728,8 +2794,8 @@
       "fav": "b",
       "pctA": 34,
       "pctB": 66,
-      "oddsA": 2.84,
-      "oddsB": 1.44,
+      "oddsA": 2.83,
+      "oddsB": 1.43,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 4 bookmakers",
@@ -2755,13 +2821,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 73,
-      "pctB": 27,
+      "pctA": 72,
+      "pctB": 28,
       "oddsA": 1.33,
-      "oddsB": 3.42,
+      "oddsB": 3.4,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2786,11 +2852,11 @@
       "fav": "a",
       "pctA": 67,
       "pctB": 33,
-      "oddsA": 1.4,
-      "oddsB": 2.92,
+      "oddsA": 1.41,
+      "oddsB": 2.94,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2820,11 +2886,11 @@
       "fav": "a",
       "pctA": 67,
       "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.82,
+      "oddsA": 1.43,
+      "oddsB": 2.86,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2885,13 +2951,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 33,
-      "pctB": 67,
+      "pctA": 34,
+      "pctB": 66,
       "oddsA": 2.86,
       "oddsB": 1.44,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 3 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2944,13 +3010,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.22,
-      "oddsB": 1.69,
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.2,
+      "oddsB": 1.68,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 3 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2987,13 +3053,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 64,
-      "pctB": 36,
+      "pctA": 63,
+      "pctB": 37,
       "oddsA": 1.5,
-      "oddsB": 2.68,
+      "oddsB": 2.55,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 3 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5627,6 +5693,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797589884032,
- "oddsCreditsLeft": "364"
+ "oddsUpdatedMs": 1797611493193,
+ "oddsCreditsLeft": "362"
 }
