@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797546650758,
+ "generatedMs": 1797553849461,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3495,7 +3495,8 @@
       }
      },
      "fb": {
-      "name": "Felipe Franco"
+      "name": "Felipe Franco",
+      "record": "11-3-0"
      }
     },
     {
@@ -4503,7 +4504,7 @@
       "nickname": "God of War",
       "record": "17-4-0",
       "stats": {
-       "Age": "30",
+       "Age": "31",
        "Height": "5 ft 11 in",
        "Reach": "73 in"
       },
@@ -4630,10 +4631,12 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ben Johnston"
+      "name": "Ben Johnston",
+      "record": "5-2-0"
      },
      "fb": {
-      "name": "Preston LaGrange"
+      "name": "Preston LaGrange",
+      "record": "7-1-0"
      }
     },
     {
@@ -5341,7 +5344,8 @@
       }
      },
      "fb": {
-      "name": "Allen Frye Jr."
+      "name": "Allen Frye Jr.",
+      "record": "7-1-0"
      }
     },
     {
@@ -5396,7 +5400,8 @@
       "photoCredit": "Photo: U.S. Army 1IDSB by Sgt. 1st Class Thanh Pham · Public domain (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Carli Judice"
+      "name": "Carli Judice",
+      "record": "7-2-0"
      }
     },
     {
@@ -5407,7 +5412,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Ryan Gandra"
+      "name": "Ryan Gandra",
+      "record": "11-1-0"
      },
      "fb": {
       "name": "Brunno Ferreira",
@@ -5462,7 +5468,8 @@
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Luis Hernandez"
+      "name": "Luis Hernandez",
+      "record": "9-0-0"
      },
      "fb": {
       "name": "Mickey Gall",
@@ -5495,7 +5502,8 @@
       }
      },
      "fb": {
-      "name": "Adam Livingston"
+      "name": "Adam Livingston",
+      "record": "8-1-0"
      }
     },
     {
@@ -5518,7 +5526,8 @@
       "photoCredit": "Photo: loganrickert · CC BY 2.0 (Wikimedia Commons)"
      },
      "fb": {
-      "name": "Richie Miranda"
+      "name": "Richie Miranda",
+      "record": "13-2-0"
      }
     }
    ],

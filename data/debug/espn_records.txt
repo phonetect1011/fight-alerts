@@ -1,4 +1,4 @@
-ESPN records: filled 84, still missing 53
+ESPN records: filled 93, still missing 44
 
 2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
   - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
@@ -95,7 +95,7 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Eric McConico: 11-5-1  (UFC Fight Night: Brady vs. Bonfim)
   + Yadier del Valle: 11-1-0  (UFC Fight Night: Brady vs. Bonfim)
   + Ezra Elliott: 8-0-0  (UFC Fight Night: Brady vs. Bonfim)
-  - Felipe Franco: not found on ESPN  (UFC Fight Night: Brady vs. Bonfim)
+  + Felipe Franco: 11-3-0  (UFC Fight Night: Brady vs. Bonfim)
   + Trent Miller: 10-3-0  (UFC Fight Night: Brady vs. Bonfim)
   + Nick Klein: 6-4-0  (UFC Fight Night: Brady vs. Bonfim)
   + Ramon Taveras: 10-4-0  (UFC Fight Night: Brady vs. Bonfim)
@@ -116,8 +116,8 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Julien Leblanc: 10-4-0  (UFC 336: Van vs. Kape)
   + Vlasto Čepo: 14-4-0  (UFC 336: Van vs. Kape)
   + Nina Nikolija Milošević: 10-1-0  (UFC Fight Night: Salkilld vs. Saint Denis)
-  - Ben Johnston: not found on ESPN  (UFC Fight Night: Salkilld vs. Saint Denis)
-  - Preston LaGrange: not found on ESPN  (UFC Fight Night: Salkilld vs. Saint Denis)
+  + Ben Johnston: 5-2-0  (UFC Fight Night: Salkilld vs. Saint Denis)
+  + Preston LaGrange: 7-1-0  (UFC Fight Night: Salkilld vs. Saint Denis)
   + Jonathan Micallef: 10-1-0  (UFC Fight Night: Salkilld vs. Saint Denis)
   + Sam Patterson: 15-3-1  (UFC Fight Night: Salkilld vs. Saint Denis)
   + Marwan Rahiki: 9-1-0  (UFC Fight Night: Salkilld vs. Saint Denis)
@@ -133,9 +133,9 @@ PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   + Ollie Schmid: 5-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Cezary Oleksiejczuk: 17-3-0  (UFC Fight Night: Pyfer vs. Nickal)
   + Ryan Loder: 8-3-0  (UFC Fight Night: Pyfer vs. Nickal)
-  - Allen Frye Jr.: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
-  - Carli Judice: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
-  - Ryan Gandra: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
-  - Luis Hernandez: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
-  - Adam Livingston: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
-  - Richie Miranda: not found on ESPN  (UFC 337: Strickland vs. Imavov 2)
+  + Allen Frye Jr.: 7-1-0  (UFC 337: Strickland vs. Imavov 2)
+  + Carli Judice: 7-2-0  (UFC 337: Strickland vs. Imavov 2)
+  + Ryan Gandra: 11-1-0  (UFC 337: Strickland vs. Imavov 2)
+  + Luis Hernandez: 9-0-0  (UFC 337: Strickland vs. Imavov 2)
+  + Adam Livingston: 8-1-0  (UFC 337: Strickland vs. Imavov 2)
+  + Richie Miranda: 13-2-0  (UFC 337: Strickland vs. Imavov 2)
