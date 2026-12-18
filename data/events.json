@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797600660953,
+ "generatedMs": 1797601261948,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1822,26 +1822,13 @@
      }
     },
     {
-     "a": "Nico Carrillo",
-     "b": "Nabil Anane",
+     "a": "Nabil Anane",
+     "b": "Nico Carrillo",
      "section": "The Inner Circle 43",
      "weight": "Featherweight Muay Thai",
      "title": true,
      "notes": "For the ONE Featherweight Muay Thai World Championship.",
      "fa": {
-      "name": "Nico Carrillo",
-      "country": "Scotland",
-      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Nico_Carrillo",
-      "record": "31-4-1",
-      "stats": {
-       "Age": "28",
-       "Height": "179cm",
-       "Team": "Deachkalek Muay Thai Academy"
-      }
-     },
-     "fb": {
       "name": "Nabil Anane",
       "country": "Algeria",
       "flag": "🇩🇿",
@@ -1853,16 +1840,40 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nabil_Anan_and_his_coach_Mehdi_Zatout_in_the_Super_Champ_%2824_November_2020%29.jpg/500px-Nabil_Anan_and_his_coach_Mehdi_Zatout_in_the_Super_Champ_%2824_November_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMA Kid · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Nico Carrillo",
+      "country": "Scotland",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Nico_Carrillo",
+      "record": "31-5-1",
+      "stats": {
+       "Age": "28",
+       "Height": "179cm",
+       "Team": "Deachkalek Muay Thai Academy"
+      }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "3:00"
      }
     },
     {
-     "a": "Aliff Sor.Dechapan",
-     "b": "Abdallah Ondash",
+     "a": "Abdallah Ondash",
+     "b": "Aliff Sor.Dechapan",
      "section": "The Inner Circle 43",
      "weight": "Strawweight Muay Thai",
      "title": true,
      "notes": "For the ONE Strawweight Muay Thai World Championship.",
      "fa": {
+      "name": "Abdallah Ondash",
+      "country": "Lebanon",
+      "flag": "🇱🇧"
+     },
+     "fb": {
       "name": "Aliff Sor.Dechapan",
       "country": "Malaysia",
       "flag": "🇲🇾",
@@ -1875,25 +1886,21 @@
        "Team": "Sor.Dechapan"
       }
      },
-     "fb": {
-      "name": "Abdallah Ondash",
-      "country": "Lebanon",
-      "flag": "🇱🇧"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "5",
+      "time": "3:00"
      }
     },
     {
-     "a": "Sangarthit Looksaikongdin",
-     "b": "Zhao Chongyang",
+     "a": "Zhao Chongyang",
+     "b": "Sangarthit Looksaikongdin",
      "section": "The Inner Circle 43",
      "weight": "Bantamweight Kickboxing",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Sangarthit Looksaikongdin",
-      "country": "Thailand",
-      "flag": "🇹🇭"
-     },
-     "fb": {
       "name": "Zhao Chongyang",
       "country": "China",
       "flag": "🇨🇳",
@@ -1905,6 +1912,17 @@
        "Height": "1.72 m",
        "Team": "X-Level Fighting Club"
       }
+     },
+     "fb": {
+      "name": "Sangarthit Looksaikongdin",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punch)",
+      "round": "3",
+      "time": "1:16"
      }
     },
     {
@@ -1922,6 +1940,12 @@
       "name": "Karim El Omrani",
       "country": "Morocco",
       "flag": "🇲🇦"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (doctor stoppage)",
+      "round": "2",
+      "time": "0:48"
      }
     },
     {
@@ -1940,6 +1964,12 @@
       "name": "Rabiatul Yunus",
       "country": "Malaysia",
       "flag": "🇲🇾"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (knees)",
+      "round": "2",
+      "time": "2:05"
      }
     }
    ],
