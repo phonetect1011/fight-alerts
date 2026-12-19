@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797649263690,
+ "generatedMs": 1797649865051,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2169,6 +2169,12 @@
        "Height": "1.60 m",
        "Team": "K-1 Gym Sangenjaya Silver Wolf"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
