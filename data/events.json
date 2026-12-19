@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797654085144,
+ "generatedMs": 1797654659973,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2266,7 +2266,7 @@
    "title": "RAF 16: Chimaev vs. Evans",
    "url": "https://en.wikipedia.org/wiki/RAF_16",
    "date": "2026-12-19",
-   "startMs": 1797724800000,
+   "startMs": 1797728400000,
    "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
@@ -2348,10 +2348,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 90,
-      "pctB": 10,
-      "oddsA": 1.07,
-      "oddsB": 9.74,
+      "pctA": 92,
+      "pctB": 8,
+      "oddsA": 1.04,
+      "oddsB": 12.56,
       "tier": "Heavy favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -2797,10 +2797,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.89,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2860,10 +2860,10 @@
       "pctA": 72,
       "pctB": 28,
       "oddsA": 1.33,
-      "oddsB": 3.35,
+      "oddsB": 3.4,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2889,10 +2889,10 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.92,
+      "oddsB": 2.94,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2922,11 +2922,11 @@
       "fav": "a",
       "pctA": 67,
       "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.85,
+      "oddsA": 1.43,
+      "oddsB": 2.9,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2960,6 +2960,17 @@
      "fb": {
       "name": "Coby Bradford",
       "record": "6-4-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 74,
+      "pctB": 26,
+      "oddsA": 1.28,
+      "oddsB": 3.75,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -2987,13 +2998,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 34,
-      "pctB": 66,
-      "oddsA": 2.85,
+      "pctA": 33,
+      "pctB": 67,
+      "oddsA": 2.86,
       "oddsB": 1.44,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3011,6 +3022,17 @@
      "fb": {
       "name": "Luciano Pereira",
       "record": "16-1-0"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 42,
+      "pctB": 58,
+      "oddsA": 2.25,
+      "oddsB": 1.62,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -3027,6 +3049,17 @@
      "fb": {
       "name": "Adam Meskini",
       "record": "11-3-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 60,
+      "pctB": 40,
+      "oddsA": 1.6,
+      "oddsB": 2.4,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -3049,10 +3082,10 @@
       "pctA": 44,
       "pctB": 56,
       "oddsA": 2.2,
-      "oddsB": 1.69,
+      "oddsB": 1.68,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3070,6 +3103,17 @@
      "fb": {
       "name": "Amin Bouazza",
       "record": "4-0-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 64,
+      "pctB": 36,
+      "oddsA": 1.47,
+      "oddsB": 2.65,
+      "tier": "Slight favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -3092,10 +3136,10 @@
       "pctA": 64,
       "pctB": 36,
       "oddsA": 1.5,
-      "oddsB": 2.63,
+      "oddsB": 2.65,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 4 bookmakers",
+      "crowd": "Average of 5 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3113,6 +3157,17 @@
      "fb": {
       "name": "Shelda Chipito",
       "record": "2-0-0"
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 65,
+      "pctB": 35,
+      "oddsA": 1.45,
+      "oddsB": 2.8,
+      "tier": "Clear favourite",
+      "why": "",
+      "crowd": "Average of 5 bookmakers",
+      "source": "Bookmaker odds"
      }
     }
    ],
@@ -3498,9 +3553,9 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 42,
-      "pctB": 58,
-      "oddsA": 2.29,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.23,
       "oddsB": 1.64,
       "tier": "Slight favourite",
       "why": "",
@@ -5361,10 +5416,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 55,
-      "pctB": 45,
-      "oddsA": 1.73,
-      "oddsB": 2.12,
+      "pctA": 54,
+      "pctB": 46,
+      "oddsA": 1.75,
+      "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 8 bookmakers",
@@ -5729,6 +5784,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797633083539,
- "oddsCreditsLeft": "360"
+ "oddsUpdatedMs": 1797654683320,
+ "oddsCreditsLeft": "358"
 }
