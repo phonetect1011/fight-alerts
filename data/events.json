@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797653447516,
+ "generatedMs": 1797654085144,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2100,6 +2100,12 @@
       "name": "Jhordan Estupiñan",
       "country": "Colombia",
       "flag": "🇨🇴"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     },
     {
