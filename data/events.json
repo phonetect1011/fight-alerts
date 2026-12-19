@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797648644897,
+ "generatedMs": 1797649263690,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2190,7 +2190,7 @@
      },
      "result": {
       "winner": "a",
-      "method": "KO (knee)",
+      "method": "KO (punches)",
       "round": "1",
       "time": "2:27"
      }
