@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797646865934,
+ "generatedMs": 1797647460133,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2190,35 +2190,41 @@
      }
     },
     {
-     "a": "Ferrari Fairtex",
-     "b": "Denis Souza Jr.",
+     "a": "Denis Souza Jr.",
+     "b": "Ferrari Fairtex",
      "section": "ONE Fight Night 50",
      "weight": "Bantamweight Kickboxing",
      "title": false,
      "notes": "|}",
      "fa": {
+      "name": "Denis Souza Jr.",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "url": "https://en.wikipedia.org/wiki/Denis_Souza_Jr.",
+      "record": "18-2-0",
+      "stats": {
+       "Age": "28",
+       "Height": "174cm",
+       "Team": "Coliseu Fight Club"
+      }
+     },
+     "fb": {
       "name": "Ferrari Fairtex",
       "country": "Thailand",
       "flag": "🇹🇭",
       "url": "https://en.wikipedia.org/wiki/Ferrari_Fairtex",
-      "record": "136-34-2",
+      "record": "136-35-2",
       "stats": {
        "Age": "29",
        "Height": "174cm",
        "Team": "Jakranyanmuaythai"
       }
      },
-     "fb": {
-      "name": "Denis Souza Jr.",
-      "country": "Brazil",
-      "flag": "🇧🇷",
-      "url": "https://en.wikipedia.org/wiki/Denis_Souza_Jr.",
-      "record": "17-2-0",
-      "stats": {
-       "Age": "28",
-       "Height": "174cm",
-       "Team": "Coliseu Fight Club"
-      }
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "3:00"
      }
     }
    ],
