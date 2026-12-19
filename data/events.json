@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797723052895,
+ "generatedMs": 1797723644000,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2803,6 +2803,12 @@
      "fb": {
       "name": "Mitchell McKee",
       "record": "11-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "1",
+      "time": "0:16"
      }
     },
     {
@@ -2826,6 +2832,12 @@
      "fb": {
       "name": "Boris Mbarga Atangana",
       "record": "9-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (rear-naked choke)",
+      "round": "1",
+      "time": "4:19"
      }
     },
     {
@@ -2844,24 +2856,36 @@
      "fb": {
       "name": "Andreeas Binder",
       "record": "12-3-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (arm-triangle choke)",
+      "round": "1",
+      "time": "4:31"
      }
     },
     {
-     "a": "Oualy Tandia",
-     "b": "Alex Lohoré",
+     "a": "Alex Lohoré",
+     "b": "Oualy Tandia",
      "section": "Main card",
      "weight": "Welterweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Oualy Tandia",
-      "record": "6-1-0"
-     },
-     "fb": {
       "name": "Alex Lohoré",
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Alex_Lohore.png/500px-Alex_Lohore.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)",
       "record": "27-12-0"
+     },
+     "fb": {
+      "name": "Oualy Tandia",
+      "record": "6-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (split)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
@@ -2885,6 +2909,12 @@
      "fb": {
       "name": "Ilian Bouafia",
       "record": "8-2-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (rear-naked choke)",
+      "round": "1",
+      "time": "4:25"
      }
     },
     {
@@ -2901,6 +2931,12 @@
      "fb": {
       "name": "Jack Cartwright",
       "record": "14-3-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (retirement)",
+      "round": "2",
+      "time": "2:06"
      }
     },
     {
@@ -2917,20 +2953,22 @@
      "fb": {
       "name": "Coby Bradford",
       "record": "6-5-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "KO (punch)",
+      "round": "1",
+      "time": "0:08"
      }
     },
     {
-     "a": "Dean Garnett",
-     "b": "Bryce Meredith",
+     "a": "Bryce Meredith",
+     "b": "Dean Garnett",
      "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Dean Garnett",
-      "record": "15-5-1"
-     },
-     "fb": {
       "name": "Bryce Meredith",
       "url": "https://en.wikipedia.org/wiki/Bryce_Meredith",
       "record": "8-1-0",
@@ -2941,6 +2979,16 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bryce_Meredith_in_2018.png/500px-Bryce_Meredith_in_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Dean Garnett",
+      "record": "15-5-1"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
@@ -2957,6 +3005,12 @@
      "fb": {
       "name": "Luciano Pereira",
       "record": "16-2-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (elbow and punches)",
+      "round": "3",
+      "time": "2:58"
      }
     },
     {
@@ -2973,22 +3027,34 @@
      "fb": {
       "name": "Adam Meskini",
       "record": "11-4-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "TKO (flying knee and punches)",
+      "round": "1",
+      "time": "0:58"
      }
     },
     {
-     "a": "Ciarán Clarke",
-     "b": "Gocha Shainidze",
+     "a": "Gocha Shainidze",
+     "b": "Ciarán Clarke",
      "section": "Prelims",
      "weight": "Bantamweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Gocha Shainidze",
+      "record": "11-0-0"
+     },
+     "fb": {
       "name": "Ciarán Clarke",
       "record": "10-2-0"
      },
-     "fb": {
-      "name": "Gocha Shainidze",
-      "record": "11-0-0"
+     "result": {
+      "winner": "a",
+      "method": "TKO (elbows and punches)",
+      "round": "3",
+      "time": "2:16"
      }
     },
     {
@@ -3005,22 +3071,34 @@
      "fb": {
       "name": "Amin Bouazza",
       "record": "4-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (rear-naked choke)",
+      "round": "1",
+      "time": "2:48"
      }
     },
     {
-     "a": "Lorenzo Parente",
-     "b": "Stiven Shehu",
+     "a": "Stiven Shehu",
+     "b": "Lorenzo Parente",
      "section": "Prelims",
      "weight": "Lightweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Stiven Shehu",
+      "record": "5-1-0"
+     },
+     "fb": {
       "name": "Lorenzo Parente",
       "record": "4-1-0"
      },
-     "fb": {
-      "name": "Stiven Shehu",
-      "record": "5-1-0"
+     "result": {
+      "winner": "a",
+      "method": "TKO (punches)",
+      "round": "2",
+      "time": "1:36"
      }
     },
     {
@@ -3037,10 +3115,16 @@
      "fb": {
       "name": "Shelda Chipito",
       "record": "2-1-0"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Submission (armbar)",
+      "round": "1",
+      "time": "3:23"
      }
     }
    ],
-   "finished": false,
+   "finished": true,
    "prelimsEstimated": false
   },
   {
