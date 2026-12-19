@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797648044385,
+ "generatedMs": 1797648644897,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2172,21 +2172,27 @@
      }
     },
     {
-     "a": "João Pedro Dantas",
-     "b": "Adlan Umarov",
+     "a": "Adlan Umarov",
+     "b": "João Pedro Dantas",
      "section": "ONE Fight Night 50",
      "weight": "Featherweight MMA",
      "title": false,
      "notes": "Dantas missed weight (155.4 lb).",
      "fa": {
+      "name": "Adlan Umarov",
+      "country": "Kazakhstan",
+      "flag": "🇰🇿"
+     },
+     "fb": {
       "name": "João Pedro Dantas",
       "country": "Brazil",
       "flag": "🇧🇷"
      },
-     "fb": {
-      "name": "Adlan Umarov",
-      "country": "Kazakhstan",
-      "flag": "🇰🇿"
+     "result": {
+      "winner": "a",
+      "method": "KO (knee)",
+      "round": "1",
+      "time": "2:27"
      }
     },
     {
