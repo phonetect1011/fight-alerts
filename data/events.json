@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797649865051,
+ "generatedMs": 1797650445445,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2163,7 +2163,7 @@
       "country": "Japan",
       "flag": "🇯🇵",
       "url": "https://en.wikipedia.org/wiki/Kana_Morimoto",
-      "record": "25-7-0",
+      "record": "25-8-0",
       "stats": {
        "Age": "34",
        "Height": "1.60 m",
@@ -2174,7 +2174,7 @@
       "winner": "a",
       "method": "Decision (unanimous)",
       "round": "3",
-      "time": "5:00"
+      "time": "3:00"
      }
     },
     {
@@ -2198,7 +2198,7 @@
       "winner": "a",
       "method": "KO (punches)",
       "round": "1",
-      "time": "2:27"
+      "time": "2:34"
      }
     },
     {
