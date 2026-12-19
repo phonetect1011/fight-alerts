@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797655267615,
+ "generatedMs": 1797655845732,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2061,7 +2061,7 @@
     },
     {
      "a": "Diogo Reis",
-     "b": "Carlos Oliveira",
+     "b": "Bebeto Oliveira",
      "section": "ONE Fight Night 50",
      "weight": "Flyweight Submission Grappling",
      "title": true,
@@ -2079,9 +2079,15 @@
       }
      },
      "fb": {
-      "name": "Carlos Oliveira",
+      "name": "Bebeto Oliveira",
       "country": "Brazil",
       "flag": "🇧🇷"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "1",
+      "time": "10:00"
      }
     },
     {
