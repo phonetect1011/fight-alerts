@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797652255171,
+ "generatedMs": 1797652864160,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2103,21 +2103,27 @@
      }
     },
     {
-     "a": "Antonio Cesar",
-     "b": "Viet Anh Do",
+     "a": "Viet Anh Do",
+     "b": "Antonio Cesar",
      "section": "ONE Fight Night 50",
      "weight": "Flyweight MMA",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Viet Anh Do",
+      "country": "Vietnam",
+      "flag": "🇻🇳"
+     },
+     "fb": {
       "name": "Antonio Cesar",
       "country": "Brazil",
       "flag": "🇧🇷"
      },
-     "fb": {
-      "name": "Viet Anh Do",
-      "country": "Vietnam",
-      "flag": "🇻🇳"
+     "result": {
+      "winner": "a",
+      "method": "Decision (unanimous)",
+      "round": "3",
+      "time": "5:00"
      }
     },
     {
