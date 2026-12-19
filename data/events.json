@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797721268051,
+ "generatedMs": 1797721863908,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2497,11 +2497,11 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 65,
-      "pctB": 35,
-      "oddsA": 1.5,
-      "oddsB": 2.74,
-      "tier": "Clear favourite",
+      "pctA": 60,
+      "pctB": 40,
+      "oddsA": 1.61,
+      "oddsB": 2.45,
+      "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
       "source": "Bookmaker odds"
@@ -2613,7 +2613,7 @@
       "fav": "b",
       "pctA": 16,
       "pctB": 84,
-      "oddsA": 6.0,
+      "oddsA": 6.05,
       "oddsB": 1.14,
       "tier": "Heavy favourite",
       "why": "",
@@ -2758,10 +2758,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 88,
-      "pctB": 12,
-      "oddsA": 1.09,
-      "oddsB": 8.09,
+      "pctA": 90,
+      "pctB": 10,
+      "oddsA": 1.06,
+      "oddsB": 10.0,
       "tier": "Heavy favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -2803,17 +2803,6 @@
      "fb": {
       "name": "Mitchell McKee",
       "record": "11-1-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 67,
-      "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.88,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -2837,17 +2826,6 @@
      "fb": {
       "name": "Boris Mbarga Atangana",
       "record": "9-1-0"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 34,
-      "pctB": 66,
-      "oddsA": 2.83,
-      "oddsB": 1.43,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -2866,17 +2844,6 @@
      "fb": {
       "name": "Andreeas Binder",
       "record": "12-3-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 72,
-      "pctB": 28,
-      "oddsA": 1.32,
-      "oddsB": 3.45,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -2895,17 +2862,6 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Alex_Lohore.png/500px-Alex_Lohore.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMAnytt · CC BY 4.0 (Wikimedia Commons)",
       "record": "27-12-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 70,
-      "pctB": 30,
-      "oddsA": 1.36,
-      "oddsB": 3.15,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -2929,17 +2885,6 @@
      "fb": {
       "name": "Ilian Bouafia",
       "record": "8-2-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 66,
-      "pctB": 34,
-      "oddsA": 1.43,
-      "oddsB": 2.8,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -2972,17 +2917,6 @@
      "fb": {
       "name": "Coby Bradford",
       "record": "6-5-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 76,
-      "pctB": 24,
-      "oddsA": 1.25,
-      "oddsB": 4.1,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3007,17 +2941,6 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bryce_Meredith_in_2018.png/500px-Bryce_Meredith_in_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 27,
-      "pctB": 73,
-      "oddsA": 3.58,
-      "oddsB": 1.31,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3034,17 +2957,6 @@
      "fb": {
       "name": "Luciano Pereira",
       "record": "16-2-0"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 42,
-      "pctB": 58,
-      "oddsA": 2.3,
-      "oddsB": 1.65,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3061,17 +2973,6 @@
      "fb": {
       "name": "Adam Meskini",
       "record": "11-4-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 58,
-      "pctB": 42,
-      "oddsA": 1.64,
-      "oddsB": 2.3,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3088,17 +2989,6 @@
      "fb": {
       "name": "Gocha Shainidze",
       "record": "11-0-0"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.19,
-      "oddsB": 1.66,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 4 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3532,13 +3422,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.23,
+      "pctA": 42,
+      "pctB": 58,
+      "oddsA": 2.24,
       "oddsB": 1.64,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -5763,6 +5653,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797700275656,
- "oddsCreditsLeft": "354"
+ "oddsUpdatedMs": 1797721890358,
+ "oddsCreditsLeft": "352"
 }
