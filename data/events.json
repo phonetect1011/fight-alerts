@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797699667267,
+ "generatedMs": 1797700250761,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2497,10 +2497,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 67,
-      "pctB": 33,
-      "oddsA": 1.43,
-      "oddsB": 2.95,
+      "pctA": 65,
+      "pctB": 35,
+      "oddsA": 1.5,
+      "oddsB": 2.74,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -2809,7 +2809,7 @@
       "pctA": 67,
       "pctB": 33,
       "oddsA": 1.42,
-      "oddsB": 2.9,
+      "oddsB": 2.88,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 5 bookmakers",
@@ -2871,8 +2871,8 @@
       "fav": "a",
       "pctA": 72,
       "pctB": 28,
-      "oddsA": 1.33,
-      "oddsB": 3.4,
+      "oddsA": 1.32,
+      "oddsB": 3.45,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 5 bookmakers",
@@ -2898,10 +2898,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 67,
-      "pctB": 33,
-      "oddsA": 1.42,
-      "oddsB": 2.94,
+      "pctA": 70,
+      "pctB": 30,
+      "oddsA": 1.36,
+      "oddsB": 3.15,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 5 bookmakers",
@@ -2932,10 +2932,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 67,
-      "pctB": 33,
+      "pctA": 66,
+      "pctB": 34,
       "oddsA": 1.43,
-      "oddsB": 2.86,
+      "oddsB": 2.8,
       "tier": "Clear favourite",
       "why": "",
       "crowd": "Average of 5 bookmakers",
@@ -2975,13 +2975,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 75,
-      "pctB": 25,
-      "oddsA": 1.27,
-      "oddsB": 3.75,
+      "pctA": 76,
+      "pctB": 24,
+      "oddsA": 1.25,
+      "oddsB": 4.1,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 4 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3010,13 +3010,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 31,
-      "pctB": 69,
-      "oddsA": 3.0,
-      "oddsB": 1.38,
+      "pctA": 27,
+      "pctB": 73,
+      "oddsA": 3.58,
+      "oddsB": 1.31,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 4 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3039,11 +3039,11 @@
       "fav": "b",
       "pctA": 42,
       "pctB": 58,
-      "oddsA": 2.25,
-      "oddsB": 1.62,
+      "oddsA": 2.3,
+      "oddsB": 1.65,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 4 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3064,13 +3064,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.6,
-      "oddsB": 2.4,
+      "pctA": 58,
+      "pctB": 42,
+      "oddsA": 1.64,
+      "oddsB": 2.3,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 4 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3091,13 +3091,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.2,
-      "oddsB": 1.68,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.19,
+      "oddsB": 1.66,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 4 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -3114,18 +3114,7 @@
      },
      "fb": {
       "name": "Amin Bouazza",
-      "record": "4-0-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 64,
-      "pctB": 36,
-      "oddsA": 1.47,
-      "oddsB": 2.65,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
+      "record": "4-1-0"
      }
     },
     {
@@ -3142,17 +3131,6 @@
      "fb": {
       "name": "Stiven Shehu",
       "record": "5-1-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 64,
-      "pctB": 36,
-      "oddsA": 1.49,
-      "oddsB": 2.65,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -3169,17 +3147,6 @@
      "fb": {
       "name": "Shelda Chipito",
       "record": "2-1-0"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 65,
-      "pctB": 35,
-      "oddsA": 1.45,
-      "oddsB": 2.8,
-      "tier": "Clear favourite",
-      "why": "",
-      "crowd": "Average of 5 bookmakers",
-      "source": "Bookmaker odds"
      }
     }
    ],
@@ -5796,6 +5763,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797678683705,
- "oddsCreditsLeft": "356"
+ "oddsUpdatedMs": 1797700275656,
+ "oddsCreditsLeft": "354"
 }
