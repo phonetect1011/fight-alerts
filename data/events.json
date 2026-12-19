@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797657048337,
+ "generatedMs": 1797657649396,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2042,21 +2042,27 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Bampara Kouyate",
-     "b": "Ricardo Bravo",
+     "a": "Ricardo Bravo",
+     "b": "Bampara Kouyate",
      "section": "ONE Fight Night 50",
      "weight": "Featherweight Muay Thai",
      "title": false,
      "notes": "Kouyate missed weight (159.4 lb).",
      "fa": {
+      "name": "Ricardo Bravo",
+      "country": "Argentina",
+      "flag": "🇦🇷"
+     },
+     "fb": {
       "name": "Bampara Kouyate",
       "country": "France",
       "flag": "🇫🇷"
      },
-     "fb": {
-      "name": "Ricardo Bravo",
-      "country": "Argentina",
-      "flag": "🇦🇷"
+     "result": {
+      "winner": "a",
+      "method": "TKO (knee injury)",
+      "round": "3",
+      "time": "1:05"
      }
     },
     {
@@ -2264,7 +2270,7 @@
      }
     }
    ],
-   "finished": false
+   "finished": true
   },
   {
    "id": "raf-raf-16-chimaev-vs-evans",
