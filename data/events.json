@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797765050673,
+ "generatedMs": 1797765646082,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1419,6 +1419,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Rashad_Evans_joins_Fleet_Week_Miami_2024_%282%29_%28cropped%29.jpg/500px-Rashad_Evans_joins_Fleet_Week_Miami_2024_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Mass Communication Specialist 2nd Class Erik Melgar · Public domain (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "0:42"
      }
     },
     {
@@ -1456,6 +1462,12 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yoel_Romero.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Эркек · CC0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1483,6 +1495,12 @@
       "name": "Kenzo Biyong",
       "country": "Netherlands",
       "flag": "🇳🇱"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "1:40"
      }
     },
     {
@@ -1515,6 +1533,12 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/VitoArujau.jpg/500px-VitoArujau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: CMPTV · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1545,6 +1569,12 @@
       "stats": {
        "Age": "27"
       }
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "3",
+      "time": "1:59"
      }
     },
     {
@@ -1582,16 +1612,34 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marlon_Moraes.jpg/500px-Marlon_Moraes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Sambo1096 · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
-     "a": "Zain Retherford",
-     "b": "Shamil Mamedov",
+     "a": "Shamil Mamedov",
+     "b": "Zain Retherford",
      "section": "Main card",
      "weight": "Lightweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Shamil Mamedov",
+      "country": "Bulgaria",
+      "flag": "🇧🇬",
+      "url": "https://en.wikipedia.org/wiki/Shamil_Mamedov",
+      "stats": {
+       "Age": "25",
+       "Height": "1.70 m"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shamil_Mamedov.jpg/500px-Shamil_Mamedov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Magomedmix91 · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
       "name": "Zain Retherford",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1603,27 +1651,33 @@
       "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Zain_Retherford_%2852791819473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Noah Riffe · Public domain (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Shamil Mamedov",
-      "country": "Bulgaria",
-      "flag": "🇧🇬",
-      "url": "https://en.wikipedia.org/wiki/Shamil_Mamedov",
-      "stats": {
-       "Age": "25",
-       "Height": "1.70 m"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shamil_Mamedov.jpg/500px-Shamil_Mamedov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Magomedmix91 · CC BY-SA 4.0 (Wikimedia Commons)"
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
-     "a": "Wyatt Hendrickson",
-     "b": "Geno Petriashvili",
+     "a": "Geno Petriashvili",
+     "b": "Wyatt Hendrickson",
      "section": "Main card",
      "weight": "Heavyweight",
      "title": true,
      "notes": "For the RAF Heavyweight Championship.",
      "fa": {
+      "name": "Geno Petriashvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Geno_Petriashvili",
+      "stats": {
+       "Age": "32",
+       "Height": "198 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Geno_Petriashvil_2021i.JPG/500px-Geno_Petriashvil_2021i.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
       "name": "Wyatt Hendrickson",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1636,27 +1690,36 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wyatt_Hendrickson_2024_%28cropped%29.jpg/500px-Wyatt_Hendrickson_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Trevor Cokley · Public domain (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Geno Petriashvili",
-      "country": "Georgia",
-      "flag": "🇬🇪",
-      "url": "https://en.wikipedia.org/wiki/Geno_Petriashvili",
-      "stats": {
-       "Age": "32",
-       "Height": "198 cm"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Geno_Petriashvil_2021i.JPG/500px-Geno_Petriashvil_2021i.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     "result": {
+      "winner": "a",
+      "method": "Fall",
+      "round": "3",
+      "time": "0:57"
      }
     },
     {
-     "a": "Jimmie Rivera",
-     "b": "Raul Rosas Jr.",
+     "a": "Raul Rosas Jr.",
+     "b": "Jimmie Rivera",
      "section": "Main card",
-     "weight": "Lightweight",
+     "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Raul Rosas Jr.",
+      "country": "Mexico",
+      "flag": "🇲🇽",
+      "url": "https://en.wikipedia.org/wiki/Raul_Rosas_Jr.",
+      "record": "13-1-0",
+      "stats": {
+       "Age": "22",
+       "Height": "5 ft 9 in",
+       "Reach": "67 in",
+       "Team": "10th Planet Jiu Jitsu"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ra%C3%BAl_Rosas_Jr._2024.png/500px-Ra%C3%BAl_Rosas_Jr._2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
       "name": "Jimmie Rivera",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1671,35 +1734,21 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jimmie_Rivera_at_UFC_Fight_Night_143.jpg/500px-Jimmie_Rivera_at_UFC_Fight_Night_143.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Raul Rosas Jr.",
-      "country": "Mexico",
-      "flag": "🇲🇽",
-      "url": "https://en.wikipedia.org/wiki/Raul_Rosas_Jr.",
-      "record": "13-1-0",
-      "stats": {
-       "Age": "22",
-       "Height": "5 ft 9 in",
-       "Reach": "67 in",
-       "Team": "10th Planet Jiu Jitsu"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ra%C3%BAl_Rosas_Jr._2024.png/500px-Ra%C3%BAl_Rosas_Jr._2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "0:37"
      }
     },
     {
-     "a": "Chris Foca",
-     "b": "Magomed Ramazanov",
+     "a": "Magomed Ramazanov",
+     "b": "Chris Foca",
      "section": "Main card",
      "weight": "Cruiserweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Chris Foca",
-      "country": "Dominican Republic",
-      "flag": "🇩🇴"
-     },
-     "fb": {
       "name": "Magomed Ramazanov",
       "country": "Bulgaria",
       "flag": "🇧🇬",
@@ -1710,16 +1759,32 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/MagomedRamazanov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Chris Foca",
+      "country": "Dominican Republic",
+      "flag": "🇩🇴"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "2",
+      "time": "0:37"
      }
     },
     {
-     "a": "David Baev",
-     "b": "Quincy Monday",
+     "a": "Quincy Monday",
+     "b": "David Baev",
      "section": "Main card",
      "weight": "Welterweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Quincy Monday",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
       "name": "David Baev",
       "country": "Russia",
       "flag": "🇷🇺",
@@ -1731,20 +1796,26 @@
       "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/David_Baev.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: МССУОР №1 · CC BY 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Quincy Monday",
-      "country": "United States",
-      "flag": "🇺🇸"
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "0:40"
      }
     },
     {
-     "a": "Tajmuraz Salkazanov",
-     "b": "Jayden James",
+     "a": "Jayden James",
+     "b": "Tajmuraz Salkazanov",
      "section": "Main card",
      "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Jayden James",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
       "name": "Tajmuraz Salkazanov",
       "country": "Slovakia",
       "flag": "🇸🇰",
@@ -1756,10 +1827,11 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tajmuraz_Salkazanov.JPG/500px-Tajmuraz_Salkazanov.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Jayden James",
-      "country": "United States",
-      "flag": "🇺🇸"
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
@@ -1783,16 +1855,37 @@
       "name": "Jacori Teemer",
       "country": "United States",
       "flag": "🇺🇸"
+     },
+     "result": {
+      "winner": "a",
+      "method": "Decision",
+      "round": "3",
+      "time": "2:00"
      }
     },
     {
-     "a": "Aljamain Sterling",
-     "b": "Juan Archuleta",
+     "a": "Juan Archuleta",
+     "b": "Aljamain Sterling",
      "section": "Main card",
      "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
+      "name": "Juan Archuleta",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Juan_Archuleta",
+      "record": "31-7-0",
+      "stats": {
+       "Age": "39",
+       "Height": "5 ft 8 in",
+       "Reach": "69 in",
+       "Team": "Cobra Kai Victorville"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png/500px-%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: ホタテマン0010 · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
       "name": "Aljamain Sterling",
       "country": "United States",
       "flag": "🇺🇸",
@@ -1807,24 +1900,15 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alijamain_Sterling_at_UFC_228.jpg/500px-Alijamain_Sterling_at_UFC_228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      },
-     "fb": {
-      "name": "Juan Archuleta",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Juan_Archuleta",
-      "record": "31-7-0",
-      "stats": {
-       "Age": "39",
-       "Height": "5 ft 8 in",
-       "Reach": "69 in",
-       "Team": "Cobra Kai Victorville"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png/500px-%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: ホタテマン0010 · CC BY 4.0 (Wikimedia Commons)"
+     "result": {
+      "winner": "a",
+      "method": "Technical fall",
+      "round": "1",
+      "time": "0:44"
      }
     }
    ],
-   "finished": false
+   "finished": true
   },
   {
    "id": "pfl-pfl-lyon-lapilus-vs-mckee",
