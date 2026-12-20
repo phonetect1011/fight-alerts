@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797723644000,
+ "generatedMs": 1797726668275,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2792,7 +2792,7 @@
      "fa": {
       "name": "Taylor Lapilus",
       "url": "https://en.wikipedia.org/wiki/Taylor_Lapilus",
-      "record": "24-4-0",
+      "record": "25-4-0",
       "stats": {
        "Age": "34",
        "Height": "5 ft 6 in",
@@ -2821,7 +2821,7 @@
      "fa": {
       "name": "Bryan Battle",
       "url": "https://en.wikipedia.org/wiki/Bryan_Battle",
-      "record": "13-3-0",
+      "record": "14-3-0",
       "stats": {
        "Age": "32",
        "Height": "6 ft 2 in",
@@ -2898,7 +2898,7 @@
      "fa": {
       "name": "Fabian Edwards",
       "url": "https://en.wikipedia.org/wiki/Fabian_Edwards",
-      "record": "16-5-0",
+      "record": "17-5-0",
       "stats": {
        "Age": "33",
        "Height": "6 ft 1 in",
@@ -2971,7 +2971,7 @@
      "fa": {
       "name": "Bryce Meredith",
       "url": "https://en.wikipedia.org/wiki/Bryce_Meredith",
-      "record": "8-1-0",
+      "record": "9-1-0",
       "stats": {
        "Age": "31",
        "Height": "5 ft 8 in",
@@ -4682,7 +4682,7 @@
       "url": "https://en.wikipedia.org/wiki/Robert_Whittaker_%28fighter%29",
       "record": "27-9-0",
       "stats": {
-       "Age": "35",
+       "Age": "36",
        "Height": "6 ft 0 in",
        "Reach": "73+1/2 in",
        "Team": "Stand Strong Boxing }}"
