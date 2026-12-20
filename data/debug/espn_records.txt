@@ -1,22 +1,5 @@
-ESPN records: filled 94, still missing 43
+ESPN records: filled 94, still missing 27
 
-2026 in Professional Fighters League: ESPN has no bouts for 2026-12-11
-  - Badreddine Diani: not found on ESPN  (2026 in Professional Fighters League)
-  - Abdelkrim Zouad: not found on ESPN  (2026 in Professional Fighters League)
-  - Ylies Djiroun: not found on ESPN  (2026 in Professional Fighters League)
-  - Mohammad Fahmi: not found on ESPN  (2026 in Professional Fighters League)
-  - Ahmed Albrahim: not found on ESPN  (2026 in Professional Fighters League)
-  - Musab Al-Farqani: not found on ESPN  (2026 in Professional Fighters League)
-  - Mehdi Saadi: not found on ESPN  (2026 in Professional Fighters League)
-  - Elias Boudegzdame: not found on ESPN  (2026 in Professional Fighters League)
-  - Malik Basahel: not found on ESPN  (2026 in Professional Fighters League)
-  - Ahmed Taha: not found on ESPN  (2026 in Professional Fighters League)
-  - Talal Alqallaf: not found on ESPN  (2026 in Professional Fighters League)
-  - Moaz Altadmori: not found on ESPN  (2026 in Professional Fighters League)
-  - Hamad Marhoon: not found on ESPN  (2026 in Professional Fighters League)
-  - Ayoub Grimes: not found on ESPN  (2026 in Professional Fighters League)
-  - Zamzam Al Hammadi: not found on ESPN  (2026 in Professional Fighters League)
-  - Lilia Osmani: not found on ESPN  (2026 in Professional Fighters League)
 PFL Africa 4: Kigali: ESPN has no bouts for 2026-12-12
   - David Samuel: not found on ESPN  (PFL Africa 4: Kigali)
   - Shido Boris Esperança: not found on ESPN  (PFL Africa 4: Kigali)
