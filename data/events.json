@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797742867018,
+ "generatedMs": 1797743461885,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1378,7 +1378,7 @@
    "url": "https://en.wikipedia.org/wiki/RAF_16",
    "date": "2026-12-19",
    "startMs": 1797728400000,
-   "timeEstimated": false,
+   "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1456,17 +1456,6 @@
       },
       "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yoel_Romero.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "photoCredit": "Photo: Эркек · CC0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 92,
-      "pctB": 8,
-      "oddsA": 1.04,
-      "oddsB": 12.56,
-      "tier": "Heavy favourite",
-      "why": "",
-      "crowd": "Average of 1 bookmaker",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -1593,17 +1582,6 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marlon_Moraes.jpg/500px-Marlon_Moraes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Sambo1096 · CC BY-SA 4.0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 60,
-      "pctB": 40,
-      "oddsA": 1.61,
-      "oddsB": 2.45,
-      "tier": "Slight favourite",
-      "why": "",
-      "crowd": "Average of 1 bookmaker",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -1707,17 +1685,6 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ra%C3%BAl_Rosas_Jr._2024.png/500px-Ra%C3%BAl_Rosas_Jr._2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Chamatkar Sandhu · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 16,
-      "pctB": 84,
-      "oddsA": 6.05,
-      "oddsB": 1.14,
-      "tier": "Heavy favourite",
-      "why": "",
-      "crowd": "Average of 1 bookmaker",
-      "source": "Bookmaker odds"
      }
     },
     {
@@ -1854,17 +1821,6 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png/500px-%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AC%E3%83%83%E3%82%BF_%E5%85%AC%E9%96%8B%E8%A8%88%E9%87%8F.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: ホタテマン0010 · CC BY 4.0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "a",
-      "pctA": 90,
-      "pctB": 10,
-      "oddsA": 1.06,
-      "oddsB": 10.0,
-      "tier": "Heavy favourite",
-      "why": "",
-      "crowd": "Average of 1 bookmaker",
-      "source": "Bookmaker odds"
      }
     }
    ],
@@ -4838,6 +4794,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797721890358,
- "oddsCreditsLeft": "352"
+ "oddsUpdatedMs": 1797743485766,
+ "oddsCreditsLeft": "350"
 }
