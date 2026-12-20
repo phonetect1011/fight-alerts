@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797772844066,
+ "generatedMs": 1797780045466,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -3114,6 +3114,39 @@
      }
     },
     {
+     "a": "Thomas Gilman",
+     "b": "Zelimkhan Abakarov",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Thomas Gilman",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gilman_%28wrestler%29",
+      "stats": {
+       "Age": "32",
+       "Height": "5 ft 6 in",
+       "Team": "USA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Thomas_Gilman_at_NCAA_interview.png/500px-Thomas_Gilman_at_NCAA_interview.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Takedown Wrestling · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Zelimkhan Abakarov",
+      "country": "Albania",
+      "flag": "🇦🇱",
+      "url": "https://en.wikipedia.org/wiki/Zelimkhan_Abakarov",
+      "stats": {
+       "Age": "33",
+       "Height": "162 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/5._Islamic_Solidarity_Games_2021_Konya_Men_Wrestling_65kg_Zelimkhan_Abakarov_20220810.jpg/500px-5._Islamic_Solidarity_Games_2021_Konya_Men_Wrestling_65kg_Zelimkhan_Abakarov_20220810.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Astro medya  Org. Ltd. ŞTİ. · CC BY 2.0 (Wikimedia Commons)"
+     }
+    },
+    {
      "a": "Kyle Dake",
      "b": "Abubakr Abakarov",
      "section": "Main card",
@@ -3312,6 +3345,29 @@
        "Reach": "71 in",
        "Team": "Xtreme Couture"
       }
+     }
+    },
+    {
+     "a": "Austin O'Connor",
+     "b": "Pat Lugo",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Austin O'Connor",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Austin_O%27Connor_%28wrestler%29",
+      "stats": {
+       "Age": "28",
+       "Height": "1.73 m"
+      }
+     },
+     "fb": {
+      "name": "Pat Lugo",
+      "country": "Mexico",
+      "flag": "🇲🇽"
      }
     }
    ],
