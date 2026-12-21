@@ -1,27 +1,4 @@
 {
- "2026-12-18": {
-  "checked": 1797655293155,
-  "events": [
-   {
-    "strEvent": "We Love Wrestling Live In Borken",
-    "strLeague": "wXw",
-    "strTimeLocal": "",
-    "strTimestamp": "2026-12-18T00:00:00"
-   },
-   {
-    "strEvent": "ONE Friday Fights 183 Jaradchai vs Bosi",
-    "strLeague": "ONE",
-    "strTimeLocal": "20:30:00",
-    "strTimestamp": "2026-12-18T13:30:00"
-   },
-   {
-    "strEvent": "ONE The Inner Circle 43",
-    "strLeague": "ONE",
-    "strTimeLocal": "18:30:00",
-    "strTimestamp": "2026-12-18T11:30:00"
-   }
-  ]
- },
  "2026-12-19": {
   "checked": 1797787289161,
   "events": [
