@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797814860790,
+ "generatedMs": 1797822070636,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -734,8 +734,8 @@
    "title": "ONE Friday Fights 183: Jaradchai vs. Bosi / The Inner Circle 43",
    "url": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship#ONE_Friday_Fights_183_%26_The_Inner_Circle_43",
    "date": "2026-12-18",
-   "startMs": 1797600600000,
-   "timeEstimated": false,
+   "startMs": 1797597000000,
+   "timeEstimated": true,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1126,8 +1126,7 @@
      }
     }
    ],
-   "finished": true,
-   "timeSource": "TheSportsDB"
+   "finished": true
   },
   {
    "id": "one-one-fight-night-50-bravo-vs-kouyate",
@@ -2871,10 +2870,10 @@
    "finished": false
   },
   {
-   "id": "bkfc-bkfsea-bruise-cruise-stewart-vs-duran",
+   "id": "bkfc-bkfc-98-at-sea-stewart-vs-duran",
    "promotion": "BKFC",
-   "title": "BKFSea Bruise Cruise: Stewart vs. Duran",
-   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFSea_Bruise_Cruise%3A_Stewart_vs._Duran",
+   "title": "BKFC 98 at Sea: Stewart vs. Duran",
+   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_98_at_Sea%3A_Stewart_vs._Duran",
    "date": "2027-01-23",
    "startMs": 1800752400000,
    "timeEstimated": true,
@@ -3018,7 +3017,7 @@
     },
     {
      "a": "Cole Ferrell",
-     "b": "Amos Collins",
+     "b": "Robert Armas",
      "section": "Main card",
      "weight": "Lightweight 70 kg",
      "title": false,
@@ -3029,7 +3028,7 @@
       "flag": "🇺🇸"
      },
      "fb": {
-      "name": "Amos Collins",
+      "name": "Robert Armas",
       "country": "United States",
       "flag": "🇺🇸"
      }
@@ -3782,7 +3781,7 @@
      "section": "Main card",
      "weight": "Cruiserweight 93 kg",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Caleb Joseph Avila",
       "country": "United States",
@@ -3790,6 +3789,24 @@
      },
      "fb": {
       "name": "James Delsid",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Caden Williams",
+     "b": "Daniel Rivera",
+     "section": "Main card",
+     "weight": "Lightweight 70 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Caden Williams",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Daniel Rivera",
       "country": "United States",
       "flag": "🇺🇸"
      }
@@ -4502,7 +4519,7 @@
      "section": "Main card",
      "weight": "Middleweight 79 kg",
      "title": false,
-     "notes": "|}",
+     "notes": "",
      "fa": {
       "name": "Benjamin Lowe",
       "country": "United Kingdom",
@@ -4510,6 +4527,114 @@
      },
      "fb": {
       "name": "Harry Bray",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Kieran Bevan",
+     "b": "Sam Blakesley",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Kieran Bevan",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Sam Blakesley",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Hanan Nawaz",
+     "b": "Garon Singh",
+     "section": "Main card",
+     "weight": "Bantamweight 61 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Hanan Nawaz",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Garon Singh",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Sally McDonald",
+     "b": "Dani Lee Ashfield",
+     "section": "Main card",
+     "weight": "W.Flyweight 57 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Sally McDonald",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Dani Lee Ashfield",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Taz Vaznys",
+     "b": "Patryk Fornalski",
+     "section": "Main card",
+     "weight": "Light Heavyweight 84 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Taz Vaznys",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Patryk Fornalski",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Joe Lister",
+     "b": "Dylan Fail",
+     "section": "Main card",
+     "weight": "Middleweight 79 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Joe Lister",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Dylan Fail",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     }
+    },
+    {
+     "a": "Stevie Devenport",
+     "b": "Cory Hardy",
+     "section": "Main card",
+     "weight": "Lightweight 70 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Stevie Devenport",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Cory Hardy",
       "country": "United Kingdom",
       "flag": "🇬🇧"
      }
