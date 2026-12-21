@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797872470355,
+ "generatedMs": 1797879665440,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -325,7 +325,14 @@
      "fa": {
       "name": "Abdallah Ondash",
       "country": "Lebanon",
-      "flag": "🇱🇧"
+      "flag": "🇱🇧",
+      "url": "https://en.wikipedia.org/wiki/Abdallah_Ondash",
+      "record": "27-2-0",
+      "stats": {
+       "Age": "25",
+       "Height": "173cm",
+       "Team": "Team Sharks"
+      }
      },
      "fb": {
       "name": "Aliff Sor.Dechapan",
@@ -2721,9 +2728,9 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 53,
-      "pctB": 47,
-      "oddsA": 1.75,
+      "pctA": 54,
+      "pctB": 46,
+      "oddsA": 1.73,
       "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
@@ -3993,8 +4000,8 @@
       "fav": "a",
       "pctA": 54,
       "pctB": 46,
-      "oddsA": 1.73,
-      "oddsB": 2.1,
+      "oddsA": 1.78,
+      "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 9 bookmakers",
@@ -4361,6 +4368,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797858084838,
- "oddsCreditsLeft": "340"
+ "oddsUpdatedMs": 1797879685185,
+ "oddsCreditsLeft": "338"
 }
