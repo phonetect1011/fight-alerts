@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797901291601,
+ "generatedMs": 1797908465753,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1226,7 +1226,7 @@
    "date": "2026-12-19",
    "startMs": 1797728400000,
    "timeEstimated": true,
-   "prelimsMs": 1797696000000,
+   "prelimsMs": 1797721200000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -1572,7 +1572,7 @@
     }
    ],
    "finished": true,
-   "prelimsEstimated": false
+   "prelimsEstimated": true
   },
   {
    "id": "ufc-ufc-fight-night-rodr-guez-vs-garcia",
