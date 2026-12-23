@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797980482039,
+ "generatedMs": 1797987661844,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2730,7 +2730,7 @@
       "fav": "a",
       "pctA": 54,
       "pctB": 46,
-      "oddsA": 1.74,
+      "oddsA": 1.73,
       "oddsB": 2.08,
       "tier": "Pick'em",
       "why": "",
@@ -3272,7 +3272,7 @@
       "url": "https://en.wikipedia.org/wiki/Josiane_Nunes",
       "record": "10-4-0",
       "stats": {
-       "Age": "32",
+       "Age": "33",
        "Height": "5 ft 3 in",
        "Reach": "67 in",
        "Team": "Striker's House"
@@ -4368,6 +4368,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797966085070,
- "oddsCreditsLeft": "330"
+ "oddsUpdatedMs": 1797987684960,
+ "oddsCreditsLeft": "328"
 }
