@@ -1,5 +1,5 @@
 {
- "generatedMs": 1797994863456,
+ "generatedMs": 1798002066144,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2865,6 +2865,7 @@
      "fa": {
       "name": "Gable Steveson",
       "url": "https://en.wikipedia.org/wiki/Gable_Steveson",
+      "nickname": "Raple,loophole",
       "stats": {
        "Age": "26",
        "Height": "6 ft 1 in"
@@ -3993,7 +3994,7 @@
        "Reach": "75 in",
        "Team": "Venum Training Camp"
       },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nassourdine_Imavov.jpg/500px-Nassourdine_Imavov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nassourdine_Imavov.jpg/500px-Nassourdine_Imavov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "photoCredit": "Photo: JoeKhanMMA · CC BY-SA 4.0 (Wikimedia Commons)"
      },
      "pred": {
