@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798002066144,
+ "generatedMs": 1798009284010,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2865,7 +2865,6 @@
      "fa": {
       "name": "Gable Steveson",
       "url": "https://en.wikipedia.org/wiki/Gable_Steveson",
-      "nickname": "Raple,loophole",
       "stats": {
        "Age": "26",
        "Height": "6 ft 1 in"
@@ -3479,12 +3478,12 @@
       "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
      },
      "pred": {
-      "fav": "b",
-      "pctA": 34,
-      "pctB": 66,
-      "oddsA": 2.7,
-      "oddsB": 1.4,
-      "tier": "Clear favourite",
+      "fav": null,
+      "pctA": 50,
+      "pctB": 50,
+      "oddsA": 1.83,
+      "oddsB": 1.83,
+      "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 1 bookmaker",
       "source": "Bookmaker odds"
@@ -3994,7 +3993,7 @@
        "Reach": "75 in",
        "Team": "Venum Training Camp"
       },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nassourdine_Imavov.jpg/500px-Nassourdine_Imavov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nassourdine_Imavov.jpg/500px-Nassourdine_Imavov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: JoeKhanMMA · CC BY-SA 4.0 (Wikimedia Commons)"
      },
      "pred": {
@@ -4369,6 +4368,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1797987684960,
- "oddsCreditsLeft": "328"
+ "oddsUpdatedMs": 1798009302195,
+ "oddsCreditsLeft": "326"
 }
