@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798030870064,
+ "generatedMs": 1798038066636,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -2676,6 +2676,34 @@
       "name": "Pat Lugo",
       "country": "Mexico",
       "flag": "🇲🇽"
+     }
+    },
+    {
+     "a": "Tommy McMillen",
+     "b": "Tony Ferguson",
+     "section": "Main card",
+     "weight": "Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Tommy McMillen",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Tony Ferguson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Tony_Ferguson",
+      "nickname": "El Cucuy",
+      "record": "25-11-0",
+      "stats": {
+       "Age": "42",
+       "Height": "6 ft 0 in",
+       "Reach": "76+1/2 in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tony_Ferguson_2025.jpg/500px-Tony_Ferguson_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: GhaziTwaissi · CC0 (Wikimedia Commons)"
      }
     }
    ],
