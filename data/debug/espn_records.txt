@@ -1,4 +1,4 @@
-ESPN records: filled 83, still missing 1
+ESPN records: filled 81, still missing 1
 
   + Mitchell McKee: 11-1-0  (PFL Lyon: Lapilus vs. McKee)
   + Boris Mbarga Atangana: 9-1-0  (PFL Lyon: Lapilus vs. McKee)
@@ -28,8 +28,6 @@ ESPN records: filled 83, still missing 1
   + Piero Guaylupo: 12-0-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Steven Asplund: 8-2-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Gökhan Saricam: 12-2-0  (UFC Fight Night: Rodríguez vs. Garcia)
-  + Gilbert Urbina: 8-5-0  (UFC Fight Night: Rodríguez vs. Garcia)
-  + Robert Valentin: 13-6-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Louie Sutherland: 11-6-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Alden Coria: 13-4-0  (UFC Fight Night: Rodríguez vs. Garcia)
   + Michael Aljarouj: 13-4-0  (UFC Fight Night: Rodríguez vs. Garcia)

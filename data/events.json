@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798209055671,
+ "generatedMs": 1798216256460,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1776,22 +1776,6 @@
      "fb": {
       "name": "Gökhan Saricam",
       "record": "12-2-0"
-     }
-    },
-    {
-     "a": "Gilbert Urbina",
-     "b": "Robert Valentin",
-     "section": "Prelims",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Gilbert Urbina",
-      "record": "8-5-0"
-     },
-     "fb": {
-      "name": "Robert Valentin",
-      "record": "13-6-0"
      }
     },
     {
@@ -4396,6 +4380,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798194673369,
- "oddsCreditsLeft": "310"
+ "oddsUpdatedMs": 1798216280590,
+ "oddsCreditsLeft": "308"
 }
