@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798273856684,
+ "generatedMs": 1798281056022,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1347,7 +1347,7 @@
       "url": "https://en.wikipedia.org/wiki/Fabian_Edwards",
       "record": "17-5-0",
       "stats": {
-       "Age": "35",
+       "Age": "33",
        "Height": "6 ft 1 in",
        "Reach": "75+1/2 in",
        "Team": "Ultimate Training Centre"
@@ -2740,8 +2740,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
+      "pctA": 53,
+      "pctB": 47,
       "oddsA": 1.73,
       "oddsB": 2.08,
       "tier": "Pick'em",
@@ -4010,13 +4010,13 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 54,
-      "pctB": 46,
+      "pctA": 53,
+      "pctB": 47,
       "oddsA": 1.78,
       "oddsB": 2.05,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4063,7 +4063,7 @@
       "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -4380,6 +4380,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798259483538,
- "oddsCreditsLeft": "304"
+ "oddsUpdatedMs": 1798281077625,
+ "oddsCreditsLeft": "302"
 }
