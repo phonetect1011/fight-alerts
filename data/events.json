@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798338659176,
+ "generatedMs": 1798345855041,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -4010,8 +4010,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 53,
-      "pctB": 47,
+      "pctA": 52,
+      "pctB": 48,
       "oddsA": 1.83,
       "oddsB": 1.98,
       "tier": "Pick'em",
@@ -4380,6 +4380,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798324294884,
- "oddsCreditsLeft": "298"
+ "oddsUpdatedMs": 1798345881760,
+ "oddsCreditsLeft": "296"
 }
