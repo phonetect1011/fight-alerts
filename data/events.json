@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798446658137,
+ "generatedMs": 1798453856967,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -398,7 +398,7 @@
       "oddsB": 1.64,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1195,10 +1195,10 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 53,
-      "pctB": 47,
-      "oddsA": 1.73,
-      "oddsB": 2.08,
+      "pctA": 54,
+      "pctB": 46,
+      "oddsA": 1.71,
+      "oddsB": 2.14,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 14 bookmakers",
@@ -2835,6 +2835,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798432437296,
- "oddsCreditsLeft": "288"
+ "oddsUpdatedMs": 1798453873280,
+ "oddsCreditsLeft": "286"
 }
