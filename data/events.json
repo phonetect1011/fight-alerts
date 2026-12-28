@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798489869676,
+ "generatedMs": 1798497075726,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -36,7 +36,7 @@
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Rodr%C3%ADguez_vs._Garcia",
    "date": "2027-01-16",
    "startMs": 1800147600000,
-   "timeEstimated": true,
+   "timeEstimated": false,
    "prelimsMs": 1800136800000,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -104,6 +104,17 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Roberto_Soldi%C4%87.png/500px-Roberto_Soldi%C4%87.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: PIXSELL · CC BY-SA 3.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 20,
+      "pctB": 80,
+      "oddsA": 4.84,
+      "oddsB": 1.2,
+      "tier": "Heavy favourite",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
      }
     },
     {
@@ -398,7 +409,7 @@
       "oddsB": 1.65,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 12 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1197,11 +1208,11 @@
       "fav": "a",
       "pctA": 54,
       "pctB": 46,
-      "oddsA": 1.72,
-      "oddsB": 2.12,
+      "oddsA": 1.71,
+      "oddsB": 2.14,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1245,7 +1256,7 @@
       "oddsB": 2.45,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 11 bookmakers",
+      "crowd": "Average of 12 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1642,7 +1653,7 @@
       "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1682,11 +1693,11 @@
       "fav": "b",
       "pctA": 44,
       "pctB": 56,
-      "oddsA": 2.18,
-      "oddsB": 1.67,
+      "oddsA": 2.19,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -1814,6 +1825,181 @@
        "Reach": "72 in",
        "Team": "Chute Boxe João Emilio"
       }
+     }
+    }
+   ],
+   "finished": false
+  },
+  {
+   "id": "raf-raf-18-dvalishvili-vs-johnson",
+   "promotion": "RAF",
+   "title": "RAF 18: Dvalishvili vs. Johnson",
+   "url": "https://en.wikipedia.org/wiki/RAF_18",
+   "date": "2027-02-13",
+   "startMs": 1802563200000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Merab Dvalishvili",
+     "b": "Demetrious Johnson",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Merab Dvalishvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili",
+      "record": "21-6-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 5 in",
+       "Team": "Serra-Longo Fight Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg/500px-Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Margo Martin · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Demetrious Johnson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Demetrious_Johnson",
+      "nickname": "Mighty Mouse",
+      "record": "25-4-1",
+      "stats": {
+       "Age": "40",
+       "Height": "5 ft 3 in",
+       "Reach": "66 in",
+       "Team": "Evolve MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Ciryl Gane",
+     "b": "Cain Velasquez",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ciryl Gane",
+      "country": "France",
+      "flag": "🇫🇷",
+      "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
+      "nickname": "Bon Gamin (Good Kid)",
+      "record": "15-2-0",
+      "stats": {
+       "Age": "36",
+       "Height": "6 ft 5 in",
+       "Reach": "81 in",
+       "Team": "MMA Factory"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_64%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cain Velasquez",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Cain_Velasquez",
+      "record": "14-3-0",
+      "stats": {
+       "Age": "44",
+       "Height": "6 ft 1 in",
+       "Reach": "77 in",
+       "Team": "American Kickboxing Academy"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cain_Velasquez.jpg/500px-Cain_Velasquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The Doppelganger (talk) (Adam Etheridge) · CC BY-SA 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Julianna Peña",
+     "b": "Cris Cyborg",
+     "section": "Main card",
+     "weight": "Women's Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Julianna Peña",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Julianna_Pe%C3%B1a",
+      "record": "12-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "5ft 7in",
+       "Team": "Gregory Boxing & Muay Thai"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg/500px-Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cris Cyborg",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "url": "https://en.wikipedia.org/wiki/Cris_Cyborg",
+      "nickname": "Cyborg",
+      "record": "30-2-0",
+      "stats": {
+       "Age": "41",
+       "Height": "5 ft 8 in",
+       "Reach": "68 in (173 cm)",
+       "Team": "Kings MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 46,
+      "pctB": 54,
+      "oddsA": 2.0,
+      "oddsB": 1.71,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Kennedy Blades",
+     "b": "Aspen Ladd",
+     "section": "Main card",
+     "weight": "Women's Middleweight",
+     "title": true,
+     "notes": "For the RAF Women's Middleweight Championship.",
+     "fa": {
+      "name": "Kennedy Blades",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
+      "stats": {
+       "Age": "23",
+       "Height": "5 ft 11 in"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Aspen Ladd",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Aspen_Ladd",
+      "record": "12-5-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 6 in",
+       "Team": "MMAGOLD"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aspen_Ladd_UFC229_weigh-in.jpg/500px-Aspen_Ladd_UFC229_weigh-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      }
     }
    ],
@@ -2007,170 +2193,6 @@
      "fb": {
       "name": "Ryan Loder",
       "record": "8-3-0"
-     }
-    }
-   ],
-   "finished": false
-  },
-  {
-   "id": "raf-raf-18-dvalishvili-vs-johnson",
-   "promotion": "RAF",
-   "title": "RAF 18: Dvalishvili vs. Johnson",
-   "url": "https://en.wikipedia.org/wiki/RAF_18",
-   "date": "2027-02-13",
-   "startMs": 1802566800000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Merab Dvalishvili",
-     "b": "Demetrious Johnson",
-     "section": "Main card",
-     "weight": "Lightweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Merab Dvalishvili",
-      "country": "Georgia",
-      "flag": "🇬🇪",
-      "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili",
-      "record": "21-6-0",
-      "stats": {
-       "Age": "35",
-       "Height": "5 ft 5 in",
-       "Team": "Serra-Longo Fight Team"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg/500px-Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Margo Martin · Public domain (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Demetrious Johnson",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Demetrious_Johnson",
-      "nickname": "Mighty Mouse",
-      "record": "25-4-1",
-      "stats": {
-       "Age": "40",
-       "Height": "5 ft 3 in",
-       "Reach": "66 in",
-       "Team": "Evolve MMA"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Ciryl Gane",
-     "b": "Cain Velasquez",
-     "section": "Main card",
-     "weight": "Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Ciryl Gane",
-      "country": "France",
-      "flag": "🇫🇷",
-      "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
-      "nickname": "Bon Gamin (Good Kid)",
-      "record": "15-2-0",
-      "stats": {
-       "Age": "36",
-       "Height": "6 ft 5 in",
-       "Reach": "81 in",
-       "Team": "MMA Factory"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_64%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Cain Velasquez",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Cain_Velasquez",
-      "record": "14-3-0",
-      "stats": {
-       "Age": "44",
-       "Height": "6 ft 1 in",
-       "Reach": "77 in",
-       "Team": "American Kickboxing Academy"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cain_Velasquez.jpg/500px-Cain_Velasquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The Doppelganger (talk) (Adam Etheridge) · CC BY-SA 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Julianna Peña",
-     "b": "Cris Cyborg",
-     "section": "Main card",
-     "weight": "Women's Catchweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Julianna Peña",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Julianna_Pe%C3%B1a",
-      "record": "12-6-0",
-      "stats": {
-       "Age": "37",
-       "Height": "5ft 7in",
-       "Team": "Gregory Boxing & Muay Thai"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg/500px-Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Cris Cyborg",
-      "country": "Brazil",
-      "flag": "🇧🇷",
-      "url": "https://en.wikipedia.org/wiki/Cris_Cyborg",
-      "nickname": "Cyborg",
-      "record": "30-2-0",
-      "stats": {
-       "Age": "41",
-       "Height": "5 ft 8 in",
-       "Reach": "68 in (173 cm)",
-       "Team": "Kings MMA"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Kennedy Blades",
-     "b": "Aspen Ladd",
-     "section": "Main card",
-     "weight": "Women's Middleweight",
-     "title": true,
-     "notes": "For the RAF Women's Middleweight Championship.",
-     "fa": {
-      "name": "Kennedy Blades",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
-      "stats": {
-       "Age": "23",
-       "Height": "5 ft 11 in"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Aspen Ladd",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Aspen_Ladd",
-      "record": "12-5-0",
-      "stats": {
-       "Age": "31",
-       "Height": "5 ft 6 in",
-       "Team": "MMAGOLD"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aspen_Ladd_UFC229_weigh-in.jpg/500px-Aspen_Ladd_UFC229_weigh-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
      }
     }
    ],
@@ -2456,11 +2478,11 @@
       "fav": "a",
       "pctA": 53,
       "pctB": 47,
-      "oddsA": 1.82,
-      "oddsB": 2.02,
+      "oddsA": 1.83,
+      "oddsB": 2.0,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2507,7 +2529,7 @@
       "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -2754,9 +2776,9 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-fight-night-300",
+   "id": "ufc-ufc-fight-night-fiziev-vs-ribovics",
    "promotion": "UFC",
-   "title": "UFC Fight Night 300",
+   "title": "UFC Fight Night: Fiziev vs. Ribovics",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
    "date": "2027-02-27",
    "startMs": 1803776400000,
@@ -2824,6 +2846,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798475484735,
- "oddsCreditsLeft": "284"
+ "oddsUpdatedMs": 1798497095920,
+ "oddsCreditsLeft": "282"
 }
