@@ -129,7 +129,7 @@ import java.util.concurrent.TimeUnit
 
 // ================================================================ data
 
-val PROMOTIONS = listOf("UFC", "PFL", "BKFC", "ONE", "RAF")
+val PROMOTIONS = listOf("UFC", "PFL", "BKFC", "ONE", "RAF", "HFC")
 
 data class Fighter(
     val name: String,
@@ -643,7 +643,15 @@ fun promoColor(p: String): Color = when (p) {
     "ONE" -> Color(0xFFF9A825)
     "RAF" -> Color(0xFF1E88E5)
     "PFL" -> Color(0xFF43A047)
+    "HFC" -> Color(0xFFF4511E)
     else -> Color.Gray
+}
+
+/** Name of the site a "more info" link goes to. */
+fun siteName(url: String): String = when {
+    "wikipedia.org" in url -> "Wikipedia"
+    "sherdog.com" in url -> "Sherdog"
+    else -> "the web"
 }
 
 fun withFlag(f: Fighter): String = if (f.flag.isNotBlank()) "${f.flag} ${f.name}" else f.name
@@ -1054,7 +1062,7 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
                     }
                     if (e.url.isNotBlank()) {
                         TextButton(onClick = { openUrl(ctx, e.url) }) {
-                            Text("Open event on Wikipedia", color = RED)
+                            Text("Open event on ${siteName(e.url)}", color = RED)
                         }
                     }
                 }
@@ -1415,7 +1423,7 @@ fun FighterSheet(
             }
             if (f.url.isNotBlank()) {
                 TextButton(onClick = { openUrl(ctx, f.url) }) {
-                    Text("More about ${f.name.substringBefore(" ")} on Wikipedia", color = c.text2)
+                    Text("More about ${f.name.substringBefore(" ")} on ${siteName(f.url)}", color = c.text2)
                 }
             }
         }
@@ -1562,6 +1570,8 @@ fun SettingsScreen(
                 InfoRow("Last updated", data?.let { ago(now - it.generated) } ?: "Never")
                 SettingsDivider()
                 InfoRow("Fight cards & results", "Wikipedia (CC BY-SA)")
+                SettingsDivider()
+                InfoRow("HFC cards & results", "Sherdog")
                 SettingsDivider()
                 InfoRow("Start times", "UFC.com + TheSportsDB")
                 SettingsDivider()
