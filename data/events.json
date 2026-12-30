@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798633877709,
+ "generatedMs": 1798641079918,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -442,6 +442,39 @@
       },
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vinicius_Oliveira_2026.jpg/500px-Vinicius_Oliveira_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "photoCredit": "Photo: Sexto Round · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Curtis Blaydes",
+     "b": "Tyrell Fortune",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Curtis Blaydes",
+      "url": "https://en.wikipedia.org/wiki/Curtis_Blaydes",
+      "record": "20-6-0",
+      "stats": {
+       "Age": "35",
+       "Height": "6 ft 4 in",
+       "Reach": "80 in",
+       "Team": "Elevation Fight Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Curtis_Blaydes.jpg/500px-Curtis_Blaydes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMA Zone · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Tyrell Fortune",
+      "url": "https://en.wikipedia.org/wiki/Tyrell_Fortune",
+      "record": "18-4-0",
+      "stats": {
+       "Age": "36",
+       "Reach": "75 in",
+       "Team": "Arizona Combat Sports"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bradley_v_Fortune_Tournoi_GPSO_2014_t135657_%28cropped%29.jpg/500px-Bradley_v_Fortune_Tournoi_GPSO_2014_t135657_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Marie-Lan Nguyen · CC BY 3.0 (Wikimedia Commons)"
      }
     },
     {
@@ -1080,7 +1113,16 @@
       "name": "Umar Nurmagomedov",
       "country": "Russia",
       "flag": "🇷🇺",
-      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov"
+      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
+      "record": "20-2-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 8 in",
+       "Reach": "69 in",
+       "Team": "American Kickboxing Academy"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/UmarNurmagomedov.png/500px-UmarNurmagomedov.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Новости ННТ · CC BY 3.0 (Wikimedia Commons)"
      },
      "fb": {
       "name": "Farid Basharat",
