@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798626655577,
+ "generatedMs": 1798633877709,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -1080,16 +1080,7 @@
       "name": "Umar Nurmagomedov",
       "country": "Russia",
       "flag": "🇷🇺",
-      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
-      "record": "20-2-0",
-      "stats": {
-       "Age": "30",
-       "Height": "5 ft 8 in",
-       "Reach": "69 in",
-       "Team": "American Kickboxing Academy"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/UmarNurmagomedov.png/500px-UmarNurmagomedov.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Новости ННТ · CC BY 3.0 (Wikimedia Commons)"
+      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov"
      },
      "fb": {
       "name": "Farid Basharat",
