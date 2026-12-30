@@ -1,6 +1,6 @@
 {
- "generatedMs": 1798674870896,
- "source": "Wikipedia (CC BY-SA), Sherdog (HFC)",
+ "generatedMs": 1798674984395,
+ "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
    "ok": true,
@@ -23,11 +23,6 @@
    "message": ""
   },
   "PFL": {
-   "ok": true,
-   "events": 0,
-   "message": ""
-  },
-  "HFC": {
    "ok": true,
    "events": 0,
    "message": ""
@@ -2929,6 +2924,6 @@
    "finished": false
   }
  ],
- "oddsUpdatedMs": 1798674899433,
- "oddsCreditsLeft": "260"
+ "oddsUpdatedMs": 1798675001631,
+ "oddsCreditsLeft": "258"
 }
