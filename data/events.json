@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798583472341,
+ "generatedMs": 1798590656982,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -481,7 +481,7 @@
       "url": "https://en.wikipedia.org/wiki/Azamat_Bekoev",
       "record": "20-5-0",
       "stats": {
-       "Age": "30",
+       "Age": "31",
        "Height": "6 ft 0 in",
        "Reach": "72 in",
        "Team": "American Top Team"
@@ -2776,16 +2776,61 @@
    "finished": false
   },
   {
-   "id": "ufc-ufc-fight-night-300",
+   "id": "ufc-ufc-fight-night-fiziev-vs-ribovics",
    "promotion": "UFC",
-   "title": "UFC Fight Night 300",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "title": "UFC Fight Night: Fiziev vs. Ribovics",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Fiziev_vs._Ribovics",
    "date": "2027-02-27",
-   "startMs": 1803776400000,
-   "timeEstimated": true,
+   "startMs": 1803787200000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Rafael Fiziev",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Fiziev",
+      "nickname": "Ataman",
+      "record": "14-5-0",
+      "stats": {
+       "Age": "33",
+       "Height": "5 ft 8 in",
+       "Reach": "71+1/2 in",
+       "Team": "Kill Cliff FC"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fiziev_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: SPORTS UZ · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Esteban Ribovics",
+      "url": "https://en.wikipedia.org/wiki/Esteban_Ribovics",
+      "record": "17-3-0",
+      "stats": {
+       "Age": "30",
+       "Height": "5 ft 10 in",
+       "Reach": "69.0 in",
+       "Team": "Kill Cliff FC"
+      }
+     },
+     "pred": {
+      "fav": "a",
+      "pctA": 51,
+      "pctB": 49,
+      "oddsA": 1.87,
+      "oddsB": 1.95,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
+     }
+    }
+   ],
    "finished": false
   },
   {
