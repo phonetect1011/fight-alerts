@@ -41,8 +41,8 @@ import requests
 SPORTSDB = "https://www.thesportsdb.com/api/v1/json/123/eventsday.php"
 HEADERS = {"User-Agent": "FightAlertsBot/1.0 (https://github.com/phonetect1011/fight-alerts; personal non-commercial app)"}
 LEAGUE_WORDS = {"UFC": ("ufc",), "ONE": ("one",), "BKFC": ("bkfc", "bare knuckle"), "RAF": ("raf", "real american"),
-                "PFL": ("pfl", "professional fighters"), "HFC": ("hardcore fc", "hardcore fighting", "hardcore mma")}
-STOP = {"vs", "v", "ufc", "one", "bkfc", "raf", "pfl", "hfc", "hardcore", "mma", "professional", "fighters", "league", "fight", "night", "championship", "fights", "friday", "the", "inner", "circle"}
+                "PFL": ("pfl", "professional fighters")}
+STOP = {"vs", "v", "ufc", "one", "bkfc", "raf", "pfl", "professional", "fighters", "league", "fight", "night", "championship", "fights", "friday", "the", "inner", "circle"}
 LOOKAHEAD_DAYS = 14
 MAX_DAYS_PER_RUN = 10      # the shared free key is rate-limited, so keep calls few and spaced out
 CACHE_HOURS = 12
@@ -347,12 +347,8 @@ def main():
     except OSError:
         pass
 
-    # 3) your own times always win: typed with the card (data/manual-events.json), then overrides
+    # 3) your own overrides always win
     used = 0
-    for e in events:
-        if e.get("setStartMs"):
-            e["startMs"], e["timeEstimated"], e["timeSource"] = e["setStartMs"], False, e.get("timeSource") or "Set by you"
-            used += 1
     for key, value in overrides.items():
         for e in events:
             if key.lower() in e["title"].lower() or key == e.get("id"):

@@ -13,7 +13,6 @@ Sources:
   ONE   "<year> in ONE Championship" -> one section per event
   PFL   "<year> in Professional Fighters League" -> one section per event
         (falls back to "List of PFL events" -> Scheduled events table if that page changes)
-  HFC   not on Wikipedia: scraper/hfc.py reads Sherdog and data/manual-events.json
 
 Fighters with their own Wikipedia page also get a photo (free-licence images
 only, with the photographer and licence credited), record, nickname and stats.
@@ -383,8 +382,6 @@ def estimate_start(promo, title, day, city=""):
     tz, hour, minute = "America/New_York", 20, 0
     if promo == "UFC":
         hour = 21 if re.match(r"ufc \d+", t) else 20
-    elif promo == "HFC":
-        tz = "Europe/Moscow"
     elif promo == "ONE":
         if "friday fights" in t:
             tz, hour, minute = "Asia/Bangkok", 19, 30
@@ -972,19 +969,6 @@ def main():
                            if ev.get("promotion") == promo and (ev.get("startMs") or 0) > now_ms - 6 * 3600_000]
 
     try:
-        import hfc   # here, not at the top: hfc.py uses this file's helpers
-        events, msg = hfc.fetch(previous, os.path.dirname(out_path) or ".")
-        all_events += events
-    except Exception as e:
-        events, msg = [], f"{type(e).__name__}: {e}"
-        all_events += [ev for ev in previous.get("events", [])
-                       if ev.get("promotion") == "HFC" and (ev.get("startMs") or 0) > now_ms - 6 * 3600_000]
-    health["HFC"] = {"ok": not msg, "events": len(events), "message": msg}
-    print(f"[BROKEN] HFC: {msg}" if msg else f"[OK] HFC: {len(events)} events, {sum(len(e['bouts']) for e in events)} bouts")
-    if msg:
-        report.append(f"- **HFC BROKEN**: {msg}")
-
-    try:
         enrich_fighters(all_events)
     except Exception as e:  # extras only: never break the fight cards over this
         print(f"[WARN] Could not load fighter pages: {e}")
@@ -1000,7 +984,7 @@ def main():
     all_events.sort(key=lambda e: e["startMs"])
     data = {
         "generatedMs": now_ms,
-        "source": "Wikipedia (CC BY-SA), Sherdog (HFC)",
+        "source": "Wikipedia (CC BY-SA)",
         "health": health,
         "events": all_events,
     }
@@ -1009,9 +993,9 @@ def main():
         json.dump(data, f, indent=1, ensure_ascii=False)
     with open(health_path, "w") as f:
         if report:
-            f.write("The fight card scraper hit problems:\n\n" + "\n".join(report) +
+            f.write("The fight card scraper (Wikipedia) hit problems:\n\n" + "\n".join(report) +
                     "\n\nThe app keeps showing the last good data for broken promotions. "
-                    "Fix `scraper/wiki.py` (or `scraper/hfc.py` for HFC), then re-run the **Update fight data** workflow.\n")
+                    "Fix `scraper/wiki.py`, then re-run the **Update fight data** workflow.\n")
         else:
             f.write("All promotions OK.\n")
     sys.exit(1 if report else 0)
