@@ -24,6 +24,11 @@ android {
         buildConfigField("String", "REPO_URL", "\"https://github.com/$repo\"")
     }
 
+    // Sign with the key the workflow restores, so new builds install over the old app. Named outright because
+    // the plugin looks in ~/.config/.android on GitHub's machines and would make a new key every build.
+    val savedKey = file(System.getProperty("user.home") + "/.android/debug.keystore")
+    if (savedKey.exists()) signingConfigs.getByName("debug").storeFile = savedKey
+
     buildFeatures {
         compose = true
         buildConfig = true
