@@ -2,13 +2,15 @@
 """
 HFC (Hardcore Fighting Championship, Moscow) cards for data/events.json. Called by wiki.py.
 
-HFC has no fight cards on English Wikipedia, so they come from two places:
+HFC has no fight cards on English Wikipedia, so they come from three places:
 
   1. Sherdog's page for the promotion: upcoming cards, plus results from the last week.
      Fighters get their record, flag, nickname, age, height and team from their Sherdog page
      (kept in data/debug/hfc-cache.json, each fighter re-read weekly). Sherdog's photos are not
      free to reuse, so photos come from Wikimedia like everyone else's.
-  2. data/manual-events.json: cards typed in by hand (e.g. from a poster). When Sherdog lists
+  2. Their YouTube channel (hfc_youtube.py): new full cards as they are released, and exact start
+     times for anything scheduled ahead.
+  3. data/manual-events.json: cards typed in by hand (e.g. from a poster). When Sherdog lists
      the same night, its fights and results are used and the hand-typed start time is kept.
 
 manual-events.json is a list; only "title" and "date" are required:
@@ -29,6 +31,7 @@ import time
 
 import requests
 
+import hfc_youtube
 import times
 import wiki
 
@@ -284,4 +287,11 @@ def fetch(previous, folder):
                    and "sherdog.com/events/" in e.get("url", "") and (e.get("startMs") or 0) > now - 6 * 3600_000]
     events = merge(sherdog, manual)
     add_fighter_details(events, os.path.join(folder, "debug", "hfc-cache.json"))
+    try:
+        videos, msg = hfc_youtube.fetch(os.path.join(folder, "debug", "hfc-youtube.json"))
+    except Exception as e:   # never lose the other HFC cards over it
+        videos, msg = [], f"HFC YouTube step failed: {e!r}"
+    if msg:
+        problems.append(msg)
+    events = sorted(events + videos, key=lambda e: e["startMs"])
     return events, "; ".join(problems)

@@ -351,7 +351,7 @@ def main():
     used = 0
     for e in events:
         if e.get("setStartMs"):
-            e["startMs"], e["timeEstimated"], e["timeSource"] = e["setStartMs"], False, "Set by you"
+            e["startMs"], e["timeEstimated"], e["timeSource"] = e["setStartMs"], False, e.get("timeSource") or "Set by you"
             used += 1
     for key, value in overrides.items():
         for e in events:

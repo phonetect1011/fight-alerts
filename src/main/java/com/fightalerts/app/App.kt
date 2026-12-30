@@ -211,6 +211,8 @@ data class FightEvent(
     val prelimsEstimated: Boolean = false,
     val earlyPrelimsEstimated: Boolean = false,
     val finished: Boolean = false,
+    /** A filmed card (HFC) that came out as a video at [start], ready to watch. */
+    val release: Boolean = false,
 ) {
     val hasResults: Boolean get() = bouts.any { it.result != null }
 
@@ -295,6 +297,7 @@ fun parseData(json: String): FightData {
             prelimsEstimated = e.optBoolean("prelimsEstimated", false),
             earlyPrelimsEstimated = e.optBoolean("earlyPrelimsEstimated", false),
             finished = e.optBoolean("finished", false),
+            release = e.optBoolean("release", false),
         )
     }
     val broken = mutableMapOf<String, String>()
@@ -372,6 +375,11 @@ class Prefs(ctx: Context) {
     var onlyFollowed: Boolean
         get() = sp.getBoolean("onlyFollowed", false)
         set(v) = sp.edit().putBoolean("onlyFollowed", v).apply()
+
+    /** Released cards already alerted for. */
+    var seenReleases: Set<String>
+        get() = sp.getStringSet("seenReleases", null)?.toSet() ?: emptySet()
+        set(v) = sp.edit().putStringSet("seenReleases", v).apply()
 
     /** "system", "day" or "night" */
     var theme: String
@@ -456,6 +464,23 @@ object Alarms {
     }
 }
 
+/** Filmed cards have no start time to count down to, so alert once when a new one comes out. */
+object Releases {
+    @Synchronized
+    fun alertNew(ctx: Context, data: FightData) {
+        val prefs = Prefs(ctx)
+        if (prefs.onlyFollowed || !Notify.hasPermission(ctx)) return
+        val now = System.currentTimeMillis()
+        val out = data.events.filter { it.release && it.promotion in prefs.promotions }
+        val seen = prefs.seenReleases
+        for (e in out) {
+            if (e.id in seen || now - e.start > 3 * 24 * 3_600_000L) continue
+            Notify.show(ctx, e.id.hashCode(), "${e.promotion}: new fight card is out", "${e.title}\nTap to watch", e.url)
+        }
+        prefs.seenReleases = out.map { it.id }.toSet() + seen.filter { id -> data.events.any { it.id == id } }
+    }
+}
+
 object Notify {
     private const val CHANNEL = "fights"
 
@@ -471,11 +496,13 @@ object Notify {
             ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) ==
             PackageManager.PERMISSION_GRANTED
 
-    fun show(ctx: Context, id: Int, title: String, body: String) {
+    fun show(ctx: Context, id: Int, title: String, body: String, url: String = "") {
         ensureChannel(ctx)
         if (!hasPermission(ctx)) return
         val open = PendingIntent.getActivity(
-            ctx, 0, Intent(ctx, MainActivity::class.java), PendingIntent.FLAG_IMMUTABLE,
+            ctx, 0,
+            if (url.isBlank()) Intent(ctx, MainActivity::class.java) else Intent(Intent.ACTION_VIEW, Uri.parse(url)),
+            PendingIntent.FLAG_IMMUTABLE,
         )
         val n = NotificationCompat.Builder(ctx, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_gloves)
@@ -532,6 +559,7 @@ class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
         try {
             val data = Repo.fetch(applicationContext)
             Alarms.scheduleAll(applicationContext, data)
+            Releases.alertNew(applicationContext, data)
             Result.success()
         } catch (e: Exception) {
             Result.retry()
@@ -540,11 +568,11 @@ class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
 
     companion object {
         fun enqueue(ctx: Context) {
-            val req = PeriodicWorkRequestBuilder<RefreshWorker>(6, TimeUnit.HOURS)
+            val req = PeriodicWorkRequestBuilder<RefreshWorker>(1, TimeUnit.HOURS)
                 .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
                 .build()
             WorkManager.getInstance(ctx)
-                .enqueueUniquePeriodicWork("refresh", ExistingPeriodicWorkPolicy.KEEP, req)
+                .enqueueUniquePeriodicWork("refresh", ExistingPeriodicWorkPolicy.UPDATE, req)
         }
     }
 }
@@ -621,6 +649,7 @@ fun ago(ms: Long): String {
 }
 
 fun countdown(e: FightEvent, now: Long): String {
+    if (e.release) return "OUT NOW"
     if (e.finished || (e.hasResults && now > e.start + 6 * 3_600_000L)) return "FINISHED"
     if (now >= e.start) return "LIVE NOW"
     if (now >= e.firstStart) return "PRELIMS LIVE"
@@ -651,6 +680,7 @@ fun promoColor(p: String): Color = when (p) {
 fun siteName(url: String): String = when {
     "wikipedia.org" in url -> "Wikipedia"
     "sherdog.com" in url -> "Sherdog"
+    "youtube.com" in url -> "YouTube"
     else -> "the web"
 }
 
@@ -775,6 +805,7 @@ fun AppScreen(prefs: Prefs, themeMode: String, onTheme: (String) -> Unit, resume
                 val d = withContext(Dispatchers.IO) { Repo.fetch(ctx) }
                 data = d
                 Alarms.scheduleAll(ctx, d)
+                Releases.alertNew(ctx, d)
             } catch (e: Exception) {
                 error = "Couldn't download fight data: ${e.message}"
             }
@@ -889,7 +920,11 @@ fun AppScreen(prefs: Prefs, themeMode: String, onTheme: (String) -> Unit, resume
                 .sortedByDescending { it.start }
         } else {
             d?.events.orEmpty()
-                .filter { it.promotion in promotions && it.start > now - 6 * 3_600_000L && !it.finished }
+                .filter {
+                    it.promotion in promotions &&
+                        if (it.release) it.start > now - 7 * 24 * 3_600_000L
+                        else it.start > now - 6 * 3_600_000L && !it.finished
+                }
                 .sortedBy { it.firstStart }
         }
 
@@ -978,7 +1013,7 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
         colors = CardDefaults.cardColors(containerColor = c.card),
         border = BorderStroke(1.dp, if (live) RED.copy(alpha = 0.6f) else c.cardBorder),
     ) {
-        Column(Modifier.clickable { expanded = !expanded }.padding(16.dp)) {
+        Column(Modifier.clickable { if (e.release) openUrl(ctx, e.url) else expanded = !expanded }.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Pill(e.promotion, promoColor(e.promotion), filled = true)
                 Spacer(Modifier.width(8.dp))
@@ -994,7 +1029,7 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
             e.slots().forEach { (label, time, estimated) ->
                 val isMain = label == "Main card"
                 Text(
-                    "$label  ·  ${fmt(time)}" + if (estimated) "  (approx.)" else "",
+                    (if (e.release) "Released" else label) + "  ·  ${fmt(time)}" + if (estimated) "  (approx.)" else "",
                     color = if (isMain) c.text2 else c.text3,
                     fontSize = if (isMain) 13.sp else 12.sp,
                     fontWeight = if (isMain) FontWeight.SemiBold else FontWeight.Normal,
@@ -1002,7 +1037,15 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
             }
 
             val main = mainBout(e)
-            if (main == null) {
+            if (e.release) {
+                Spacer(Modifier.height(12.dp))
+                Button(
+                    onClick = { openUrl(ctx, e.url) },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = RED, contentColor = Color.White),
+                ) { Text("▶  Watch on ${siteName(e.url)}", fontWeight = FontWeight.Bold) }
+            } else if (main == null) {
                 Spacer(Modifier.height(12.dp))
                 Text("Card to be announced", color = c.text3, fontSize = 14.sp)
             } else if (!expanded) {
@@ -1068,8 +1111,8 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
                 }
             }
 
-            Spacer(Modifier.height(10.dp))
-            Text(
+            if (!e.release) Spacer(Modifier.height(10.dp))
+            if (!e.release) Text(
                 when {
                     expanded -> "Hide fights  ▲"
                     e.bouts.size > 1 -> "Show all ${e.bouts.size} fights  ▼"
@@ -1571,7 +1614,7 @@ fun SettingsScreen(
                 SettingsDivider()
                 InfoRow("Fight cards & results", "Wikipedia (CC BY-SA)")
                 SettingsDivider()
-                InfoRow("HFC cards & results", "Sherdog")
+                InfoRow("HFC cards & results", "YouTube + Sherdog")
                 SettingsDivider()
                 InfoRow("Start times", "UFC.com + TheSportsDB")
                 SettingsDivider()
