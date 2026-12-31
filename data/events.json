@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798741867911,
+ "generatedMs": 1798749053495,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -6399,10 +6399,10 @@
       "pctA": 55,
       "pctB": 45,
       "oddsA": 1.72,
-      "oddsB": 2.15,
+      "oddsB": 2.13,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 13 bookmakers",
+      "crowd": "Average of 14 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -6552,8 +6552,8 @@
       "fav": "a",
       "pctA": 61,
       "pctB": 39,
-      "oddsA": 1.55,
-      "oddsB": 2.45,
+      "oddsA": 1.56,
+      "oddsB": 2.44,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -8051,10 +8051,10 @@
       "pctA": 73,
       "pctB": 27,
       "oddsA": 1.29,
-      "oddsB": 3.58,
+      "oddsB": 3.55,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -8202,13 +8202,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 43,
-      "pctB": 57,
-      "oddsA": 2.2,
-      "oddsB": 1.67,
+      "pctA": 44,
+      "pctB": 56,
+      "oddsA": 2.19,
+      "oddsB": 1.69,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 7 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -11103,7 +11103,7 @@
       "oddsB": 1.98,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 10 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -11258,7 +11258,7 @@
       "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -12726,6 +12726,6 @@
    "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798727466295,
- "oddsCreditsLeft": "244"
+ "oddsUpdatedMs": 1798749072734,
+ "oddsCreditsLeft": "242"
 }
