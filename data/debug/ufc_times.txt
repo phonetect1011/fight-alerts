@@ -1,3 +1,4 @@
+UFC.com events list: HTTP 200, 16 events found
   UFC Fight Night: Rodríguez vs. Garcia <- See these athletes in action at  UFC Fight Night: main Sun 17 Jan 01:00 UTC, prelims Sat 16 Jan 22:00 UTC
   UFC Fight Night: Brady vs. Bonfim <- Brady vs Bonfim: main Sun 24 Jan 01:00 UTC, prelims Sat 23 Jan 22:00 UTC
   UFC 336: Van vs. Kape <- Van vs Kape: early Sat 30 Jan 21:00 UTC, main Sun 31 Jan 01:00 UTC, prelims Sat 30 Jan 23:00 UTC

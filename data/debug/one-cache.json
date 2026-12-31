@@ -1,5 +1,5 @@
 {
- "listed": 1798684168545,
+ "listed": 1798684327150,
  "listing": {
   "https://www.onefc.com/events/one-friday-fights-176/": 1793359800000,
   "https://www.onefc.com/events/one-friday-fights-177/": 1793964600000,
@@ -70,7 +70,7 @@
  },
  "pages": {
   "https://www.onefc.com/events/one-friday-fights-184/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -78,6 +78,10 @@
        "countries": [
         "Thailand",
         "Thailand"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2023/07/SuakimSorJorThongprajin.jpg",
+        "https://cdn.onefc.com/wp-content/uploads/2024/07/Nontachai-avatar-500x345-1.png"
        ],
        "names": [
         "Suakim Pongsuphan PK",
@@ -123,7 +127,7 @@
    "ms": 1801834200000
   },
   "https://www.onefc.com/events/one-samurai-7/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -131,6 +135,10 @@
        "countries": [
         "Uzbekistan",
         "Japan"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2024/02/Avazbek_Kholmirzaev-avatar-500x345-2.png",
+        "https://cdn.onefc.com/wp-content/uploads/2018/08/Yuya_Wakamatsu-avatar-500x345.png"
        ],
        "names": [
         "Avazbek Kholmirzaev",
@@ -148,6 +156,10 @@
         "Japan",
         "Thailand"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2024/09/Hyu-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2024/04/Kongthoranee_Sor_Sommai-Avatar-500x345-1.png"
+       ],
        "names": [
         "Hyu",
         "Kongthoranee Sor Sommai"
@@ -163,6 +175,10 @@
        "countries": [
         "Japan",
         "Japan"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2025/09/Ryohei_Kurosawa-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2026/07/Koyuru_Tanoue-Avatar-500x345-1.png"
        ],
        "names": [
         "Ryohei Kurosawa",
@@ -180,6 +196,10 @@
         "Japan",
         "Japan"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2025/10/Kazuteru_Yamazaki-Avatar-500x345-1.png",
+        ""
+       ],
        "names": [
         "Kazuteru Yamazaki",
         "Shigeki Fujii"
@@ -196,6 +216,10 @@
         "Japan",
         "Laos"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/11/Jurai_Ishii-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2023/11/Petnamkhong_Mongkolpet-Avatar-500x345-1.png"
+       ],
        "names": [
         "Jurai Ishii",
         "Petnamkhong Sor Maneekhot"
@@ -211,6 +235,10 @@
        "countries": [
         "Japan",
         "Thailand"
+       ],
+       "faces": [
+        "",
+        "https://cdn.onefc.com/wp-content/uploads/2025/08/Klarob-avatar-500x345-1.png"
        ],
        "names": [
         "Makoto Komori",
@@ -232,7 +260,7 @@
    "ms": 1800086400000
   },
   "https://www.onefc.com/events/onefightnight51/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -240,6 +268,10 @@
        "countries": [
         "Canada",
         "Brazil"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2023/11/Ben-Tynan-Avatar-500x345-1.png",
+        ""
        ],
        "names": [
         "Ben Tynan",
@@ -257,6 +289,10 @@
         "United States",
         ""
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/01/Helena_Crevar-avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2026/12/Kendall_Reusing-Avatar-500x345-1.png"
+       ],
        "names": [
         "Helena Crevar",
         "Kendall Reusing"
@@ -272,6 +308,10 @@
        "countries": [
         "England",
         "Azerbaijan"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/05/Charlie_Guest-avatar-500x345-2.png",
+        "https://cdn.onefc.com/wp-content/uploads/2026/10/Gasham_Mammadov-Avatar-500x345-1.png"
        ],
        "names": [
         "Charlie Guest",
@@ -289,6 +329,10 @@
         "United States",
         "China"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/01/Chase_Mann-avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2021/07/Zhang_Lipeng-avatar-500x345-1.png"
+       ],
        "names": [
         "Chase Mann",
         "Zhang Lipeng"
@@ -304,6 +348,10 @@
        "countries": [
         "China",
         "Japan"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2023/10/Zhang_Peimian-avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2025/10/Shoma_Okumura-Avatar-500x345-1.png"
        ],
        "names": [
         "Zhang Peimian",
@@ -321,6 +369,10 @@
         "China",
         "Iran"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/07/Zhou_Jiaqiang-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2025/05/Abolfazl_Alipourandi-avatar-500x345-1.png"
+       ],
        "names": [
         "Zhou Jiaqiang",
         "Abolfazl Alipourandi"
@@ -336,6 +388,10 @@
        "countries": [
         "United States",
         "Armenia"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2024/12/Gilbert_Nakatani-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2026/03/Karen_Ghazaryan-avatar-500x345-1.png"
        ],
        "names": [
         "Gilbert Nakatani",
@@ -357,7 +413,7 @@
    "ms": 1801274400000
   },
   "https://www.onefc.com/events/the-inner-circle-44/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -365,6 +421,10 @@
        "countries": [
         "Thailand",
         "Russia"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2023/03/Yod-IQ-Avatar-500x345-3.png",
+        "https://cdn.onefc.com/wp-content/uploads/2023/11/Abdollah_Dayakaev-avatar-500x345-1.png"
        ],
        "names": [
         "Yod-IQ or Pimolsri",
@@ -381,6 +441,10 @@
        "countries": [
         "Malaysia",
         "Thailand"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2023/03/Johan_Ghazali-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2023/06/Jaosuayai-500x345-1.png"
        ],
        "names": [
         "Johan Ghazali",
@@ -402,7 +466,7 @@
    "ms": 1800617400000
   },
   "https://www.onefc.com/events/the-inner-circle-45/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -410,6 +474,10 @@
        "countries": [
         "Azerbaijan",
         "Philippines"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2025/06/Elbek_Alyshov-Avatar-500x345-2.png",
+        "https://cdn.onefc.com/wp-content/uploads/2023/08/Carlo_Bumina-ang-Avatar-500x345-1.png"
        ],
        "names": [
         "Elbek Alyshov",
@@ -427,6 +495,10 @@
         "China",
         "Brazil"
        ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2024/12/Liu_Mengyang-Avatar-500x345-1.png",
+        ""
+       ],
        "names": [
         "Liu Mengyang",
         "Andre Martins"
@@ -442,6 +514,10 @@
        "countries": [
         "China",
         "Russia"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2026/09/Yi_Yuxuan-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2024/02/Vladimir-Kuzmin-Avatar-500x345-1.png"
        ],
        "names": [
         "Yi Yuxuan",
@@ -463,7 +539,7 @@
    "ms": 1801222200000
   },
   "https://www.onefc.com/events/the-inner-circle-46/": {
-   "checked": 1798682297985,
+   "checked": 1798684327150,
    "events": [
     {
      "bouts": [
@@ -471,6 +547,10 @@
        "countries": [
         "Russia",
         "Pakistan"
+       ],
+       "faces": [
+        "https://cdn.onefc.com/wp-content/uploads/2024/07/Asadula_Imangazaliev-Avatar-500x345-1.png",
+        "https://cdn.onefc.com/wp-content/uploads/2024/12/Ubaid_Hussain-avatar-500x345-1.png"
        ],
        "names": [
         "Asadula Imangazaliev",
