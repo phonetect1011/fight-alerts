@@ -10,6 +10,8 @@ Only fills records that are missing; a record from Wikipedia is never replaced.
 Never fails the workflow: any problem is printed and the data is left as it was.
 A short report goes to data/debug/espn_records.txt so you can see what matched.
 
+Then adds photos and stats once a week per fighter (scraper/profiles.py).
+
 Usage: python scraper/records.py data/events.json
 """
 import datetime as dt
@@ -120,6 +122,12 @@ def main():
                 else:
                     missing += 1
                     lines.append(f"  - {f['name']}: not found on ESPN  ({ev['title']})")
+
+    try:
+        import profiles
+        profiles.update(data, os.path.dirname(report_path))
+    except Exception as e:  # extras only
+        print(f"[WARN] Fighter profiles skipped: {e}")
 
     with open(path, "w") as f:
         json.dump(data, f, indent=1, ensure_ascii=False)

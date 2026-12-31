@@ -895,8 +895,12 @@ fun WinBar(a: Int, b: Int) {
 @Composable
 fun FighterPhoto(f: Fighter, size: Dp) {
     val c = LocalPalette.current
+    // official photos are cut out, so the flag behind has to go once one is showing
+    var loaded by remember(f.photo) { mutableStateOf(false) }
     Box(Modifier.size(size).clip(CircleShape).background(c.track), contentAlignment = Alignment.Center) {
-        if (f.flag.isNotBlank()) {
+        if (loaded) {
+            // the photo covers it
+        } else if (f.flag.isNotBlank()) {
             // the flag emoji, enlarged until it fills the circle
             Text(
                 f.flag, fontSize = (size.value * 1.45f / LocalDensity.current.fontScale).sp,
@@ -910,7 +914,7 @@ fun FighterPhoto(f: Fighter, size: Dp) {
         if (f.photo.isNotBlank()) {
             AsyncImage(
                 model = f.photo, contentDescription = f.name, contentScale = ContentScale.Crop,
-                alignment = Alignment.TopCenter, modifier = Modifier.size(size).clip(CircleShape),
+                alignment = Alignment.TopCenter, modifier = Modifier.size(size).clip(CircleShape), onSuccess = { loaded = true },
             )
         }
     }

@@ -118,7 +118,18 @@ data class Fighter(
     val url: String = "",
     val stats: List<Pair<String, String>> = emptyList(),
     val photoCredit: String = "",
+    /** Wins by knockout, submission and decision; null when unknown. */
+    val wins: Triple<Int, Int, Int>? = null,
+    /** Striking and grappling averages. */
+    val numbers: List<Pair<String, String>> = emptyList(),
+    /** Last fights, newest first. */
+    val recent: List<PastFight> = emptyList(),
+    /** When the stats were last looked up (weekly). */
+    val statsMs: Long = 0,
 )
+
+/** One earlier fight. result is "W", "L", "D" or "NC"; date is 2025-04-12 or blank. */
+data class PastFight(val result: String, val opponent: String, val how: String, val event: String, val date: String)
 
 /** Favourite/underdog for a bout. fav is "a", "b" or "" (unknown). */
 data class Prediction(
@@ -217,9 +228,9 @@ data class FightData(
 
 fun parseFighter(o: JSONObject?, fallbackName: String): Fighter {
     if (o == null) return Fighter(fallbackName)
-    val stats = mutableListOf<Pair<String, String>>()
-    val s = o.optJSONObject("stats")
-    if (s != null) for (k in s.keys()) stats += k to s.optString(k)
+    fun pairs(key: String): List<Pair<String, String>> =
+        o.optJSONObject(key)?.let { s -> s.keys().asSequence().map { it to s.optString(it) }.toList() }.orEmpty()
+    val past = o.optJSONArray("recent")
     return Fighter(
         name = o.optString("name").ifBlank { fallbackName },
         country = o.optString("country"),
@@ -229,8 +240,14 @@ fun parseFighter(o: JSONObject?, fallbackName: String): Fighter {
         nickname = o.optString("nickname"),
         photo = o.optString("photo"),
         url = o.optString("url"),
-        stats = stats,
+        stats = pairs("stats"),
         photoCredit = o.optString("photoCredit"),
+        wins = o.optJSONObject("wins")?.let { Triple(it.optInt("ko"), it.optInt("sub"), it.optInt("dec")) },
+        numbers = pairs("numbers"),
+        recent = (0 until (past?.length() ?: 0)).mapNotNull { past?.optJSONObject(it) }.map {
+            PastFight(it.optString("r"), it.optString("opp"), it.optString("how"), it.optString("event"), it.optString("date"))
+        },
+        statsMs = o.optLong("statsMs"),
     )
 }
 
@@ -912,161 +929,150 @@ fun FighterSheet(
     onDismiss: () -> Unit,
 ) {
     val c = LocalPalette.current
-    val ctx = LocalContext.current
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         containerColor = c.sheet,
         contentColor = c.text,
+    ) { FighterProfile(f, opponent, bout, event, isFollowed, onFollow) }
+}
+
+@Composable
+fun FighterProfile(f: Fighter, opponent: Fighter, bout: Bout, event: FightEvent, isFollowed: Boolean, onFollow: () -> Unit) {
+    val c = LocalPalette.current
+    val ctx = LocalContext.current
+    Column(
+        Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
+            .padding(start = 24.dp, end = 24.dp, bottom = 32.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
+        FighterPhoto(f, 148.dp)
+        if (f.photo.isNotBlank() && f.photoCredit.isNotBlank()) {
+            Text(
+                f.photoCredit, color = c.text3, fontSize = 10.sp, textAlign = TextAlign.Center,
+                maxLines = 2, overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(top = 4.dp),
+            )
+        }
+        Spacer(Modifier.height(14.dp))
+        Text(
+            withFlag(f), color = c.text, fontSize = 32.sp, fontFamily = Condensed, fontWeight = FontWeight.ExtraBold,
+            textAlign = TextAlign.Center,
+        )
+        if (f.nickname.isNotBlank()) {
+            Text("“${f.nickname}”", color = c.text2, fontStyle = FontStyle.Italic, fontSize = 15.sp)
+        }
+        Spacer(Modifier.height(8.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Pill(event.promotion, promoColor(event.promotion), filled = true)
+            if (f.rank.isNotBlank()) Pill(if (f.rank == "C") "🏆 CHAMPION" else "RANKED ${f.rank}", c.gold)
+            if (f.country.isNotBlank()) Pill(f.country.uppercase(), c.text2)
+        }
+
+        if (f.record.isNotBlank()) {
+            Spacer(Modifier.height(18.dp))
+            RecordBoxes(f.record)
+        }
+
+        Spacer(Modifier.height(18.dp))
+        Button(
+            onClick = onFollow,
+            modifier = Modifier.fillMaxWidth().height(52.dp),
+            shape = RoundedCornerShape(16.dp),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = if (isFollowed) c.card else RED,
+                contentColor = if (isFollowed) c.gold else Color.White,
+            ),
+            border = if (isFollowed) BorderStroke(1.dp, c.gold) else null,
+        ) {
+            Text(
+                if (isFollowed) "★  Following" else "☆  Follow ${f.name.substringBefore(" ")}",
+                fontSize = 16.sp, fontWeight = FontWeight.Bold,
+            )
+        }
+        Spacer(Modifier.height(14.dp))
         Column(
-            Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
-                .padding(start = 24.dp, end = 24.dp, bottom = 32.dp),
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
+                .background(c.card).border(1.dp, c.cardBorder, RoundedCornerShape(14.dp))
+                .padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            FighterPhoto(f, 120.dp)
-            if (f.photo.isNotBlank() && f.photoCredit.isNotBlank()) {
-                Text(
-                    f.photoCredit, color = c.text3, fontSize = 10.sp, textAlign = TextAlign.Center,
-                    maxLines = 2, overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.padding(top = 4.dp),
-                )
-            }
-            Spacer(Modifier.height(14.dp))
-            Text(
-                withFlag(f), color = c.text, fontSize = 32.sp, fontFamily = Condensed, fontWeight = FontWeight.ExtraBold,
-                textAlign = TextAlign.Center,
-            )
-            if (f.nickname.isNotBlank()) {
-                Text("“${f.nickname}”", color = c.text2, fontStyle = FontStyle.Italic, fontSize = 15.sp)
-            }
-            Spacer(Modifier.height(8.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Pill(event.promotion, promoColor(event.promotion), filled = true)
-                if (f.rank.isNotBlank()) Pill(if (f.rank == "C") "🏆 CHAMPION" else "RANKED ${f.rank}", c.gold)
-                if (f.country.isNotBlank()) Pill(f.country.uppercase(), c.text2)
-            }
-
-            if (f.record.isNotBlank()) {
-                Spacer(Modifier.height(18.dp))
-                RecordBoxes(f.record)
-            }
-
-            if (f.stats.isNotEmpty()) {
-                Spacer(Modifier.height(14.dp))
-                Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                        .background(c.card).border(1.dp, c.cardBorder, RoundedCornerShape(14.dp))
-                        .padding(horizontal = 16.dp, vertical = 6.dp),
-                ) {
-                    f.stats.forEachIndexed { i, (label, value) ->
-                        if (i > 0) HorizontalDivider(color = c.divider)
-                        Row(Modifier.fillMaxWidth().padding(vertical = 10.dp)) {
-                            Text(label, color = c.text3, fontSize = 14.sp, modifier = Modifier.weight(1f))
-                            Text(value, color = c.text, fontSize = 14.sp, fontWeight = FontWeight.Medium)
-                        }
-                    }
+            Text(if (bout.result != null) "THE FIGHT" else "NEXT FIGHT", color = RED, fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
+            Spacer(Modifier.height(10.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                FighterPhoto(opponent, 40.dp)
+                Spacer(Modifier.width(10.dp))
+                Column {
+                    Text("vs ${withFlag(opponent)}", color = c.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                    if (opponent.record.isNotBlank()) Text(opponent.record, color = c.text3, fontSize = 13.sp)
                 }
             }
+            Spacer(Modifier.height(8.dp))
+            Text(
+                listOfNotNull(
+                    bout.weight.ifBlank { null },
+                    if (bout.title) "Title fight" else null,
+                    bout.section.ifBlank { null },
+                ).joinToString("  ·  "),
+                color = c.text3, fontSize = 12.sp, textAlign = TextAlign.Center,
+            )
+            Text(event.title, color = c.text2, fontSize = 13.sp, textAlign = TextAlign.Center)
+            val st = event.sectionTime(bout.section) ?: (event.start to event.timeEstimated)
+            Text(fmt(st.first) + if (st.second) " (approx.)" else "", color = c.text3, fontSize = 13.sp)
+        }
 
+        val isA = f.name == bout.a.name
+        val myOdds = bout.odds(isA)
+        val p = bout.pred
+        if (p != null && myOdds != null) {
             Spacer(Modifier.height(14.dp))
+            val (isFav, pct) = myOdds
+            val color = if (isFav) c.green else DOG_ORANGE
             Column(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                    .background(c.card).border(1.dp, c.cardBorder, RoundedCornerShape(14.dp))
+                    .background(color.copy(alpha = 0.10f)).border(1.dp, color.copy(alpha = 0.5f), RoundedCornerShape(14.dp))
                     .padding(16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Text(if (bout.result != null) "THE FIGHT" else "NEXT FIGHT", color = RED, fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
-                Spacer(Modifier.height(10.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    FighterPhoto(opponent, 40.dp)
-                    Spacer(Modifier.width(10.dp))
-                    Column {
-                        Text("vs ${withFlag(opponent)}", color = c.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                        if (opponent.record.isNotBlank()) Text(opponent.record, color = c.text3, fontSize = 13.sp)
+                Text(
+                    if (isFav) "FAVOURITE" else "UNDERDOG", color = color, fontSize = 13.sp,
+                    fontWeight = FontWeight.Black, letterSpacing = 1.5.sp,
+                )
+                if (pct >= 0) {
+                    Text("$pct% to win", color = c.text, fontSize = 24.sp, fontWeight = FontWeight.Black)
+                    Spacer(Modifier.height(8.dp))
+                    // win-chance bar: this fighter vs opponent
+                    Row(Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(4.dp))) {
+                        Box(Modifier.weight(pct.coerceIn(1, 99).toFloat()).fillMaxHeight().background(color))
+                        Box(Modifier.weight((100 - pct).coerceIn(1, 99).toFloat()).fillMaxHeight().background(c.cardBorder))
                     }
                 }
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    listOfNotNull(
-                        bout.weight.ifBlank { null },
-                        if (bout.title) "Title fight" else null,
-                        bout.section.ifBlank { null },
-                    ).joinToString("  ·  "),
-                    color = c.text3, fontSize = 12.sp, textAlign = TextAlign.Center,
-                )
-                Text(event.title, color = c.text2, fontSize = 13.sp, textAlign = TextAlign.Center)
-                val st = event.sectionTime(bout.section) ?: (event.start to event.timeEstimated)
-                Text(fmt(st.first) + if (st.second) " (approx.)" else "", color = c.text3, fontSize = 13.sp)
-            }
-
-            val isA = f.name == bout.a.name
-            val myOdds = bout.odds(isA)
-            val p = bout.pred
-            if (p != null && myOdds != null) {
-                Spacer(Modifier.height(14.dp))
-                val (isFav, pct) = myOdds
-                val color = if (isFav) c.green else DOG_ORANGE
-                Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                        .background(color.copy(alpha = 0.10f)).border(1.dp, color.copy(alpha = 0.5f), RoundedCornerShape(14.dp))
-                        .padding(16.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                ) {
+                val myOdd = if (isA) p.oddsA else p.oddsB
+                val oppOdd = if (isA) p.oddsB else p.oddsA
+                if (myOdd > 0 && oppOdd > 0) {
+                    Spacer(Modifier.height(8.dp))
                     Text(
-                        if (isFav) "FAVOURITE" else "UNDERDOG", color = color, fontSize = 13.sp,
-                        fontWeight = FontWeight.Black, letterSpacing = 1.5.sp,
+                        "Odds ${"%.2f".format(myOdd)} vs ${"%.2f".format(oppOdd)} · ${p.source.ifBlank { "Bookmaker odds" }}",
+                        color = c.text3, fontSize = 12.sp,
                     )
-                    if (pct >= 0) {
-                        Text("$pct% to win", color = c.text, fontSize = 24.sp, fontWeight = FontWeight.Black)
-                        Spacer(Modifier.height(8.dp))
-                        // win-chance bar: this fighter vs opponent
-                        Row(Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(4.dp))) {
-                            Box(Modifier.weight(pct.coerceIn(1, 99).toFloat()).fillMaxHeight().background(color))
-                            Box(Modifier.weight((100 - pct).coerceIn(1, 99).toFloat()).fillMaxHeight().background(c.cardBorder))
-                        }
-                    }
-                    val myOdd = if (isA) p.oddsA else p.oddsB
-                    val oppOdd = if (isA) p.oddsB else p.oddsA
-                    if (myOdd > 0 && oppOdd > 0) {
-                        Spacer(Modifier.height(8.dp))
-                        Text(
-                            "Odds ${"%.2f".format(myOdd)} vs ${"%.2f".format(oppOdd)} · ${p.source.ifBlank { "Bookmaker odds" }}",
-                            color = c.text3, fontSize = 12.sp,
-                        )
-                    }
-                    if (p.tier.isNotBlank()) Text(p.tier, color = c.text2, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                    if (p.why.isNotBlank()) {
-                        Spacer(Modifier.height(6.dp))
-                        Text(p.why, color = c.text2, fontSize = 13.sp, textAlign = TextAlign.Center)
-                    }
-                    if (p.crowd.isNotBlank()) {
-                        Spacer(Modifier.height(4.dp))
-                        Text(p.crowd, color = c.text3, fontSize = 12.sp, textAlign = TextAlign.Center)
-                    }
+                }
+                if (p.tier.isNotBlank()) Text(p.tier, color = c.text2, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                if (p.why.isNotBlank()) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(p.why, color = c.text2, fontSize = 13.sp, textAlign = TextAlign.Center)
+                }
+                if (p.crowd.isNotBlank()) {
+                    Spacer(Modifier.height(4.dp))
+                    Text(p.crowd, color = c.text3, fontSize = 12.sp, textAlign = TextAlign.Center)
                 }
             }
+        }
 
-            Spacer(Modifier.height(18.dp))
-            Button(
-                onClick = onFollow,
-                modifier = Modifier.fillMaxWidth().height(52.dp),
-                shape = RoundedCornerShape(16.dp),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = if (isFollowed) c.card else RED,
-                    contentColor = if (isFollowed) c.gold else Color.White,
-                ),
-                border = if (isFollowed) BorderStroke(1.dp, c.gold) else null,
-            ) {
-                Text(
-                    if (isFollowed) "★  Following" else "☆  Follow ${f.name.substringBefore(" ")}",
-                    fontSize = 16.sp, fontWeight = FontWeight.Bold,
-                )
-            }
-            if (f.url.isNotBlank()) {
-                TextButton(onClick = { openUrl(ctx, f.url) }) {
-                    Text("More about ${f.name.substringBefore(" ")} on ${siteName(f.url)}", color = c.text2)
-                }
+        ProfileStats(f)
+
+        if (f.url.isNotBlank()) {
+            TextButton(onClick = { openUrl(ctx, f.url) }) {
+                Text("More about ${f.name.substringBefore(" ")} on ${siteName(f.url)}", color = c.text2)
             }
         }
     }

@@ -10,6 +10,7 @@ import android.view.View.MeasureSpec
 import android.widget.FrameLayout
 import android.widget.TextView
 import androidx.activity.ComponentActivity
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -331,6 +332,42 @@ class AppTest {
         rule.onAllNodesWithText("Roberto Soldić", substring = true)[0].performClick()
         settle(1500)
         rule.onNodeWithText("Following", substring = true).assertExists()
+    }
+
+    private fun profile(theme: String, name: String, promo: String, who: String) {
+        loadPhotos()
+        val e = real.events.first { x -> x.promotion == promo && x.bouts.any { it.a.name == who || it.b.name == who } }
+        val b = e.bouts.first { it.a.name == who || it.b.name == who }
+        rule.setContent {
+            FightTheme(rule.activity, theme) {
+                androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().background(LocalPalette.current.sheet)) {
+                    val (f, o) = if (b.a.name == who) b.a to b.b else b.b to b.a
+                    FighterProfile(f, o, b, e, false) {}
+                }
+            }
+        }
+        settle(4000)
+        save(name, screen())
+    }
+
+    @Test @Config(sdk = [34], qualifiers = "w400dp-h1750dp-xhdpi")
+    fun profileUfc() = profile("night", "prof-1-ufc", "UFC", "Yair Rodríguez")
+    @Test @Config(sdk = [34], qualifiers = "w400dp-h1750dp-xhdpi")
+    fun profileUfcDay() = profile("day", "prof-2-ufc-day", "UFC", "Roberto Soldić")
+    @Test @Config(sdk = [34], qualifiers = "w400dp-h1400dp-xhdpi")
+    fun profileOne() = profile("night", "prof-3-one", "ONE", "Yuya Wakamatsu")
+    @Test @Config(sdk = [34], qualifiers = "w400dp-h1000dp-xhdpi")
+    fun profileWithLittleData() = profile("night", "prof-4-bkfc", "BKFC", real.events.first { it.promotion == "BKFC" && it.bouts.isNotEmpty() }.bouts[0].a.name)
+
+    @Test fun profileParsing() {
+        val f = parseFighter(org.json.JSONObject("""{"name":"X","stats":{"Age":"34"},"wins":{"ko":9,"sub":5,"dec":7},"numbers":{"Strikes that land":"52%"},
+            "recent":[{"r":"W","opp":"P","how":"KO, round 1","event":"UFC 314","date":"2025-04-12"}],"statsMs":5}"""), "")
+        assertEquals(Triple(9, 5, 7), f.wins)
+        assertEquals("UFC 314, Apr 2025", pastFightLine(f.recent[0]))
+        assertEquals("ONE 173", pastFightLine(PastFight("L", "P", "", "ONE 173", "")))
+        assertEquals(listOf("Strikes that land" to "52%"), f.numbers)
+        val old = parseFighter(org.json.JSONObject("""{"name":"X"}"""), "")
+        assertTrue(old.wins == null && old.recent.isEmpty() && old.numbers.isEmpty())
     }
 
     @Test fun words() {

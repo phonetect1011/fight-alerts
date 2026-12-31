@@ -77,10 +77,12 @@ def parse_bout(html):
         return None
     names = [n.replace(" Or ", " or ") for n in names]
     pages = re.findall(r'<a class="face face[12]" href="([^"]*)"', html)
+    faces = ["" if "generic_" in u else u for u in re.findall(r'(?s)<a class="face face[12]".*?<img[^>]*?src="([^"]*)"', html)]
     country = re.search(r"(?s)<td>([^<]*)</td>\s*<th>\s*Country\s*</th>\s*<td>([^<]*)</td>", html)
     label = text((re.search(r'(?s)<div class="title">(.*?)</div>', html) or ["", ""])[1])
     bout = {"names": names, "countries": [first_country(c) for c in country.groups()] if country else ["", ""],
             "pages": pages if len(pages) == 2 else ["", ""],
+            "faces": faces if len(faces) == 2 else ["", ""],
             "weight": re.sub(r"\s*World Championship$", "", label), "title": label.endswith("World Championship")}
     stickers = re.findall(r'(?s)<div class="sticker\s*([^"]*)"[^>]*>(.*?)</div>', html)[:2]
     wins = ["is-win" in cls for cls, _ in stickers]
