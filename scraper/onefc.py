@@ -156,7 +156,8 @@ def load(cache_path, now=None, fetch=get):
     for url, ms in past + upcoming:
         c = pages.get(url)
         live = ms - HOUR < now < ms + 12 * HOUR
-        if not c or c["ms"] != ms or live or now - c["checked"] > PAGE_HOURS * HOUR:
+        old = c and any("faces" not in b for e in c["events"] for b in e["bouts"])   # saved before photos were read
+        if not c or old or c["ms"] != ms or live or now - c["checked"] > PAGE_HOURS * HOUR:
             try:
                 c = {"checked": now, "ms": ms, "events": parse_event(fetch(url), url, ms)}
                 pages[url] = c
