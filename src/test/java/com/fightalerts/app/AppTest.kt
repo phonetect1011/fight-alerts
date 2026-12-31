@@ -1,0 +1,202 @@
+package com.fightalerts.app
+
+import android.app.AlarmManager
+import android.app.NotificationManager
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.view.View
+import android.view.View.MeasureSpec
+import android.widget.FrameLayout
+import android.widget.TextView
+import androidx.activity.ComponentActivity
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.test.click
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextReplacement
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipe
+import androidx.compose.ui.unit.dp
+import androidx.test.core.app.ApplicationProvider
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+import java.io.File
+import java.time.Instant
+import java.util.TimeZone
+
+@RunWith(RobolectricTestRunner::class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = [34], qualifiers = "w400dp-h860dp-xxhdpi")
+class AppTest {
+    @get:Rule val rule = createAndroidComposeRule<ComponentActivity>()
+    private val ctx: Context get() = ApplicationProvider.getApplicationContext()
+    private val hour = 3_600_000L
+
+    @Before fun sydney() = TimeZone.setDefault(TimeZone.getTimeZone("Australia/Sydney"))
+
+    private fun ms(s: String) = Instant.parse(s).toEpochMilli()
+
+    private fun event(id: String, promo: String, title: String, start: Long, prelims: Long? = null, est: Boolean = false) =
+        FightEvent(id, promo, title, "", start, prelims, null, emptyList(), timeEstimated = est)
+
+    private val brady = event("a", "UFC", "UFC Fight Night: Brady vs. Bonfim", ms("2027-01-24T01:00:00Z"), ms("2027-01-23T22:00:00Z"))
+    private val bkfc = event("b", "BKFC", "BKFC 98 at Sea: Stewart vs. Duran", ms("2027-01-24T02:00:00Z"))
+
+    private fun save(name: String, b: Bitmap) {
+        val dir = File("build/screenshots").apply { mkdirs() }
+        File(dir, "$name.png").outputStream().use { b.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun screen(): Bitmap {
+        rule.waitForIdle()
+        val v = rule.activity.window.decorView
+        return Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888).also { v.draw(Canvas(it)) }
+    }
+
+    private fun widget(name: String, fights: List<FightEvent>, color: Int, w: Int, h: Int, now: Long): View {
+        val d = ctx.resources.displayMetrics.density
+        val root = FrameLayout(ctx)
+        val v = FightWidget.views(ctx, fights, true, color, h, now).apply(ctx, root)
+        root.addView(v)
+        root.measure(MeasureSpec.makeMeasureSpec((w * d).toInt(), MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec((h * d).toInt(), MeasureSpec.EXACTLY))
+        root.layout(0, 0, root.measuredWidth, root.measuredHeight)
+        val b = Bitmap.createBitmap(root.width, root.height, Bitmap.Config.ARGB_8888)
+        Canvas(b).apply { drawColor(0xFF5A6B8C.toInt()); root.draw(this) }
+        save(name, b)
+        return v
+    }
+
+    @Test fun widgetPictures() {
+        val now = brady.firstStart - 53 * hour
+        val all = listOf(brady, bkfc)
+        val v = widget("widget-1-dark", all, 0xFF0C0C0C.toInt(), 360, 130, now)
+        assertEquals("2d 5h", v.findViewById<TextView>(R.id.widget_countdown).text.toString())
+        assertEquals("Brady vs. Bonfim", v.findViewById<TextView>(R.id.widget_title).text.toString())
+        assertTrue(v.findViewById<TextView>(R.id.widget_times).text.toString().replace('\u202f', ' ').lowercase().contains("main card  ·  sun 24 jan · 12:00 pm"))
+        widget("widget-2-blue", all, 0xFF1E88E5.toInt(), 360, 170, now)
+        widget("widget-3-white", all, 0xFFFFFFFF.toInt(), 360, 130, now)
+        widget("widget-4-seethrough", all, 0x660C0C0C, 360, 130, now)
+        val t = widget("widget-5-today", all, 0xFF7F1D1D.toInt(), 360, 130, brady.firstStart - 5 * hour)
+        assertEquals(View.VISIBLE, t.findViewById<View>(R.id.widget_clock).visibility)
+        widget("widget-6-live", all, 0xFF0C0C0C.toInt(), 360, 130, brady.start + 60_000)
+        widget("widget-7-small", all, 0xFF0C0C0C.toInt(), 180, 80, now)
+        widget("widget-8-none", emptyList(), 0xFF0C0C0C.toInt(), 360, 130, now)
+    }
+
+    @Test fun widgetPicksTheRightFight() {
+        val over = brady.copy(id = "z", finished = true)
+        val data = FightData(0, listOf(bkfc, over, brady), emptyMap(), emptyList())
+        val all = PROMOTIONS.toSet()
+        assertEquals("a", FightWidget.upcoming(data, all, brady.firstStart - hour).first().id)
+        assertEquals("b", FightWidget.upcoming(data, all - "UFC", brady.firstStart - hour).first().id)
+        assertEquals("a", FightWidget.upcoming(data, all, brady.start + hour).first().id)   // on now
+        assertTrue(FightWidget.upcoming(data, all, brady.start + 10 * hour).isEmpty())
+    }
+
+    @Test fun hexCodes() {
+        assertEquals(0xFF1E88E5.toInt(), parseHex("#1E88E5"))
+        assertEquals(0xFF1E88E5.toInt(), parseHex(" 1e88e5"))
+        assertEquals(0xFF1188EE.toInt(), parseHex("#18E"))
+        assertEquals(0x801E88E5.toInt(), parseHex("#1E88E5", 128))
+        assertEquals(0x331E88E5, parseHex("331E88E5"))
+        assertNull(parseHex("#12"))
+        assertNull(parseHex("hello!"))
+        assertEquals("#1E88E5", hexOf(0x331E88E5))
+    }
+
+    @Test fun dayBeforeReminderIsSixPmTheDayBefore() {
+        // prelims Sun 24 Jan 9 am in Sydney -> Sat 23 Jan 6 pm
+        assertEquals(ms("2027-01-23T07:00:00Z"), Alarms.dayBeforeAt(brady, 18))
+        // a 3 am card counts as that morning, so the reminder is the evening before it
+        val early = event("c", "PFL", "x", ms("2027-02-13T16:00:00Z"))
+        assertEquals(ms("2027-02-13T07:00:00Z"), Alarms.dayBeforeAt(early, 18))
+        assertNull(Alarms.dayBeforeAt(brady, -1))
+    }
+
+    @Test fun alarmsAreSet() {
+        val soon = event("s", "UFC", "UFC 1", System.currentTimeMillis() + 72 * hour)
+        val am = shadowOf(ctx.getSystemService(AlarmManager::class.java))
+        val data = FightData(0, listOf(soon), emptyMap(), emptyList())
+        Alarms.scheduleAll(ctx, data)
+        assertEquals(setOf(soon.start - 15 * 60_000, Alarms.dayBeforeAt(soon, 18)), am.scheduledAlarms.map { it.triggerAtTime }.toSet())
+        Prefs(ctx).dayBeforeHour = -1
+        Alarms.scheduleAll(ctx, data)
+        assertEquals(listOf(soon.start - 15 * 60_000), am.scheduledAlarms.map { it.triggerAtTime })
+    }
+
+    @Test fun timeChanges() {
+        fun data(vararg e: FightEvent) = FightData(0, e.toList(), emptyMap(), emptyList())
+        val now = brady.firstStart - 24 * hour
+        val moved = brady.copy(start = brady.start + hour, prelims = brady.prelims!! + 5 * 60_000)
+        val ch = TimeChanges.find(data(brady), data(moved), now).single()
+        assertEquals(1, ch.lines.size)   // the 5 minute move isn't worth a message
+        assertEquals("main card: now sun 24 jan · 1:00 pm, was 12:00 pm", ch.lines[0].replace('\u202f', ' ').lowercase())
+        assertTrue(TimeChanges.find(data(brady), data(brady), now).isEmpty())
+        assertTrue(TimeChanges.find(null, data(brady), now).isEmpty())
+        assertTrue(TimeChanges.find(data(brady), data(moved), now - 20 * 24 * hour).isEmpty())   // weeks away
+        assertTrue(TimeChanges.find(data(brady), data(moved), brady.start).isEmpty())            // already on
+        val soon = event("s", "UFC", "UFC 1: A vs. B", System.currentTimeMillis() + 30 * hour)
+        shadowOf(ApplicationProvider.getApplicationContext<android.app.Application>()).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
+        TimeChanges.alert(ctx, data(soon), data(soon.copy(start = soon.start - hour)))
+        val n = shadowOf(ctx.getSystemService(NotificationManager::class.java)).allNotifications.single()
+        assertEquals("UFC: start time changed", n.extras.getString("android.title"))
+    }
+
+    @Test fun colourPicker() {
+        val prefs = Prefs(ctx)
+        rule.setContent {
+            FightTheme(rule.activity, "night") {
+                Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp)) { SettingsCard { WidgetSettings(prefs) } }
+            }
+        }
+        rule.onNodeWithTag("hex").performScrollTo().performTextReplacement("#1E88E5")
+        rule.waitForIdle()
+        assertEquals("#1E88E5", hexOf(prefs.widgetColor))
+        save("settings-1-picker", screen())
+        rule.onNodeWithTag("alpha").performScrollTo().performTouchInput { click(Offset(width / 2f, height / 2f)) }
+        rule.waitForIdle()
+        assertTrue(android.graphics.Color.alpha(prefs.widgetColor) in 120..135)
+        assertEquals("#1E88E5", hexOf(prefs.widgetColor))
+        rule.onNodeWithTag("square").performScrollTo().performTouchInput { swipe(Offset(5f, 5f), Offset(width - 1f, 1f), 200) }
+        rule.onNodeWithTag("hue").performScrollTo().performTouchInput { click(Offset(width / 3f, height / 2f)) }
+        rule.waitForIdle()
+        val hsv = FloatArray(3).also { android.graphics.Color.colorToHSV(prefs.widgetColor, it) }
+        assertTrue("hue ${hsv[0]} sat ${hsv[1]} v ${hsv[2]}", hsv[0] in 115f..125f && hsv[1] > 0.95f && hsv[2] > 0.95f)
+        rule.onNodeWithTag("hex").performScrollTo().performTextReplacement("#12")
+        rule.onNodeWithText("Six letters or numbers, like #1E88E5").assertExists()
+        save("settings-2-badhex", screen())
+    }
+
+    @Test fun alertSettings() {
+        rule.setContent {
+            FightTheme(rule.activity, "night") {
+                SettingsScreen(Prefs(ctx), "night", {}, parseData(File("data/events.json").readText()), System.currentTimeMillis(), 0, {}, {})
+            }
+        }
+        save("settings-3-alerts", screen())
+    }
+
+    @Test fun realDataOnTheWidget() {
+        val data = parseData(File("data/events.json").readText())
+        val fights = FightWidget.upcoming(data, PROMOTIONS.toSet(), System.currentTimeMillis())
+        assertTrue(fights.isNotEmpty())
+        widget("widget-9-real", fights, 0xFF1E293B.toInt(), 360, 170, System.currentTimeMillis())
+    }
+}

@@ -123,6 +123,7 @@ import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
 import java.time.Instant
+import java.time.LocalTime
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.concurrent.TimeUnit
@@ -373,6 +374,20 @@ class Prefs(ctx: Context) {
         get() = sp.getBoolean("onlyFollowed", false)
         set(v) = sp.edit().putBoolean("onlyFollowed", v).apply()
 
+    /** Hour (0-23) of the reminder on the day before a card, or -1 for none. */
+    var dayBeforeHour: Int
+        get() = sp.getInt("dayBeforeHour", 18)
+        set(v) = sp.edit().putInt("dayBeforeHour", v).apply()
+
+    var timeChangeAlerts: Boolean
+        get() = sp.getBoolean("timeChangeAlerts", true)
+        set(v) = sp.edit().putBoolean("timeChangeAlerts", v).apply()
+
+    /** Widget background, including how see-through it is. */
+    var widgetColor: Int
+        get() = sp.getInt("widgetColor", 0xFF0C0C0C.toInt())
+        set(v) = sp.edit().putInt("widgetColor", v).apply()
+
     /** "system", "day" or "night" */
     var theme: String
         get() = sp.getString("theme", "system") ?: "system"
@@ -390,6 +405,16 @@ object Alarms {
         return ctx.getSystemService(AlarmManager::class.java).canScheduleExactAlarms()
     }
 
+    const val DAY_BEFORE = "Day before"
+
+    /** That hour on the calendar day before the first fight, in the phone's time zone; null when switched off. */
+    fun dayBeforeAt(e: FightEvent, hour: Int): Long? {
+        if (hour !in 0..23) return null
+        return Instant.ofEpochMilli(e.firstStart).atZone(ZoneId.systemDefault()).toLocalDate().minusDays(1)
+            .atTime(LocalTime.of(hour, 0)).atZone(ZoneId.systemDefault()).toInstant().toEpochMilli()
+    }
+
+    @Synchronized
     fun scheduleAll(ctx: Context, data: FightData) {
         val prefs = Prefs(ctx)
         val am = ctx.getSystemService(AlarmManager::class.java)
@@ -414,6 +439,23 @@ object Alarms {
         val exact = canExact(ctx)
         val newCodes = mutableSetOf<String>()
 
+        fun set(e: FightEvent, label: String, at: Long, title: String, body: String) {
+            val code = (e.id + label).hashCode()
+            val intent = Intent(ctx, AlarmReceiver::class.java)
+                .putExtra("id", code)
+                .putExtra("eventId", e.id)
+                .putExtra("label", label)
+                .putExtra("title", title)
+                .putExtra("body", body)
+            val pi = PendingIntent.getBroadcast(
+                ctx, code, intent,
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+            )
+            if (exact) am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
+            else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
+            newCodes += code.toString()
+        }
+
         for (e in data.events) {
             if (e.promotion !in enabled) continue
             if (e.finished) continue   // never alert for an event that's already over
@@ -429,7 +471,6 @@ object Alarms {
                 val at = startTime - lead
                 if (at <= now) continue
                 if (e.sectionStarted(label)) continue   // results are in, so it has already started
-                val code = (e.id + label).hashCode()
                 val title = if (leadMin == 0) "${e.promotion}: $label starting now"
                 else "${e.promotion}: $label starts in $leadMin min"
                 val body = buildString {
@@ -437,22 +478,73 @@ object Alarms {
                     mainBout(e)?.let { append("\n${it.a.name} vs ${it.b.name}") }
                     if (followedHere.isNotEmpty()) append("\n★ You follow: ${followedHere.joinToString()}")
                 }
-                val intent = Intent(ctx, AlarmReceiver::class.java)
-                    .putExtra("id", code)
-                    .putExtra("eventId", e.id)
-                    .putExtra("label", label)
-                    .putExtra("title", title)
-                    .putExtra("body", body)
-                val pi = PendingIntent.getBroadcast(
-                    ctx, code, intent,
-                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-                )
-                if (exact) am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
-                else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
-                newCodes += code.toString()
+                set(e, label, at, title, body)
+            }
+
+            // the day before, at the hour picked in settings
+            val dayBefore = dayBeforeAt(e, prefs.dayBeforeHour)
+            if (dayBefore != null && dayBefore > now) {
+                val body = buildString {
+                    append(e.title)
+                    e.slots().forEach { (label, time, est) ->
+                        append("\n$label: ${fmtTime(time)}" + if (est) " (approx.)" else "")
+                    }
+                    if (followedHere.isNotEmpty()) append("\n★ You follow: ${followedHere.joinToString()}")
+                }
+                set(e, DAY_BEFORE, dayBefore, "${e.promotion} is on tomorrow", body)
             }
         }
         prefs.scheduled = newCodes
+    }
+}
+
+/** Tells you when a card in the coming week moves by 10 minutes or more. */
+object TimeChanges {
+    data class Change(val event: FightEvent, val lines: List<String>)
+
+    fun find(old: FightData?, new: FightData, now: Long): List<Change> {
+        val before = old?.events.orEmpty().associateBy { it.id }
+        return new.events.mapNotNull { e ->
+            val was = before[e.id] ?: return@mapNotNull null
+            if (e.finished || e.hasResults || now >= was.firstStart) return@mapNotNull null
+            if (minOf(was.firstStart, e.firstStart) > now + 7 * 24 * 3_600_000L) return@mapNotNull null
+            val old = was.slots().associate { it.first to it.second }
+            val lines = e.slots().mapNotNull { (label, time, est) ->
+                val then = old[label] ?: return@mapNotNull null
+                if (kotlin.math.abs(time - then) < 10 * 60_000L) return@mapNotNull null
+                "$label: now ${fmt(time)}${if (est) " (approx.)" else ""}, was ${if (sameDay(time, then)) fmtTime(then) else fmt(then)}"
+            }
+            if (lines.isEmpty()) null else Change(e, lines)
+        }
+    }
+
+    private fun sameDay(a: Long, b: Long): Boolean {
+        fun day(ms: Long) = Instant.ofEpochMilli(ms).atZone(ZoneId.systemDefault()).toLocalDate()
+        return day(a) == day(b)
+    }
+
+    fun alert(ctx: Context, old: FightData?, new: FightData) {
+        val prefs = Prefs(ctx)
+        if (!prefs.timeChangeAlerts) return
+        for (ch in find(old, new, System.currentTimeMillis())) {
+            val e = ch.event
+            if (e.promotion !in prefs.promotions) continue
+            if (prefs.onlyFollowed && e.bouts.none { it.a.name in prefs.followed || it.b.name in prefs.followed }) continue
+            Notify.show(ctx, (e.id + "moved").hashCode(), "${e.promotion}: start time changed", (listOf(e.title) + ch.lines).joinToString("\n"))
+        }
+    }
+}
+
+/** Downloads the latest fights, then updates everything that depends on them. */
+object Sync {
+    @Synchronized
+    fun run(ctx: Context): FightData {
+        val old = Repo.loadCached(ctx)
+        val new = Repo.fetch(ctx)
+        Alarms.scheduleAll(ctx, new)
+        TimeChanges.alert(ctx, old, new)
+        FightWidget.updateAll(ctx)
+        return new
     }
 }
 
@@ -520,18 +612,26 @@ class AlarmReceiver : BroadcastReceiver() {
 
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, intent: Intent) {
-        if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
+        // after a restart, an app update, or a time zone / clock change
+        if (intent.action in ACTIONS) {
             Repo.loadCached(ctx)?.let { Alarms.scheduleAll(ctx, it) }
+            FightWidget.updateAll(ctx)
             RefreshWorker.enqueue(ctx)
         }
+    }
+
+    private companion object {
+        val ACTIONS = setOf(
+            Intent.ACTION_BOOT_COMPLETED, Intent.ACTION_MY_PACKAGE_REPLACED,
+            Intent.ACTION_TIMEZONE_CHANGED, Intent.ACTION_TIME_CHANGED,
+        )
     }
 }
 
 class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, params) {
     override suspend fun doWork(): Result = withContext(Dispatchers.IO) {
         try {
-            val data = Repo.fetch(applicationContext)
-            Alarms.scheduleAll(applicationContext, data)
+            Sync.run(applicationContext)
             Result.success()
         } catch (e: Exception) {
             Result.retry()
@@ -540,18 +640,18 @@ class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
 
     companion object {
         fun enqueue(ctx: Context) {
-            val req = PeriodicWorkRequestBuilder<RefreshWorker>(6, TimeUnit.HOURS)
+            val req = PeriodicWorkRequestBuilder<RefreshWorker>(1, TimeUnit.HOURS)
                 .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
                 .build()
             WorkManager.getInstance(ctx)
-                .enqueueUniquePeriodicWork("refresh", ExistingPeriodicWorkPolicy.KEEP, req)
+                .enqueueUniquePeriodicWork("refresh", ExistingPeriodicWorkPolicy.UPDATE, req)
         }
     }
 }
 
 // ================================================================ theme
 
-private val RED = Color(0xFFE53935)
+val RED = Color(0xFFE53935)
 
 data class Palette(
     val isDark: Boolean,
@@ -699,6 +799,13 @@ enum class Screen { Main, Settings }
 fun FightApp(activity: ComponentActivity, resumeTick: Int) {
     val prefs = remember { Prefs(activity) }
     var themeMode by remember { mutableStateOf(prefs.theme) }
+    FightTheme(activity, themeMode) {
+        AppScreen(prefs, themeMode, { themeMode = it; prefs.theme = it }, resumeTick)
+    }
+}
+
+@Composable
+fun FightTheme(activity: ComponentActivity, themeMode: String, content: @Composable () -> Unit) {
     val dark = when (themeMode) {
         "day" -> false
         "night" -> true
@@ -731,9 +838,7 @@ fun FightApp(activity: ComponentActivity, resumeTick: Int) {
 
     CompositionLocalProvider(LocalPalette provides p) {
         MaterialTheme(colorScheme = scheme) {
-            Surface(Modifier.fillMaxSize(), color = p.bg) {
-                AppScreen(prefs, themeMode, { themeMode = it; prefs.theme = it }, resumeTick)
-            }
+            Surface(Modifier.fillMaxSize(), color = p.bg) { content() }
         }
     }
 }
@@ -757,6 +862,7 @@ fun AppScreen(prefs: Prefs, themeMode: String, onTheme: (String) -> Unit, resume
 
     fun reschedule() {
         data?.let { Alarms.scheduleAll(ctx, it) }
+        FightWidget.updateAll(ctx)
     }
 
     fun refresh() {
@@ -764,9 +870,7 @@ fun AppScreen(prefs: Prefs, themeMode: String, onTheme: (String) -> Unit, resume
         error = null
         scope.launch {
             try {
-                val d = withContext(Dispatchers.IO) { Repo.fetch(ctx) }
-                data = d
-                Alarms.scheduleAll(ctx, d)
+                data = withContext(Dispatchers.IO) { Sync.run(ctx) }
             } catch (e: Exception) {
                 error = "Couldn't download fight data: ${e.message}"
             }
@@ -1441,6 +1545,8 @@ fun SettingsScreen(
     var mainAlert by remember { mutableStateOf(prefs.mainCardAlert) }
     var onlyFollowed by remember { mutableStateOf(prefs.onlyFollowed) }
     var showResults by remember { mutableStateOf(prefs.showResults) }
+    var dayBefore by remember { mutableStateOf(prefs.dayBeforeHour) }
+    var timeChanges by remember { mutableStateOf(prefs.timeChangeAlerts) }
     var notifTick by remember { mutableIntStateOf(0) }
     val notifOk = remember(resumeTick, notifTick) { Notify.hasPermission(ctx) }
     val exactOk = remember(resumeTick) { Alarms.canExact(ctx) }
@@ -1496,12 +1602,33 @@ fun SettingsScreen(
                     onChanged()
                 }
                 SettingsDivider()
+                Text("Reminder the day before", color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                Text("So you can plan around it", color = c.text3, fontSize = 12.sp)
+                Spacer(Modifier.height(12.dp))
+                SegmentedPicker(
+                    options = listOf("-1" to "Off", "9" to "9 am", "12" to "Noon", "18" to "6 pm", "20" to "8 pm"),
+                    selected = dayBefore.toString(),
+                    onSelect = { v ->
+                        dayBefore = v.toInt()
+                        prefs.dayBeforeHour = dayBefore
+                        onChanged()
+                    },
+                )
+                SettingsDivider()
+                ToggleRow("Tell me if a time changes", "For cards in the next week", timeChanges) {
+                    timeChanges = it
+                    prefs.timeChangeAlerts = it
+                }
+                SettingsDivider()
                 ToggleRow("Only my fighters", "Only alert for cards with a fighter you follow", onlyFollowed) {
                     onlyFollowed = it
                     prefs.onlyFollowed = it
                     onChanged()
                 }
             }
+
+            SectionTitle("Home screen widget")
+            SettingsCard { WidgetSettings(prefs) }
 
             SectionTitle("Results")
             SettingsCard {
@@ -1563,7 +1690,7 @@ fun SettingsScreen(
                 SettingsDivider()
                 InfoRow("Fight cards & results", "Wikipedia (CC BY-SA)")
                 SettingsDivider()
-                InfoRow("Start times", "UFC.com + TheSportsDB")
+                InfoRow("Start times", "Official sites + TheSportsDB")
                 SettingsDivider()
                 InfoRow("Odds", "The Odds API")
                 SettingsDivider()

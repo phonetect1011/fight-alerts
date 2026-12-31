@@ -42,6 +42,8 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+
+    testOptions.unitTests.isIncludeAndroidResources = true
 }
 
 dependencies {
@@ -54,4 +56,26 @@ dependencies {
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("io.coil-kt:coil-compose:2.7.0")
+
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("androidx.test:core:1.6.1")
+    testImplementation(platform("androidx.compose:compose-bom:2024.10.01"))
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
+}
+
+// On test branches the build also runs the tests, and ships their screenshots next to the app
+// (the workflow only uploads *.apk files, so the zip is named screenshots.apk).
+if (branch.startsWith("test-")) {
+    val zip = tasks.register<Zip>("zipScreenshots") {
+        from(layout.buildDirectory.dir("screenshots"), layout.buildDirectory.dir("test-results/testDebugUnitTest"))
+        destinationDirectory.set(layout.buildDirectory.dir("outputs/apk/debug"))
+        archiveFileName.set("screenshots.apk")
+    }
+    afterEvaluate {
+        tasks.named<Test>("testDebugUnitTest") { ignoreFailures = true; finalizedBy(zip); mustRunAfter("assembleDebug") }
+        zip.configure { mustRunAfter("testDebugUnitTest", "assembleDebug", "packageDebug", "createDebugApkListingFileRedirect") }
+        tasks.named("assembleDebug") { finalizedBy("testDebugUnitTest") }
+    }
 }
