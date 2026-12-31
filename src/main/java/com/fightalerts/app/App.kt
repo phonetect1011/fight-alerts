@@ -15,26 +15,18 @@ import android.os.Bundle
 import android.provider.Settings
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
-import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.expandVertically
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -43,28 +35,17 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
@@ -78,26 +59,22 @@ import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.app.NotificationCompat
@@ -112,10 +89,8 @@ import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import coil.Coil
 import coil.ImageLoader
-import coil.compose.AsyncImage
 import okhttp3.OkHttpClient
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
@@ -162,9 +137,9 @@ data class Prediction(
 data class FightResult(val winner: String, val method: String, val round: String, val time: String) {
     fun detail(): String = listOf(
         method,
-        round.takeIf { it.isNotBlank() }?.let { "R$it" },
+        round.takeIf { it.isNotBlank() }?.let { "round $it" },
         time.takeIf { it.isNotBlank() },
-    ).filterNotNull().filter { it.isNotBlank() }.joinToString("  ·  ")
+    ).filterNotNull().filter { it.isNotBlank() }.joinToString(", ")
 }
 
 data class Bout(
@@ -374,6 +349,11 @@ class Prefs(ctx: Context) {
         get() = sp.getBoolean("onlyFollowed", false)
         set(v) = sp.edit().putBoolean("onlyFollowed", v).apply()
 
+    /** Cards whose alerts are switched off, by event id. */
+    var muted: Set<String>
+        get() = sp.getStringSet("muted", null)?.toSet() ?: emptySet()
+        set(v) = sp.edit().putStringSet("muted", v).apply()
+
     /** Hour (0-23) of the reminder on the day before a card, or -1 for none. */
     var dayBeforeHour: Int
         get() = sp.getInt("dayBeforeHour", 18)
@@ -436,6 +416,7 @@ object Alarms {
         val lead = leadMin * 60_000L
         val followed = prefs.followed
         val enabled = prefs.promotions
+        val muted = prefs.muted
         val exact = canExact(ctx)
         val newCodes = mutableSetOf<String>()
 
@@ -458,6 +439,7 @@ object Alarms {
 
         for (e in data.events) {
             if (e.promotion !in enabled) continue
+            if (e.id in muted) continue
             if (e.finished) continue   // never alert for an event that's already over
             val followedHere = e.bouts.flatMap { listOf(it.a.name, it.b.name) }.filter { it in followed }.distinct()
             if (prefs.onlyFollowed && followedHere.isEmpty()) continue
@@ -528,7 +510,7 @@ object TimeChanges {
         if (!prefs.timeChangeAlerts) return
         for (ch in find(old, new, System.currentTimeMillis())) {
             val e = ch.event
-            if (e.promotion !in prefs.promotions) continue
+            if (e.promotion !in prefs.promotions || e.id in prefs.muted) continue
             if (prefs.onlyFollowed && e.bouts.none { it.a.name in prefs.followed || it.b.name in prefs.followed }) continue
             Notify.show(ctx, (e.id + "moved").hashCode(), "${e.promotion}: start time changed", (listOf(e.title) + ch.lines).joinToString("\n"))
         }
@@ -665,36 +647,45 @@ data class Palette(
     val divider: Color,
     val gold: Color,
     val green: Color,
+    val accent: Color,   // red that reads well as small text
+    val blue: Color,     // win-chance bar
+    val track: Color,    // the quiet half of the bar, and behind photos
 )
 
 /** Night: true black for AMOLED screens. */
 val NightPalette = Palette(
     isDark = true,
     bg = Color(0xFF000000),
-    card = Color(0xFF0C0C0C),
-    cardBorder = Color(0xFF1C1C1C),
-    sheet = Color(0xFF0C0C0C),
+    card = Color(0xFF17171B),
+    cardBorder = Color(0xFF2A2A30),
+    sheet = Color(0xFF111114),
     text = Color(0xFFFFFFFF),
-    text2 = Color(0xFFB8B8B8),
-    text3 = Color(0xFF7A7A7A),
-    divider = Color(0xFF1F1F1F),
+    text2 = Color(0xFFC4C4CC),
+    text3 = Color(0xFF9A9AA5),
+    divider = Color(0xFF2A2A30),
     gold = Color(0xFFFFB300),
-    green = Color(0xFF4CAF50),
+    green = Color(0xFF5CC466),
+    accent = Color(0xFFFF5A55),
+    blue = Color(0xFF6CB2FF),
+    track = Color(0xFF3A3A43),
 )
 
-/** Day: clean white. */
+/** Day: white cards on a light grey page. */
 val DayPalette = Palette(
     isDark = false,
-    bg = Color(0xFFFFFFFF),
-    card = Color(0xFFF5F5F7),
-    cardBorder = Color(0xFFE6E6EA),
+    bg = Color(0xFFF3F3F6),
+    card = Color(0xFFFFFFFF),
+    cardBorder = Color(0xFFDDDDE3),
     sheet = Color(0xFFFFFFFF),
     text = Color(0xFF111111),
-    text2 = Color(0xFF4A4A50),
-    text3 = Color(0xFF8A8A90),
+    text2 = Color(0xFF44444D),
+    text3 = Color(0xFF62626D),
     divider = Color(0xFFE5E5EA),
-    gold = Color(0xFFB7791F),
+    gold = Color(0xFF8F5A0A),
     green = Color(0xFF2E7D32),
+    accent = Color(0xFFC8201C),
+    blue = Color(0xFF1565C0),
+    track = Color(0xFFD5D5DC),
 )
 
 val LocalPalette = staticCompositionLocalOf { NightPalette }
@@ -737,13 +728,13 @@ fun countdown(e: FightEvent, now: Long): String {
 
 fun isLive(e: FightEvent, now: Long): Boolean = now >= e.firstStart && !e.finished && now < e.start + 8 * 3_600_000L
 
-fun promoColor(p: String): Color = when (p) {
-    "UFC" -> Color(0xFFD20A0A)
-    "BKFC" -> Color(0xFF8E24AA)
-    "ONE" -> Color(0xFFF9A825)
-    "RAF" -> Color(0xFF1E88E5)
-    "PFL" -> Color(0xFF43A047)
-    else -> Color.Gray
+fun promoColor(p: String): Color = when (p) {   // all dark enough for white lettering
+    "UFC" -> Color(0xFFC8201C)
+    "BKFC" -> Color(0xFF7B2C9E)
+    "ONE" -> Color(0xFFB45309)
+    "RAF" -> Color(0xFF1565C0)
+    "PFL" -> Color(0xFF2E7D32)
+    else -> Color(0xFF5A5A63)
 }
 
 fun withFlag(f: Fighter): String = if (f.flag.isNotBlank()) "${f.flag} ${f.name}" else f.name
@@ -795,8 +786,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { Main, Settings }
-
 @Composable
 fun FightApp(activity: ComponentActivity, resumeTick: Int) {
     val prefs = remember { Prefs(activity) }
@@ -839,211 +828,14 @@ fun FightTheme(activity: ComponentActivity, themeMode: String, content: @Composa
     }
 
     CompositionLocalProvider(LocalPalette provides p) {
-        MaterialTheme(colorScheme = scheme) {
+        val base = MaterialTheme.typography
+        val type = base.copy(
+            bodyLarge = TextStyle(fontFamily = Barlow, fontSize = 16.sp),
+            labelLarge = base.labelLarge.copy(fontFamily = Barlow, letterSpacing = 0.sp),
+        )
+        MaterialTheme(colorScheme = scheme, typography = type) {
             Surface(Modifier.fillMaxSize(), color = p.bg) { content() }
         }
-    }
-}
-
-@Composable
-fun AppScreen(prefs: Prefs, themeMode: String, onTheme: (String) -> Unit, resumeTick: Int) {
-    val ctx = LocalContext.current
-    val c = LocalPalette.current
-    val scope = rememberCoroutineScope()
-
-    var data by remember { mutableStateOf(Repo.loadCached(ctx)) }
-    var loading by remember { mutableStateOf(false) }
-    var error by remember { mutableStateOf<String?>(null) }
-    var promotions by remember { mutableStateOf(prefs.promotions) }
-    var followed by remember { mutableStateOf(prefs.followed) }
-    var screen by remember { mutableStateOf(Screen.Main) }
-    var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
-    var tab by remember { mutableStateOf("upcoming") }
-
-    val notifLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
-
-    fun reschedule() {
-        data?.let { Alarms.scheduleAll(ctx, it) }
-        FightWidget.updateAll(ctx)
-    }
-
-    fun refresh() {
-        loading = true
-        error = null
-        scope.launch {
-            try {
-                data = withContext(Dispatchers.IO) { Sync.run(ctx) }
-            } catch (e: Exception) {
-                error = "Couldn't download fight data: ${e.message}"
-            }
-            loading = false
-            now = System.currentTimeMillis()
-        }
-    }
-
-    LaunchedEffect(Unit) {
-        if (!Notify.hasPermission(ctx) && Build.VERSION.SDK_INT >= 33) {
-            notifLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
-        }
-        refresh()
-    }
-    LaunchedEffect(Unit) {
-        while (true) {
-            delay(30_000)
-            now = System.currentTimeMillis()
-        }
-    }
-
-    BackHandler(enabled = screen == Screen.Settings) { screen = Screen.Main }
-
-    if (screen == Screen.Settings) {
-        SettingsScreen(
-            prefs = prefs,
-            themeMode = themeMode,
-            onTheme = onTheme,
-            data = data,
-            now = now,
-            resumeTick = resumeTick,
-            onBack = { screen = Screen.Main },
-            onChanged = { reschedule() },
-        )
-        return
-    }
-
-    Column(Modifier.fillMaxSize().systemBarsPadding()) {
-        // ---- header
-        Row(
-            Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 14.dp, bottom = 6.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Column(Modifier.weight(1f)) {
-                Text("Fight Alerts", fontSize = 28.sp, fontWeight = FontWeight.Black, color = c.text)
-                Text(
-                    data?.let { "Updated ${ago(now - it.generated)}" } ?: "Getting fights…",
-                    fontSize = 12.sp, color = c.text3,
-                )
-            }
-            if (loading) {
-                CircularProgressIndicator(
-                    modifier = Modifier.padding(12.dp).size(22.dp), color = RED, strokeWidth = 2.5.dp,
-                )
-            } else {
-                IconButton(onClick = { refresh() }) {
-                    Icon(Icons.Filled.Refresh, contentDescription = "Refresh", tint = c.text2)
-                }
-            }
-            IconButton(onClick = { screen = Screen.Settings }) {
-                Icon(Icons.Filled.Settings, contentDescription = "Settings", tint = c.text2)
-            }
-        }
-
-        // ---- warnings: broken scraper / stale data / download errors
-        val d = data
-        val warnings = buildList {
-            error?.let { add(it) }
-            d?.broken?.forEach { (promo, msg) ->
-                add("$promo data is broken ($msg). Showing last known fights — check the GitHub issue.")
-            }
-            if (d != null && now - d.generated > 24 * 3_600_000L) {
-                add("Fight data hasn't updated in ${ago(now - d.generated)} — check the scraper on GitHub Actions.")
-            }
-        }
-        warnings.forEach { w ->
-            Text(
-                "⚠  $w", color = c.text, fontSize = 13.sp,
-                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(c.gold.copy(alpha = 0.16f))
-                    .padding(12.dp),
-            )
-        }
-
-        // ---- promotion toggles (controls what's shown and what you get alerts for)
-        Row(
-            Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            PROMOTIONS.forEach { promo ->
-                PromoChip(promo, selected = promo in promotions) {
-                    promotions = if (promo in promotions) promotions - promo else promotions + promo
-                    prefs.promotions = promotions
-                    reschedule()
-                }
-            }
-        }
-
-        Box(Modifier.padding(start = 16.dp, end = 16.dp, bottom = 6.dp)) {
-            SegmentedPicker(
-                options = listOf("upcoming" to "Upcoming", "results" to "Results"),
-                selected = tab,
-                onSelect = { tab = it },
-            )
-        }
-
-        val showResults = prefs.showResults
-        val events = if (tab == "results") {
-            d?.events.orEmpty()
-                .filter { it.promotion in promotions && it.hasResults }
-                .sortedByDescending { it.start }
-        } else {
-            d?.events.orEmpty()
-                .filter { it.promotion in promotions && it.start > now - 6 * 3_600_000L && !it.finished }
-                .sortedBy { it.firstStart }
-        }
-
-        if (events.isEmpty()) {
-            Column(
-                Modifier.fillMaxWidth().padding(40.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Text("🥊", fontSize = 44.sp)
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    when {
-                        d == null -> "Loading fights…"
-                        tab == "results" -> "No results from the last week yet. They appear a few hours after the fights."
-                        else -> "No upcoming fights for the promotions you picked."
-                    },
-                    color = c.text3, textAlign = TextAlign.Center,
-                )
-            }
-        }
-
-        LazyColumn(
-            Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 24.dp),
-        ) {
-            items(events, key = { it.id }) { e ->
-                EventCard(e, now, followed, showResults) { name ->
-                    followed = if (name in followed) followed - name else followed + name
-                    prefs.followed = followed
-                    reschedule()
-                }
-            }
-        }
-    }
-}
-
-// ================================================================ main screen pieces
-
-@Composable
-fun PromoChip(promo: String, selected: Boolean, onClick: () -> Unit) {
-    val c = LocalPalette.current
-    val color = promoColor(promo)
-    Row(
-        Modifier.clip(RoundedCornerShape(50))
-            .background(if (selected) color.copy(alpha = if (c.isDark) 0.22f else 0.14f) else Color.Transparent)
-            .border(1.dp, if (selected) color else c.cardBorder, RoundedCornerShape(50))
-            .clickable { onClick() }
-            .padding(horizontal = 14.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(8.dp).clip(CircleShape).background(if (selected) color else c.text3))
-        Spacer(Modifier.width(8.dp))
-        Text(
-            promo, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-            color = if (selected) c.text else c.text3,
-        )
     }
 }
 
@@ -1058,227 +850,14 @@ fun Pill(text: String, color: Color, filled: Boolean = false) {
     )
 }
 
-@Composable
-fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Boolean, onFollow: (String) -> Unit) {
-    val c = LocalPalette.current
-    val ctx = LocalContext.current
-    var expanded by remember { mutableStateOf(false) }
-    var revealAll by remember(showResults) { mutableStateOf(showResults) }
-    var revealed by remember { mutableStateOf(setOf<Int>()) }
-    fun shown(i: Int) = revealAll || i in revealed
-    var selected by remember { mutableStateOf<Pair<Bout, Boolean>?>(null) }
-    val hasFollowed = e.bouts.any { it.a.name in followed || it.b.name in followed }
-    val live = isLive(e, now)
-
-    Card(
-        modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp),
-        shape = RoundedCornerShape(20.dp),
-        colors = CardDefaults.cardColors(containerColor = c.card),
-        border = BorderStroke(1.dp, if (live) RED.copy(alpha = 0.6f) else c.cardBorder),
-    ) {
-        Column(Modifier.clickable { expanded = !expanded }.padding(16.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Pill(e.promotion, promoColor(e.promotion), filled = true)
-                Spacer(Modifier.width(8.dp))
-                Pill(countdown(e, now), if (live) RED else c.gold, filled = live)
-                Spacer(Modifier.weight(1f))
-                if (hasFollowed) {
-                    Icon(Icons.Filled.Star, contentDescription = "Has a fighter you follow", tint = c.gold, modifier = Modifier.size(20.dp))
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-            Text(e.title, color = c.text, fontSize = 19.sp, fontWeight = FontWeight.Bold, lineHeight = 24.sp)
-            Spacer(Modifier.height(4.dp))
-            e.slots().forEach { (label, time, estimated) ->
-                val isMain = label == "Main card"
-                Text(
-                    "$label  ·  ${fmt(time)}" + if (estimated) "  (approx.)" else "",
-                    color = if (isMain) c.text2 else c.text3,
-                    fontSize = if (isMain) 13.sp else 12.sp,
-                    fontWeight = if (isMain) FontWeight.SemiBold else FontWeight.Normal,
-                )
-            }
-
-            val main = mainBout(e)
-            if (main == null) {
-                Spacer(Modifier.height(12.dp))
-                Text("Card to be announced", color = c.text3, fontSize = 14.sp)
-            } else if (!expanded) {
-                Spacer(Modifier.height(14.dp))
-                val i = e.bouts.indexOf(main)
-                MatchupRow(main, followed, photoSize = 46.dp, showWinner = shown(i)) { isA -> selected = main to isA }
-                ResultLine(main, shown(i)) { revealed = revealed + i }
-            }
-            if (e.hasResults && !revealAll && (expanded || e.bouts.size > 1)) {
-                TextButton(onClick = { revealAll = true }, modifier = Modifier.fillMaxWidth()) {
-                    Text("Show all results", color = c.gold, fontWeight = FontWeight.SemiBold)
-                }
-            }
-
-            AnimatedVisibility(
-                visible = expanded,
-                enter = expandVertically() + fadeIn(),
-                exit = shrinkVertically() + fadeOut(),
-            ) {
-                Column {
-                    var lastSection = ""
-                    e.bouts.forEachIndexed { i, b ->
-                        if (b.section.isNotBlank() && b.section != lastSection) {
-                            lastSection = b.section
-                            val st = e.sectionTime(b.section)
-                            Row(
-                                Modifier.fillMaxWidth().padding(top = 16.dp, bottom = 6.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                            ) {
-                                Text(
-                                    b.section.uppercase(), color = RED, fontSize = 11.sp,
-                                    fontWeight = FontWeight.Bold, letterSpacing = 1.sp,
-                                )
-                                if (st != null) {
-                                    Text(
-                                        "  ·  ${fmtTime(st.first)}" + if (st.second) " (approx.)" else "",
-                                        color = c.text3, fontSize = 11.sp, fontWeight = FontWeight.SemiBold,
-                                    )
-                                }
-                            }
-                        }
-                        MatchupRow(b, followed, photoSize = 36.dp, showWinner = shown(i)) { isA -> selected = b to isA }
-                        ResultLine(b, shown(i)) { revealed = revealed + i }
-                        val info = listOfNotNull(
-                            b.weight.ifBlank { null },
-                            if (b.title) "🏆 Title fight" else null,
-                            b.pred?.tier?.ifBlank { null },
-                        )
-                            .joinToString("  ·  ")
-                        if (info.isNotEmpty()) {
-                            Text(
-                                info, color = c.text3, fontSize = 11.sp, textAlign = TextAlign.Center,
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 6.dp),
-                            )
-                        }
-                        HorizontalDivider(color = c.divider, modifier = Modifier.padding(vertical = 4.dp))
-                    }
-                    if (e.url.isNotBlank()) {
-                        TextButton(onClick = { openUrl(ctx, e.url) }) {
-                            Text("Open event on ${siteName(e.url)}", color = RED)
-                        }
-                    }
-                }
-            }
-
-            Spacer(Modifier.height(10.dp))
-            Text(
-                when {
-                    expanded -> "Hide fights  ▲"
-                    e.bouts.size > 1 -> "Show all ${e.bouts.size} fights  ▼"
-                    else -> "Details  ▼"
-                },
-                color = RED, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
-                modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center,
-            )
-        }
-    }
-
-    selected?.let { (bout, isA) ->
-        val f = if (isA) bout.a else bout.b
-        val opp = if (isA) bout.b else bout.a
-        FighterSheet(
-            f = f, opponent = opp, bout = bout, event = e,
-            isFollowed = f.name in followed,
-            onFollow = { onFollow(f.name) },
-            onDismiss = { selected = null },
-        )
-    }
-}
-
-@Composable
-fun MatchupRow(b: Bout, followed: Set<String>, photoSize: Dp, showWinner: Boolean = false, onTap: (Boolean) -> Unit) {
-    val r = b.result?.takeIf { showWinner }
-    fun outcome(isA: Boolean): Boolean? = when {
-        r == null || r.winner.isBlank() -> null
-        else -> (r.winner == "a") == isA
-    }
-    val c = LocalPalette.current
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Row(
-            Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).clickable { onTap(true) }.padding(4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            FighterPhoto(b.a, photoSize)
-            Spacer(Modifier.width(8.dp))
-            FighterLabel(b.a, b.a.name in followed, alignEnd = false, odds = b.odds(true), won = outcome(true))
-        }
-        Text(
-            "VS", color = c.text3, fontSize = 11.sp, fontWeight = FontWeight.Black,
-            modifier = Modifier.padding(horizontal = 4.dp),
-        )
-        Row(
-            Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).clickable { onTap(false) }.padding(4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.End,
-        ) {
-            FighterLabel(
-                b.b, b.b.name in followed, alignEnd = true, odds = b.odds(false),
-                modifier = Modifier.weight(1f, fill = false), won = outcome(false),
-            )
-            Spacer(Modifier.width(8.dp))
-            FighterPhoto(b.b, photoSize)
-        }
-    }
-}
-
-@Composable
-fun FighterLabel(
-    f: Fighter,
-    isFollowed: Boolean,
-    alignEnd: Boolean,
-    modifier: Modifier = Modifier,
-    odds: Pair<Boolean, Int>? = null,
-    won: Boolean? = null,
-) {
-    val c = LocalPalette.current
-    Column(modifier, horizontalAlignment = if (alignEnd) Alignment.End else Alignment.Start) {
-        Text(
-            text = (if (isFollowed) "★ " else "") + withFlag(f),
-            color = (if (isFollowed) c.gold else c.text).copy(alpha = if (won == false) 0.45f else 1f),
-            fontWeight = FontWeight.SemiBold,
-            fontSize = 14.sp,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis,
-            textAlign = if (alignEnd) TextAlign.End else TextAlign.Start,
-        )
-        val sub = listOfNotNull(
-            f.rank.ifBlank { null }?.let { if (it == "C") "Champ" else it },
-            f.record.ifBlank { null },
-        ).joinToString(" · ")
-        if (sub.isNotBlank()) Text(sub, color = c.text3, fontSize = 11.sp)
-        if (won == true) {
-            Spacer(Modifier.height(3.dp))
-            Text(
-                "WIN", color = c.green, fontSize = 10.sp, fontWeight = FontWeight.Black, letterSpacing = 0.5.sp,
-                modifier = Modifier.clip(RoundedCornerShape(5.dp)).background(c.green.copy(alpha = 0.15f))
-                    .padding(horizontal = 6.dp, vertical = 2.dp),
-            )
-        } else if (odds != null && won == null) {
-            Spacer(Modifier.height(3.dp))
-            OddsTag(odds.first, odds.second)
-        }
-    }
-}
-
 /** Under a finished bout: the method, round and time, or a tap-to-reveal button (no spoilers). */
 @Composable
 fun ResultLine(b: Bout, shown: Boolean, onReveal: () -> Unit) {
     val c = LocalPalette.current
     val r = b.result ?: return
     if (shown) {
-        val who = when (r.winner) {
-            "a" -> b.a.name
-            "b" -> b.b.name
-            else -> ""
-        }
         Text(
-            (if (who.isNotBlank()) "✓ $who  ·  " else "") + r.detail(),
+            r.detail(),
             color = c.text2, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center,
             modifier = Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 4.dp),
         )
@@ -1293,41 +872,6 @@ fun ResultLine(b: Bout, shown: Boolean, onReveal: () -> Unit) {
 }
 
 private val DOG_ORANGE = Color(0xFFFB8C00)
-
-@Composable
-fun OddsTag(isFav: Boolean, pct: Int) {
-    val c = LocalPalette.current
-    val color = if (isFav) c.green else DOG_ORANGE
-    val pctText = if (pct >= 0) " $pct%" else ""
-    Text(
-        (if (isFav) "FAV" else "DOG") + pctText,
-        color = color, fontSize = 10.sp, fontWeight = FontWeight.Black, letterSpacing = 0.5.sp,
-        modifier = Modifier.clip(RoundedCornerShape(5.dp)).background(color.copy(alpha = 0.15f))
-            .padding(horizontal = 6.dp, vertical = 2.dp),
-    )
-}
-
-@Composable
-fun FighterPhoto(f: Fighter, size: Dp) {
-    val c = LocalPalette.current
-    Box(
-        modifier = Modifier.size(size).clip(CircleShape).background(c.cardBorder),
-        contentAlignment = Alignment.Center,
-    ) {
-        val initials = f.name.split(" ").filter { it.isNotBlank() }.take(2)
-            .joinToString("") { it.take(1).uppercase() }
-        Text(initials, color = c.text3, fontSize = (size.value * 0.32f).sp, fontWeight = FontWeight.Bold)
-        if (f.photo.isNotBlank()) {
-            AsyncImage(
-                model = f.photo,
-                contentDescription = f.name,
-                contentScale = ContentScale.Crop,
-                alignment = Alignment.TopCenter,
-                modifier = Modifier.size(size).clip(CircleShape),
-            )
-        }
-    }
-}
 
 // ================================================================ fighter profile sheet
 
@@ -1349,7 +893,7 @@ fun RecordBoxes(record: String) {
                     .background(c.card).border(1.dp, c.cardBorder, RoundedCornerShape(14.dp))
                     .padding(vertical = 12.dp),
             ) {
-                Text(n, color = color, fontSize = 26.sp, fontWeight = FontWeight.Black)
+                BigText(n, 30.sp, color, extraBold = true)
                 Text(label, color = c.text3, fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.sp)
             }
         }
@@ -1390,7 +934,7 @@ fun FighterSheet(
             }
             Spacer(Modifier.height(14.dp))
             Text(
-                withFlag(f), color = c.text, fontSize = 26.sp, fontWeight = FontWeight.Black,
+                withFlag(f), color = c.text, fontSize = 32.sp, fontFamily = Condensed, fontWeight = FontWeight.ExtraBold,
                 textAlign = TextAlign.Center,
             )
             if (f.nickname.isNotBlank()) {
@@ -1439,7 +983,7 @@ fun FighterSheet(
                     Spacer(Modifier.width(10.dp))
                     Column {
                         Text("vs ${withFlag(opponent)}", color = c.text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                        if (opponent.record.isNotBlank()) Text(opponent.record, color = c.text3, fontSize = 12.sp)
+                        if (opponent.record.isNotBlank()) Text(opponent.record, color = c.text3, fontSize = 13.sp)
                     }
                 }
                 Spacer(Modifier.height(8.dp))
@@ -1453,7 +997,7 @@ fun FighterSheet(
                 )
                 Text(event.title, color = c.text2, fontSize = 13.sp, textAlign = TextAlign.Center)
                 val st = event.sectionTime(bout.section) ?: (event.start to event.timeEstimated)
-                Text(fmt(st.first) + if (st.second) " (approx.)" else "", color = c.text3, fontSize = 12.sp)
+                Text(fmt(st.first) + if (st.second) " (approx.)" else "", color = c.text3, fontSize = 13.sp)
             }
 
             val isA = f.name == bout.a.name
@@ -1538,7 +1082,6 @@ fun SettingsScreen(
     data: FightData?,
     now: Long,
     resumeTick: Int,
-    onBack: () -> Unit,
     onChanged: () -> Unit,
 ) {
     val c = LocalPalette.current
@@ -1556,17 +1099,8 @@ fun SettingsScreen(
         notifTick++
     }
 
-    Column(Modifier.fillMaxSize().systemBarsPadding()) {
-        Row(
-            Modifier.fillMaxWidth().padding(start = 4.dp, end = 16.dp, top = 8.dp, bottom = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            IconButton(onClick = onBack) {
-                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = c.text)
-            }
-            Text("Settings", fontSize = 24.sp, fontWeight = FontWeight.Black, color = c.text)
-        }
-
+    Column(Modifier.fillMaxSize()) {
+        BigText("Settings", 32.sp, c.text, Modifier.padding(start = 20.dp, top = 15.dp, bottom = 3.dp), extraBold = true)
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState())
                 .padding(start = 16.dp, end = 16.dp, bottom = 32.dp),
@@ -1574,10 +1108,10 @@ fun SettingsScreen(
             SectionTitle("Appearance")
             SettingsCard {
                 Text("Theme", color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                Text("Night uses true black to save battery on AMOLED screens", color = c.text3, fontSize = 12.sp)
+                Text("Night uses true black to save battery on AMOLED screens", color = c.text3, fontSize = 13.sp)
                 Spacer(Modifier.height(12.dp))
                 SegmentedPicker(
-                    options = listOf("system" to "📱 Auto", "day" to "☀️ Day", "night" to "🌙 Night"),
+                    options = listOf("system" to "Auto", "day" to "Day", "night" to "Night"),
                     selected = themeMode,
                     onSelect = onTheme,
                 )
@@ -1586,7 +1120,7 @@ fun SettingsScreen(
             SectionTitle("Alerts")
             SettingsCard {
                 Text("Notify me before the first fight", color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                Text("Counts down to the earliest card (early prelims or prelims)", color = c.text3, fontSize = 12.sp)
+                Text("Counts down to the earliest card (early prelims or prelims)", color = c.text3, fontSize = 13.sp)
                 Spacer(Modifier.height(12.dp))
                 SegmentedPicker(
                     options = listOf("0" to "At start", "5" to "5m", "15" to "15m", "30" to "30m", "60" to "1h"),
@@ -1605,7 +1139,7 @@ fun SettingsScreen(
                 }
                 SettingsDivider()
                 Text("Reminder the day before", color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                Text("So you can plan around it", color = c.text3, fontSize = 12.sp)
+                Text("So you can plan around it", color = c.text3, fontSize = 13.sp)
                 Spacer(Modifier.height(12.dp))
                 SegmentedPicker(
                     options = listOf("-1" to "Off", "9" to "9 am", "12" to "Noon", "18" to "6 pm", "20" to "8 pm"),
@@ -1743,7 +1277,7 @@ fun SettingsScreen(
 fun SectionTitle(text: String) {
     val c = LocalPalette.current
     Text(
-        text.uppercase(), color = c.text3, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.2.sp,
+        text, color = c.text2, fontSize = 15.sp, fontWeight = FontWeight.SemiBold,
         modifier = Modifier.padding(start = 6.dp, top = 22.dp, bottom = 8.dp),
     )
 }
@@ -1794,7 +1328,7 @@ fun ToggleRow(title: String, subtitle: String, checked: Boolean, onChange: (Bool
     Row(Modifier.fillMaxWidth().clickable { onChange(!checked) }, verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f).padding(end = 12.dp)) {
             Text(title, color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-            Text(subtitle, color = c.text3, fontSize = 12.sp)
+            Text(subtitle, color = c.text3, fontSize = 13.sp)
         }
         Switch(
             checked = checked,
@@ -1816,7 +1350,7 @@ fun StatusRow(title: String, ok: Boolean, action: String, onAction: () -> Unit, 
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(title, color = c.text, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-            if (subtitle.isNotBlank()) Text(subtitle, color = c.text3, fontSize = 12.sp)
+            if (subtitle.isNotBlank()) Text(subtitle, color = c.text3, fontSize = 13.sp)
         }
         if (ok) {
             Text("✓ Allowed", color = c.green, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)

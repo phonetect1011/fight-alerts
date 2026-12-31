@@ -11,6 +11,7 @@ import android.widget.FrameLayout
 import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -18,6 +19,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performScrollTo
@@ -191,7 +195,7 @@ class AppTest {
     @Test fun alertSettings() {
         rule.setContent {
             FightTheme(rule.activity, "night") {
-                SettingsScreen(Prefs(ctx), "night", {}, parseData(File("data/events.json").readText()), System.currentTimeMillis(), 0, {}, {})
+                SettingsScreen(Prefs(ctx), "night", {}, parseData(File("data/events.json").readText()), System.currentTimeMillis(), 0, {})
             }
         }
         save("settings-3-alerts", screen())
@@ -202,5 +206,141 @@ class AppTest {
         val fights = FightWidget.upcoming(data, PROMOTIONS.toSet(), System.currentTimeMillis())
         assertTrue(fights.isNotEmpty())
         widget("widget-9-real", fights, 0xFF1E293B.toInt(), 360, 170, System.currentTimeMillis())
+    }
+
+    // ---------------------------------------------------------------- the new screens
+
+    private val real get() = parseData(File("data/events.json").readText())
+
+    private fun loadPhotos() {
+        coil.Coil.setImageLoader(coil.ImageLoader.Builder(ctx).allowHardware(false).okHttpClient {
+            okhttp3.OkHttpClient.Builder().addInterceptor { c ->
+                c.proceed(c.request().newBuilder().header("User-Agent", "FightAlerts/1.0 (${BuildConfig.REPO_URL})").build())
+            }.build()
+        }.build())
+    }
+
+    private fun settle(ms: Long) {
+        val end = System.currentTimeMillis() + ms
+        while (System.currentTimeMillis() < end) { rule.waitForIdle(); org.robolectric.shadows.ShadowLooper.idleMainLooper(); Thread.sleep(100) }
+    }
+
+    private fun home(theme: String, name: String, data: FightData, now: Long, followed: Set<String> = emptySet(), muted: Set<String> = emptySet()) {
+        loadPhotos()
+        rule.setContent {
+            FightTheme(rule.activity, theme) {
+                Column(Modifier.fillMaxSize()) {
+                    androidx.compose.foundation.layout.Box(Modifier.weight(1f)) {
+                        HomeScreen(data, null, false, now, false, PROMOTIONS.toSet() - "PFL", followed, muted, false,
+                            androidx.compose.foundation.lazy.rememberLazyListState(), {}, {}, {})
+                    }
+                    BottomTabs(Tab.Upcoming) {}
+                }
+            }
+        }
+        settle(4000)
+        save(name, screen())
+    }
+
+    @Test fun homeNight() = home("night", "new-1-home-night", real, System.currentTimeMillis())
+    @Test fun homeDay() = home("day", "new-2-home-day", real, System.currentTimeMillis())
+
+    @Test fun homeOnUfcDay() {
+        val d = real
+        val ufc = d.events.first { it.promotion == "UFC" }
+        home("night", "new-3-home-ufc", d.copy(events = d.events.filter { it.start >= ufc.start }), ufc.firstStart - 5 * hour,
+            followed = setOf("Sean Brady"), muted = d.events.filter { it.promotion == "RAF" }.map { it.id }.toSet())
+    }
+
+    private fun page(theme: String, name: String, e: FightEvent, now: Long, results: Boolean = false, alert: AlertState? = AlertState.On) {
+        loadPhotos()
+        rule.setContent {
+            FightTheme(rule.activity, theme) { EventScreen(e, now, setOf("Roberto Soldić"), results, alert, 15, {}, {}, {}) }
+        }
+        settle(4000)
+        save(name, screen())
+    }
+
+    @Test fun cardNight() = page("night", "new-4-card-night", real.events.first { it.promotion == "UFC" }, System.currentTimeMillis())
+    @Test fun cardDay() = page("day", "new-5-card-day", real.events.first { it.promotion == "UFC" }, System.currentTimeMillis())
+    @Test fun cardWithFlags() = page("night", "new-6-card-flags", real.events.first { it.promotion == "ONE" }, System.currentTimeMillis(), alert = AlertState.Muted)
+
+    @Test fun cardToBeAnnounced() = page("night", "new-7-card-tba", brady.copy(bouts = emptyList(), earlyPrelims = brady.prelims!! - 2 * hour), brady.firstStart - 50 * hour)
+
+    private fun fought() = real.events.first { it.promotion == "UFC" }.let { e ->
+        e.copy(finished = true, bouts = e.bouts.mapIndexed { i, b -> b.copy(result = FightResult(if (i % 2 == 0) "a" else "b", "KO", "2", "3:15")) })
+    }
+
+    @Test fun resultsStayHiddenUntilTapped() {
+        val e = fought()
+        page("night", "new-8-results", e, e.start + 12 * hour, alert = null)
+        assertTrue(rule.onAllNodesWithText("Winner", substring = true).fetchSemanticsNodes().isEmpty())
+        rule.onNodeWithText("Show all results").performClick()
+        rule.waitForIdle()
+        assertTrue(rule.onAllNodesWithText("Winner", substring = true).fetchSemanticsNodes().isNotEmpty())
+        save("new-9-results-shown", screen())
+    }
+
+    @Test fun following() {
+        loadPhotos()
+        val names = setOf("Sean Brady", "Yuya Wakamatsu", "Roberto Soldić", "Conor McGregor")
+        rule.setContent {
+            FightTheme(rule.activity, "night") {
+                FollowingScreen(real, System.currentTimeMillis(), names, androidx.compose.foundation.lazy.rememberLazyListState(), {}, {})
+            }
+        }
+        settle(3000)
+        rule.onNodeWithText("No fight announced").assertExists()
+        save("new-10-following", screen())
+    }
+
+    @Test fun wholeAppOpensACardAndMutesIt() {
+        File(ctx.filesDir, "events.json").writeText(File("data/events.json").readText())
+        Prefs(ctx).dayBeforeHour = 18
+        val first = real.events.filter { it.start > System.currentTimeMillis() }.minByOrNull { it.firstStart }!!
+        rule.setContent { FightApp(rule.activity, 0) }
+        settle(1500)
+        rule.onNodeWithTag("hero").performClick()
+        settle(800)
+        rule.onNodeWithTag("event-page").assertExists()
+        rule.onNodeWithText("Alert on, 15 min before").performClick()
+        settle(500)
+        rule.onNodeWithText("Alerts off for this card").assertExists()
+        assertEquals(setOf(first.id), Prefs(ctx).muted)
+        fun alarmIds() = shadowOf(ctx.getSystemService(AlarmManager::class.java)).scheduledAlarms
+            .mapNotNull { shadowOf(it.operation).savedIntent.getStringExtra("eventId") }.toSet()
+        assertTrue(first.id !in alarmIds() && alarmIds().size > 5)
+        rule.onNodeWithText("Alerts off for this card").performClick()
+        settle(500)
+        assertTrue(first.id in alarmIds())
+        rule.onNodeWithContentDescription("Back").performClick()
+        settle(800)
+        rule.onNodeWithTag("tab-Following").performClick()
+        settle(300)
+        rule.onNodeWithText("Nobody yet", substring = true).assertExists()
+        rule.onNodeWithTag("tab-Settings").performClick()
+        settle(300)
+        rule.onNodeWithText("Notify me before the first fight").assertExists()
+        rule.onNodeWithTag("tab-Results").performClick()
+        settle(300)
+        save("new-11-results-tab", screen())
+    }
+
+    @Test fun fighterSheet() {
+        page("night", "new-12-ignore", real.events.first { it.promotion == "UFC" }, System.currentTimeMillis())
+        rule.onAllNodesWithText("Roberto Soldić", substring = true)[0].performClick()
+        settle(1500)
+        rule.onNodeWithText("Following", substring = true).assertExists()
+    }
+
+    @Test fun words() {
+        assertEquals("Brady vs. Bonfim", shortTitle(brady))
+        assertEquals("BKFC 98 at Sea: Stewart vs. Duran", shortTitle(bkfc))
+        assertEquals("ONE Samurai 7", shortTitle(event("o", "ONE", "ONE Samurai 7", 0)))
+        assertEquals(listOf("2" to "days", "1" to "hour"), countdownParts(49 * hour, 0))
+        assertEquals(listOf("5" to "hours", "30" to "min"), countdownParts(5 * hour + 30 * 60_000, 0))
+        assertEquals("20-5", tidyRecord("20-5-0")); assertEquals("28-12-1", tidyRecord("28-12-1")); assertEquals("9-0", tidyRecord("9-0-0"))
+        assertEquals("9-0", tidyRecord("9-0"))
+        assertEquals("Tomorrow", daysAway(brady.firstStart, brady.firstStart - 10 * hour))
     }
 }

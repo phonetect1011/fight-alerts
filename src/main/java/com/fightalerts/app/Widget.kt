@@ -55,8 +55,6 @@ class FightWidget : AppWidgetProvider() {
                 .filter { it.promotion in promotions && !it.finished && (it.firstStart > now || isLive(it, now)) }
                 .sortedBy { it.firstStart }
 
-        private fun shortTitle(e: FightEvent) = e.title.removePrefix("${e.promotion} Fight Night: ")
-
         /** White or near-black, whichever reads better on the chosen background. */
         fun textColorOn(background: Int): Int {
             val seeThrough = Color.alpha(background) < 90   // mostly wallpaper showing: white, like the launcher's labels
