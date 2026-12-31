@@ -32,9 +32,9 @@ import requests
 API_URL = "https://api.the-odds-api.com/v4/sports/mma_mixed_martial_arts/odds"
 # us + au bookmakers: 2 credits per download. Every 6 hours ~= 240 of the 500 free credits a month.
 REGIONS = "us,au"
-# A bookmaker start time only replaces our estimate when the two are within 3 hours.
-# (RAF Abu Dhabi was listed 5 hours early by bookmakers; our estimate was right.)
-TRUST_WINDOW_MS = 3 * 3_600_000
+# A bookmaker start time only replaces our estimate when the two are within an hour, and still counts as approximate:
+# they often list when the main event is expected (UFC 336 was 3.5 hours after its main card began).
+TRUST_WINDOW_MS = 3_600_000
 
 
 def norm(name):
@@ -192,7 +192,6 @@ def apply_odds(path, report_path, fights, remaining, fetched_ms):
         if main_card_times:
             # bookmakers' start time for the main card replaces our estimate (times.py runs next and wins)
             event["startMs"] = min(main_card_times)
-            event["timeEstimated"] = False
 
     data["oddsUpdatedMs"] = fetched_ms or int(time.time() * 1000)
     data["oddsCreditsLeft"] = remaining

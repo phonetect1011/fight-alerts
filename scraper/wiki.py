@@ -380,9 +380,7 @@ def estimate_start(promo, title, day, city=""):
     """Wikipedia only has dates. Rough usual main-card start times; replaced by real times from odds.py."""
     t = title.lower()
     tz, hour, minute = "America/New_York", 20, 0
-    if promo == "UFC":
-        hour = 21 if re.match(r"ufc \d+", t) else 20
-    elif promo == "ONE":
+    if promo == "ONE":
         if "friday fights" in t:
             tz, hour, minute = "Asia/Bangkok", 19, 30
         elif "samurai" in t or "japan" in city.lower() or "tokyo" in city.lower():

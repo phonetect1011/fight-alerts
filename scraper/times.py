@@ -8,11 +8,12 @@ the estimate with a confirmed time, in this order:
   1. data/time-overrides.json  - times you type in yourself (always wins)
   2. UFC.com (UFC events only) - the official events page gives the exact start of the main card,
                                  prelims and early prelims. Wins over everything except overrides
+     BKFC.com and RAF's site do the same for their events (BKFC's times also fix wrong dates)
   3. TheSportsDB               - free sports API (shared key "123"); its time is when the
                                  event starts (first fight), in UTC. If that's hours before
                                  the main card it's saved as the first prelims section instead
   4. otherwise a bookmaker time (odds.py runs first) if it was close to the estimate,
-     or the estimate itself, which the app shows as "(approx.)"
+     or the estimate itself; the app shows both as "(approx.)"
 
 Every section on the card (early prelims, prelims, main card) then gets its own start time:
 confirmed where known, otherwise estimated from the usual gaps and flagged as an estimate.
@@ -55,6 +56,13 @@ UFC_MAX_PAGES = 4           # event pages fetched per run, only when the events 
 # card section on UFC.com -> (our field, its "estimated" flag)
 UFC_SECTIONS = {"main": ("startMs", "timeEstimated"), "prelims": ("prelimsMs", "prelimsEstimated"),
                 "early": ("earlyPrelimsMs", "earlyPrelimsEstimated")}
+
+
+BKFC_EVENTS = "https://www.bkfc.com/events"
+BKFC_CACHE_HOURS = 24       # their robots.txt asks for a day between visits
+RAF_SITE = "https://www.realamericanfreestyle.com/"
+RAF_CACHE_HOURS = 6
+EASTERN = ZoneInfo("America/New_York")
 
 
 def words(s):
@@ -181,6 +189,20 @@ def ufc_event_page(html):
     return times
 
 
+def sane_sections(times):
+    """UFC.com leaves old dates on some sections: keep only those in the hours before the main card."""
+    main = times.get("main")
+    if not main:
+        return times
+    return {k: v for k, v in times.items() if k == "main" or 0 < main - v <= 10 * 3_600_000}
+
+
+def ufc_same_day(ours, cards):
+    """For cards without names yet ("TBD vs TBD"): the only UFC.com event within 12 hours of ours."""
+    near = [x for x in cards if x["times"].get("main") and abs(x["times"]["main"] - ours["startMs"]) < DAY_MS / 2]
+    return near[0] if len(near) == 1 else None
+
+
 def ufc_match(ours, theirs):
     """Same event: same date (give or take a day) and a shared fighter surname or event number."""
     main = theirs["times"].get("main") or theirs["times"].get("prelims") or theirs["times"].get("early")
@@ -203,7 +225,7 @@ def ufc_match(ours, theirs):
 
 
 def apply_ufc_times(events, cache, now, report):
-    ufc = [e for e in events if e["promotion"] == "UFC" and now - DAY_MS < e["startMs"] < now + LOOKAHEAD_DAYS * DAY_MS]
+    ufc = [e for e in events if e["promotion"] == "UFC" and now - DAY_MS < e["startMs"]]
     if not ufc:
         return 0
     c = cache.get("_ufc_com") or {}
@@ -232,7 +254,8 @@ def apply_ufc_times(events, cache, now, report):
         cache["_ufc_com"] = c
     used = 0
     for e in ufc:
-        card = next((x for x in c.get("cards", []) if ufc_match(e, x) and x["times"]), None)
+        cards = [{**x, "times": sane_sections(x["times"])} for x in c.get("cards", [])]
+        card = next((x for x in cards if ufc_match(e, x) and x["times"]), None) or ufc_same_day(e, cards)
         if not card:
             report.append(f"  no UFC.com match for {e['title']}")
             continue
@@ -244,6 +267,82 @@ def apply_ufc_times(events, cache, now, report):
         fmt = lambda ms: dt.datetime.fromtimestamp(ms / 1000, dt.timezone.utc).strftime("%a %d %b %H:%M UTC")
         report.append(f"  {e['title']} <- {card['title']}: " +
                       ", ".join(f"{k} {fmt(v)}" for k, v in sorted(card['times'].items())))
+    return used
+
+
+# ---------------------------------------------------------------- BKFC.com and RAF
+
+def eastern_ms(text):
+    """'January 23, 2027 9:00 PM' or 'Jan 23, 2027 8:00 PM' (US Eastern) -> ms"""
+    text = re.sub(r"\s+", " ", text).strip()
+    for form in ("%B %d, %Y %I:%M %p", "%b %d, %Y %I:%M %p"):
+        try:
+            return int(dt.datetime.strptime(text, form).replace(tzinfo=EASTERN).timestamp() * 1000)
+        except ValueError:
+            pass
+    return None
+
+
+def plain_text(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+
+
+def bkfc_listing(html):
+    """Events page -> [{title, ms}]: each big event slide has a US Eastern date and time, then its name."""
+    out = {}
+    marks = list(re.finditer(r'data-event-date-est=""[^>]*>([^<]+)<', html))
+    for i, m in enumerate(marks):
+        seg = html[m.end(): marks[i + 1].start() if i + 1 < len(marks) else m.end() + 6000]
+        name = re.search(r"<h1[^>]*>(.*?)</h1>", seg, re.S)
+        ms = eastern_ms(m.group(1))
+        if ms and name and plain_text(name.group(1)):
+            out.setdefault(plain_text(name.group(1)), ms)
+    return [{"title": t, "ms": ms} for t, ms in out.items()]
+
+
+def raf_listing(html):
+    """Home page -> [{title, ms}]: only the next event shows a time ('Jan 23, 2027 8:00 PM EST RAF17')."""
+    text = plain_text(html)
+    return [{"title": m.group(2), "ms": ms} for m in
+            re.finditer(r"([A-Z][a-z]{2,8} \d{1,2}, \d{4} \d{1,2}:\d\d [AP]M) E[SD]?T (RAF ?[A-Z0-9]\w*)", text)
+            if (ms := eastern_ms(m.group(1)))]
+
+
+def listing_match(ours, listing):
+    """Shared name or number within two days, or the only event of theirs within a day of ours."""
+    def key(t):
+        return words(re.sub(r"(?i)\b(raf|bkfc)(?=\d)", r"\1 ", t)) - {"at", "sea", "mania"}
+    near = [x for x in listing if abs(x["ms"] - ours["startMs"]) < 2 * DAY_MS]
+    named = [x for x in near if key(x["title"]) & key(ours["title"])]
+    if named:
+        return min(named, key=lambda x: abs(x["ms"] - ours["startMs"]))
+    close = [x for x in near if abs(x["ms"] - ours["startMs"]) < DAY_MS]
+    return close[0] if len(close) == 1 else None
+
+
+def apply_listing(events, cache, now, report, promo, url, parse, hours):
+    ours = [e for e in events if e["promotion"] == promo and now - DAY_MS < e["startMs"]]
+    if not ours:
+        return 0
+    c = cache.get("_" + promo.lower()) or {}
+    if now - c.get("checked", 0) > hours * 3_600_000:
+        status, html = ufc_get(url)
+        listing = parse(html) if html else []
+        report.append(f"{promo} site: HTTP {status}, {len(listing)} start times found")
+        # keep the last good list if the site is down or its layout changed
+        c = {"checked": now, "events": listing or c.get("events", [])}
+        cache["_" + promo.lower()] = c
+    used = 0
+    for e in ours:
+        x = listing_match(e, c.get("events", []))
+        if not x:
+            report.append(f"  no time on the {promo} site for {e['title']}")
+            continue
+        report.append(f"  {e['title']} <- {x['title']}: "
+                      + dt.datetime.fromtimestamp(x["ms"] / 1000, dt.timezone.utc).strftime("%a %d %b %H:%M UTC"))
+        e["startMs"], e["timeEstimated"], e["timeSource"] = x["ms"], False, url.split("/")[2].replace("www.", "")
+        e["date"] = dt.datetime.fromtimestamp(x["ms"] / 1000, EASTERN).date().isoformat()
+        used += 1
     return used
 
 
@@ -340,6 +439,11 @@ def main():
     except Exception as err:   # extra source only: never break the start times over it
         ufc_used = 0
         report.append(f"UFC.com step failed: {err}")
+    for args in (("BKFC", BKFC_EVENTS, bkfc_listing, BKFC_CACHE_HOURS), ("RAF", RAF_SITE, raf_listing, RAF_CACHE_HOURS)):
+        try:
+            ufc_used += apply_listing(events, cache, now, report, *args)
+        except Exception as err:
+            report.append(f"{args[0]} step failed: {err}")
     try:
         os.makedirs(os.path.join(folder, "debug"), exist_ok=True)
         with open(os.path.join(folder, "debug", "ufc_times.txt"), "w") as f:
@@ -371,7 +475,7 @@ def main():
     with open(cache_path, "w") as f:
         json.dump(cache, f, indent=1, ensure_ascii=False, sort_keys=True)
     print("\n".join(report))
-    print(f"Start times: {ufc_used} from UFC.com, {confirmed} confirmed by TheSportsDB, {used} set by overrides, "
+    print(f"Start times: {ufc_used} from official sites, {confirmed} confirmed by TheSportsDB, {used} set by overrides, "
           f"{sum(1 for e in events if e.get('timeEstimated'))} still estimated")
 
 
