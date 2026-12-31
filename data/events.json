@@ -1,6 +1,6 @@
 {
- "generatedMs": 1798680649310,
- "source": "Wikipedia (CC BY-SA)",
+ "generatedMs": 1798682291685,
+ "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
    "ok": true,
@@ -14,7 +14,7 @@
   },
   "ONE": {
    "ok": true,
-   "events": 0,
+   "events": 8,
    "message": ""
   },
   "RAF": {
@@ -29,6 +29,156 @@
   }
  },
  "events": [
+  {
+   "id": "one-one-samurai-7",
+   "promotion": "ONE",
+   "title": "ONE SAMURAI 7",
+   "url": "https://www.onefc.com/events/one-samurai-7/",
+   "date": "2027-01-16",
+   "startMs": 1800086400000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Avazbek Kholmirzaev",
+     "b": "Yuya Wakamatsu",
+     "section": "Main card",
+     "weight": "Flyweight MMA",
+     "title": true,
+     "notes": "For the ONE Flyweight MMA World Championship",
+     "fa": {
+      "name": "Avazbek Kholmirzaev",
+      "url": "https://www.onefc.com/athletes/avazbek-kholmirzaev/",
+      "country": "Uzbekistan",
+      "flag": "🇺🇿",
+      "nickname": "Ninzya",
+      "record": "16-2-0",
+      "stats": {
+       "Age": "26",
+       "Height": "5 ft 9 in",
+       "Team": "Phuket Chalong MMA"
+      }
+     },
+     "fb": {
+      "name": "Yuya Wakamatsu",
+      "url": "https://www.onefc.com/athletes/yuya-wakamatsu/",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "nickname": "Little Piranha",
+      "record": "21-7-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 6 in",
+       "Reach": "68.0 in",
+       "Team": "TRIBE TOKYO MMA"
+      }
+     }
+    },
+    {
+     "a": "Hyu",
+     "b": "Kongthoranee Sor Sommai",
+     "section": "Main card",
+     "weight": "Flyweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Hyu",
+      "url": "https://www.onefc.com/athletes/hyu/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
+      "name": "Kongthoranee Sor Sommai",
+      "url": "https://www.onefc.com/athletes/kongthoranee-sor-sommai/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    },
+    {
+     "a": "Ryohei Kurosawa",
+     "b": "Koyuru Tanoue",
+     "section": "Main card",
+     "weight": "Strawweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ryohei Kurosawa",
+      "url": "https://www.onefc.com/athletes/ryohei-kurosawa/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
+      "name": "Koyuru Tanoue",
+      "url": "https://www.onefc.com/athletes/koyuru-tanoue/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Kazuteru Yamazaki",
+     "b": "Shigeki Fujii",
+     "section": "Main card",
+     "weight": "Flyweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Kazuteru Yamazaki",
+      "url": "https://www.onefc.com/athletes/kazuteru-yamazaki/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
+      "name": "Shigeki Fujii",
+      "url": "https://www.onefc.com/athletes/shigeki-fujii/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Jurai Ishii",
+     "b": "Petnamkhong Sor Maneekhot",
+     "section": "Main card",
+     "weight": "Strawweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jurai Ishii",
+      "url": "https://www.onefc.com/athletes/jurai-ishii/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
+      "name": "Petnamkhong Sor Maneekhot",
+      "url": "https://www.onefc.com/athletes/petnamkhong-mongkolpet/",
+      "country": "Laos",
+      "flag": "🇱🇦"
+     }
+    },
+    {
+     "a": "Makoto Komori",
+     "b": "Klarob NuiCafeboran",
+     "section": "Main card",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Makoto Komori",
+      "url": "https://www.onefc.com/athletes/makoto-komori/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     },
+     "fb": {
+      "name": "Klarob NuiCafeboran",
+      "url": "https://www.onefc.com/athletes/klarob-nuicafeboran/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
   {
    "id": "ufc-ufc-fight-night-rodr-guez-vs-garcia",
    "promotion": "UFC",
@@ -357,6 +507,104 @@
    "finished": false,
    "prelimsEstimated": false,
    "timeSource": "UFC.com"
+  },
+  {
+   "id": "one-the-inner-circle-44",
+   "promotion": "ONE",
+   "title": "The Inner Circle 44",
+   "url": "https://www.onefc.com/events/the-inner-circle-44/",
+   "date": "2027-01-22",
+   "startMs": 1800617400000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Yod-IQ or Pimolsri",
+     "b": "Abdulla Dayakaev",
+     "section": "Main card",
+     "weight": "Bantamweight Muay Thai",
+     "title": true,
+     "notes": "For the ONE Bantamweight Muay Thai World Championship",
+     "fa": {
+      "name": "Yod-IQ or Pimolsri",
+      "url": "https://www.onefc.com/athletes/yod-iq/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Abdulla Dayakaev",
+      "url": "https://www.onefc.com/athletes/abdulla-dayakaev/",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     }
+    },
+    {
+     "a": "Johan Ghazali",
+     "b": "Jaosuayai Mor Krungthepthonburi",
+     "section": "Main card",
+     "weight": "Flyweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Johan Ghazali",
+      "url": "https://www.onefc.com/athletes/johan-ghazali/",
+      "country": "Malaysia",
+      "flag": "🇲🇾",
+      "nickname": "Jojo Ghazali",
+      "record": "28-12-1",
+      "stats": {
+       "Age": "20",
+       "Height": "171 cm",
+       "Reach": "173 cm",
+       "Team": "Rentap Muaythai Gym"
+      }
+     },
+     "fb": {
+      "name": "Jaosuayai Mor Krungthepthonburi",
+      "url": "https://www.onefc.com/athletes/jaosuayai/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
+  {
+   "id": "one-one-friday-fights-184",
+   "promotion": "ONE",
+   "title": "ONE Friday Fights 184",
+   "url": "https://www.onefc.com/events/one-friday-fights-184/",
+   "date": "2027-01-22",
+   "startMs": 1800624600000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Suakim Pongsuphan PK",
+     "b": "Nontachai Jitmuangnon",
+     "section": "Main card",
+     "weight": "Bantamweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Suakim Pongsuphan PK",
+      "url": "https://www.onefc.com/athletes/suakim-sor-jor-tongprajin/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     },
+     "fb": {
+      "name": "Nontachai Jitmuangnon",
+      "url": "https://www.onefc.com/athletes/nontachai-jitmuangnon/",
+      "country": "Thailand",
+      "flag": "🇹🇭"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
   },
   {
    "id": "ufc-ufc-fight-night-brady-vs-bonfim",
@@ -1198,6 +1446,270 @@
    "timeSource": "bkfc.com"
   },
   {
+   "id": "one-the-inner-circle-45",
+   "promotion": "ONE",
+   "title": "The Inner Circle 45",
+   "url": "https://www.onefc.com/events/the-inner-circle-45/",
+   "date": "2027-01-29",
+   "startMs": 1801222200000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Elbek Alyshov",
+     "b": "Carlo Bumina-ang",
+     "section": "Main card",
+     "weight": "Bantamweight MMA",
+     "title": true,
+     "notes": "For the ONE Bantamweight MMA World Championship",
+     "fa": {
+      "name": "Elbek Alyshov",
+      "url": "https://www.onefc.com/athletes/elbek-alyshov/",
+      "country": "Azerbaijan",
+      "flag": "🇦🇿"
+     },
+     "fb": {
+      "name": "Carlo Bumina-ang",
+      "url": "https://www.onefc.com/athletes/carlo-bumina-ang/",
+      "country": "Philippines",
+      "flag": "🇵🇭"
+     }
+    },
+    {
+     "a": "Liu Mengyang",
+     "b": "Andre Martins",
+     "section": "Main card",
+     "weight": "Featherweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Liu Mengyang",
+      "url": "https://www.onefc.com/athletes/liu-mengyang/",
+      "country": "China",
+      "flag": "🇨🇳",
+      "nickname": "Spirit Dragon",
+      "record": "2-0-0",
+      "stats": {
+       "Age": "24",
+       "Height": "183 cm",
+       "Team": "Shunyuan Fighting Club"
+      }
+     },
+     "fb": {
+      "name": "Andre Martins",
+      "url": "https://www.onefc.com/athletes/andre-martins/",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     }
+    },
+    {
+     "a": "Yi Yuxuan",
+     "b": "Vladimir Kuzmin",
+     "section": "Main card",
+     "weight": "Bantamweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Yi Yuxuan",
+      "url": "https://www.onefc.com/athletes/yi-yuxuan/",
+      "country": "China",
+      "flag": "🇨🇳"
+     },
+     "fb": {
+      "name": "Vladimir Kuzmin",
+      "url": "https://www.onefc.com/athletes/vladimir-kuzmin/",
+      "country": "Russia",
+      "flag": "🇷🇺"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
+  {
+   "id": "one-one-friday-fights-185",
+   "promotion": "ONE",
+   "title": "ONE Friday Fights 185",
+   "url": "https://www.onefc.com/events/one-friday-fights-185/",
+   "date": "2027-01-29",
+   "startMs": 1801229400000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
+  {
+   "id": "one-one-fight-night-51",
+   "promotion": "ONE",
+   "title": "ONE Fight Night 51",
+   "url": "https://www.onefc.com/events/onefightnight51/",
+   "date": "2027-01-30",
+   "startMs": 1801274400000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Ben Tynan",
+     "b": "Marlon Godoy",
+     "section": "Main card",
+     "weight": "Heavyweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ben Tynan",
+      "url": "https://www.onefc.com/athletes/ben-tynan/",
+      "country": "Canada",
+      "flag": "🇨🇦"
+     },
+     "fb": {
+      "name": "Marlon Godoy",
+      "url": "https://www.onefc.com/athletes/marlon-godoy/",
+      "country": "Brazil",
+      "flag": "🇧🇷"
+     }
+    },
+    {
+     "a": "Helena Crevar",
+     "b": "Kendall Reusing",
+     "section": "Main card",
+     "weight": "Openweight Submission Grappling",
+     "title": true,
+     "notes": "For the ONE Openweight Submission Grappling World Championship",
+     "fa": {
+      "name": "Helena Crevar",
+      "url": "https://www.onefc.com/athletes/helena-crevar/",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "stats": {
+       "Team": "New Wave Jiu Jitsu"
+      }
+     },
+     "fb": {
+      "name": "Kendall Reusing",
+      "url": "https://www.onefc.com/athletes/kendall-reusing/"
+     }
+    },
+    {
+     "a": "Charlie Guest",
+     "b": "Gasham Mammadov",
+     "section": "Main card",
+     "weight": "Lightweight Muay Thai",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Charlie Guest",
+      "url": "https://www.onefc.com/athletes/charlie-guest/",
+      "country": "England",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+     },
+     "fb": {
+      "name": "Gasham Mammadov",
+      "url": "https://www.onefc.com/athletes/gasham-mammadov/",
+      "country": "Azerbaijan",
+      "flag": "🇦🇿"
+     }
+    },
+    {
+     "a": "Chase Mann",
+     "b": "Zhang Lipeng",
+     "section": "Main card",
+     "weight": "Welterweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Chase Mann",
+      "url": "https://www.onefc.com/athletes/chase-mann/",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Zhang Lipeng",
+      "url": "https://www.onefc.com/athletes/zhang-lipeng/",
+      "country": "China",
+      "flag": "🇨🇳",
+      "record": "35-13-2",
+      "stats": {
+       "Age": "36",
+       "Height": "5 ft 11 in",
+       "Team": "Fight Emperor"
+      }
+     }
+    },
+    {
+     "a": "Zhang Peimian",
+     "b": "Shoma Okumura",
+     "section": "Main card",
+     "weight": "Strawweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Zhang Peimian",
+      "url": "https://www.onefc.com/athletes/zhang-peimian/",
+      "country": "China",
+      "flag": "🇨🇳",
+      "record": "19-6-1",
+      "stats": {
+       "Age": "23",
+       "Height": "1.64 m",
+       "Team": "Shengli Fight Club"
+      }
+     },
+     "fb": {
+      "name": "Shoma Okumura",
+      "url": "https://www.onefc.com/athletes/shoma-okumura/",
+      "country": "Japan",
+      "flag": "🇯🇵"
+     }
+    },
+    {
+     "a": "Zhou Jiaqiang",
+     "b": "Abolfazl Alipourandi",
+     "section": "Main card",
+     "weight": "Featherweight Kickboxing",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Zhou Jiaqiang",
+      "url": "https://www.onefc.com/athletes/zhou-jiaqiang/",
+      "country": "China",
+      "flag": "🇨🇳"
+     },
+     "fb": {
+      "name": "Abolfazl Alipourandi",
+      "url": "https://www.onefc.com/athletes/abolfazl-alipourandi/",
+      "country": "Iran",
+      "flag": "🇮🇷"
+     }
+    },
+    {
+     "a": "Gilbert Nakatani",
+     "b": "Karen Ghazaryan",
+     "section": "Main card",
+     "weight": "Strawweight MMA",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Gilbert Nakatani",
+      "url": "https://www.onefc.com/athletes/gilbert-nakatani/",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Karen Ghazaryan",
+      "url": "https://www.onefc.com/athletes/karen-ghazaryan/",
+      "country": "Armenia",
+      "flag": "🇦🇲"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
+  {
    "id": "ufc-ufc-336-van-vs-kape",
    "promotion": "UFC",
    "title": "UFC 336: Van vs. Kape",
@@ -1444,9 +1956,67 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": false,
    "earlyPrelimsEstimated": false,
+   "prelimsEstimated": false,
    "timeSource": "UFC.com"
+  },
+  {
+   "id": "one-the-inner-circle-46",
+   "promotion": "ONE",
+   "title": "The Inner Circle 46",
+   "url": "https://www.onefc.com/events/the-inner-circle-46/",
+   "date": "2027-02-05",
+   "startMs": 1801827000000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Asadula Imangazaliev",
+     "b": "Ubaid Hussain",
+     "section": "Main card",
+     "weight": "Flyweight Muay Thai",
+     "title": true,
+     "notes": "For the ONE Flyweight Muay Thai World Championship",
+     "fa": {
+      "name": "Asadula Imangazaliev",
+      "url": "https://www.onefc.com/athletes/asadula-imangazaliev/",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "nickname": "The Dagestan Ninja",
+      "record": "14-0-0",
+      "stats": {
+       "Age": "23",
+       "Height": "1.80 m",
+       "Team": "Team Mehdi Zatout"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Assadulah-Hero-1200x1165-1.jpg/500px-Assadulah-Hero-1200x1165-1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Sid Laos · CC0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Ubaid Hussain",
+      "url": "https://www.onefc.com/athletes/ubaid-hussain/",
+      "country": "Pakistan",
+      "flag": "🇵🇰"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "onefc.com"
+  },
+  {
+   "id": "one-one-friday-fights-186",
+   "promotion": "ONE",
+   "title": "ONE Friday Fights 186",
+   "url": "https://www.onefc.com/events/one-friday-fights-186/",
+   "date": "2027-02-05",
+   "startMs": 1801834200000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [],
+   "finished": false,
+   "timeSource": "onefc.com"
   },
   {
    "id": "bkfc-bkfc-fight-night-palm-desert-kurdanov-vs-peralta",
@@ -2945,6 +3515,6 @@
    "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798680670255,
- "oddsCreditsLeft": "256"
+ "oddsUpdatedMs": 1798682336961,
+ "oddsCreditsLeft": "252"
 }
