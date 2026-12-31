@@ -174,7 +174,7 @@ class AppTest {
         rule.waitForIdle()
         assertTrue(android.graphics.Color.alpha(prefs.widgetColor) in 120..135)
         assertEquals("#1E88E5", hexOf(prefs.widgetColor))
-        rule.onNodeWithTag("square").performScrollTo().performTouchInput { swipe(Offset(5f, 5f), Offset(width - 1f, 1f), 200) }
+        rule.onNodeWithTag("square").performScrollTo().performTouchInput { swipe(center, Offset(width - 1f, 1f), 200) }
         rule.onNodeWithTag("hue").performScrollTo().performTouchInput { click(Offset(width / 3f, height / 2f)) }
         rule.waitForIdle()
         val hsv = FloatArray(3).also { android.graphics.Color.colorToHSV(prefs.widgetColor, it) }
