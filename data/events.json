@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798674984395,
+ "generatedMs": 1798680649310,
  "source": "Wikipedia (CC BY-SA)",
  "health": {
   "UFC": {
@@ -86,7 +86,7 @@
       "url": "https://en.wikipedia.org/wiki/Daniel_Rodriguez_%28fighter%29",
       "record": "20-6-0",
       "stats": {
-       "Age": "39",
+       "Age": "40",
        "Height": "6 ft 0 in",
        "Reach": "74 in",
        "Team": "Syndicate MMA"
@@ -129,7 +129,7 @@
       "url": "https://en.wikipedia.org/wiki/Chidi_Njokuani",
       "record": "26-12-0",
       "stats": {
-       "Age": "37",
+       "Age": "38",
        "Height": "6 ft 3 in",
        "Reach": "80 in",
        "Team": "Sergio Penha BJJ"
@@ -355,7 +355,8 @@
     }
    ],
    "finished": false,
-   "prelimsEstimated": true
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "ufc-ufc-fight-night-brady-vs-bonfim",
@@ -365,7 +366,7 @@
    "date": "2027-01-23",
    "startMs": 1800752400000,
    "timeEstimated": false,
-   "prelimsMs": null,
+   "prelimsMs": 1800741600000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -659,174 +660,9 @@
      }
     }
    ],
-   "finished": false
-  },
-  {
-   "id": "bkfc-bkfc-98-at-sea-stewart-vs-duran",
-   "promotion": "BKFC",
-   "title": "BKFC 98 at Sea: Stewart vs. Duran",
-   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_98_at_Sea%3A_Stewart_vs._Duran",
-   "date": "2027-01-23",
-   "startMs": 1800752400000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Kai Stewart",
-     "b": "Bryan Duran",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": true,
-     "notes": "For the BKFC Featherweight Championship.",
-     "fa": {
-      "name": "Kai Stewart",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Kai_Stewart",
-      "record": "1-0-0",
-      "stats": {
-       "Age": "26",
-       "Height": "5 ft 8 in",
-       "Team": "Flow State Athletics/Eaglestone Boxing club"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/KaiStewart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: Come ON, Now! The Podcast · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Bryan Duran",
-      "country": "Cuba",
-      "flag": "🇨🇺"
-     }
-    },
-    {
-     "a": "George Thorpe",
-     "b": "Josh Kuhne",
-     "section": "Main card",
-     "weight": "Welterweight 75 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "George Thorpe",
-      "country": "United Kingdom",
-      "flag": "🇬🇧"
-     },
-     "fb": {
-      "name": "Josh Kuhne",
-      "country": "Australia",
-      "flag": "🇦🇺"
-     }
-    },
-    {
-     "a": "Nathan Rivera",
-     "b": "Brandon Meneses",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Nathan Rivera",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Brandon Meneses",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Julio Perez Rodriguez",
-     "b": "Gabriel Mota",
-     "section": "Main card",
-     "weight": "Ironweight 102 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Julio Perez Rodriguez",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Gabriel Mota",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Ramiro Figueroa",
-     "b": "Mick Whitehead",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Ramiro Figueroa",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Mick Whitehead",
-      "country": "Australia",
-      "flag": "🇦🇺"
-     }
-    },
-    {
-     "a": "Famez",
-     "b": "Josh Marer",
-     "section": "Main card",
-     "weight": "Lightweight 70 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Famez",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Josh Marer",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Joey Gambino",
-     "b": "Matt Denning",
-     "section": "Main card",
-     "weight": "Featherweight 66 kg",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Joey Gambino",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Matt Denning",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    },
-    {
-     "a": "Cole Ferrell",
-     "b": "Robert Armas",
-     "section": "Main card",
-     "weight": "Lightweight 70 kg",
-     "title": false,
-     "notes": "|}",
-     "fa": {
-      "name": "Cole Ferrell",
-      "country": "United States",
-      "flag": "🇺🇸"
-     },
-     "fb": {
-      "name": "Robert Armas",
-      "country": "United States",
-      "flag": "🇺🇸"
-     }
-    }
-   ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "raf-raf-17-tsarukyan-vs-cejudo",
@@ -835,7 +671,7 @@
    "url": "https://en.wikipedia.org/wiki/RAF_17",
    "date": "2027-01-23",
    "startMs": 1800752400000,
-   "timeEstimated": true,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1190,7 +1026,176 @@
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "timeSource": "realamericanfreestyle.com"
+  },
+  {
+   "id": "bkfc-bkfc-98-at-sea-stewart-vs-duran",
+   "promotion": "BKFC",
+   "title": "BKFC 98 at Sea: Stewart vs. Duran",
+   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_98_at_Sea%3A_Stewart_vs._Duran",
+   "date": "2027-01-23",
+   "startMs": 1800756000000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Kai Stewart",
+     "b": "Bryan Duran",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": true,
+     "notes": "For the BKFC Featherweight Championship.",
+     "fa": {
+      "name": "Kai Stewart",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Kai_Stewart",
+      "record": "1-0-0",
+      "stats": {
+       "Age": "26",
+       "Height": "5 ft 8 in",
+       "Team": "Flow State Athletics/Eaglestone Boxing club"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/KaiStewart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Come ON, Now! The Podcast · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Bryan Duran",
+      "country": "Cuba",
+      "flag": "🇨🇺"
+     }
+    },
+    {
+     "a": "George Thorpe",
+     "b": "Josh Kuhne",
+     "section": "Main card",
+     "weight": "Welterweight 75 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "George Thorpe",
+      "country": "United Kingdom",
+      "flag": "🇬🇧"
+     },
+     "fb": {
+      "name": "Josh Kuhne",
+      "country": "Australia",
+      "flag": "🇦🇺"
+     }
+    },
+    {
+     "a": "Nathan Rivera",
+     "b": "Brandon Meneses",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nathan Rivera",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Brandon Meneses",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Julio Perez Rodriguez",
+     "b": "Gabriel Mota",
+     "section": "Main card",
+     "weight": "Ironweight 102 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Julio Perez Rodriguez",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Gabriel Mota",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Ramiro Figueroa",
+     "b": "Mick Whitehead",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ramiro Figueroa",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Mick Whitehead",
+      "country": "Australia",
+      "flag": "🇦🇺"
+     }
+    },
+    {
+     "a": "Famez",
+     "b": "Josh Marer",
+     "section": "Main card",
+     "weight": "Lightweight 70 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Famez",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Josh Marer",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Joey Gambino",
+     "b": "Matt Denning",
+     "section": "Main card",
+     "weight": "Featherweight 66 kg",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Joey Gambino",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Matt Denning",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    },
+    {
+     "a": "Cole Ferrell",
+     "b": "Robert Armas",
+     "section": "Main card",
+     "weight": "Lightweight 70 kg",
+     "title": false,
+     "notes": "|}",
+     "fa": {
+      "name": "Cole Ferrell",
+      "country": "United States",
+      "flag": "🇺🇸"
+     },
+     "fb": {
+      "name": "Robert Armas",
+      "country": "United States",
+      "flag": "🇺🇸"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "bkfc.com"
   },
   {
    "id": "ufc-ufc-336-van-vs-kape",
@@ -1198,10 +1203,10 @@
    "title": "UFC 336: Van vs. Kape",
    "url": "https://en.wikipedia.org/wiki/UFC_336",
    "date": "2027-01-30",
-   "startMs": 1801369800000,
+   "startMs": 1801357200000,
    "timeEstimated": false,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
+   "prelimsMs": 1801350000000,
+   "earlyPrelimsMs": 1801342800000,
    "bouts": [
     {
      "a": "Joshua Van",
@@ -1438,7 +1443,10 @@
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "earlyPrelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "bkfc-bkfc-fight-night-palm-desert-kurdanov-vs-peralta",
@@ -1446,8 +1454,8 @@
    "title": "BKFC Fight Night Palm Desert: Kurdanov vs. Peralta",
    "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_Fight_Night_Palm_Desert%3A_Kurdanov_vs._Peralta",
    "date": "2027-02-05",
-   "startMs": 1801875600000,
-   "timeEstimated": true,
+   "startMs": 1801879200000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -1632,7 +1640,8 @@
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "timeSource": "bkfc.com"
   },
   {
    "id": "ufc-ufc-fight-night-salkilld-vs-saint-denis",
@@ -1640,9 +1649,9 @@
    "title": "UFC Fight Night: Salkilld vs. Saint Denis",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Salkilld_vs._Saint_Denis",
    "date": "2027-02-07",
-   "startMs": 1801965600000,
-   "timeEstimated": true,
-   "prelimsMs": null,
+   "startMs": 1801962000000,
+   "timeEstimated": false,
+   "prelimsMs": 1801951200000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -1861,384 +1870,18 @@
      }
     }
    ],
-   "finished": false
-  },
-  {
-   "id": "raf-raf-18-dvalishvili-vs-johnson",
-   "promotion": "RAF",
-   "title": "RAF 18: Dvalishvili vs. Johnson",
-   "url": "https://en.wikipedia.org/wiki/RAF_18",
-   "date": "2027-02-13",
-   "startMs": 1802563200000,
-   "timeEstimated": false,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Merab Dvalishvili",
-     "b": "Demetrious Johnson",
-     "section": "Main card",
-     "weight": "Lightweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Merab Dvalishvili",
-      "country": "Georgia",
-      "flag": "🇬🇪",
-      "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili",
-      "record": "21-6-0",
-      "stats": {
-       "Age": "35",
-       "Height": "5 ft 5 in",
-       "Team": "Serra-Longo Fight Team"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg/500px-Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Margo Martin · Public domain (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Demetrious Johnson",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Demetrious_Johnson",
-      "nickname": "Mighty Mouse",
-      "record": "25-4-1",
-      "stats": {
-       "Age": "40",
-       "Height": "5 ft 3 in",
-       "Reach": "66 in",
-       "Team": "Evolve MMA"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Ciryl Gane",
-     "b": "Cain Velasquez",
-     "section": "Main card",
-     "weight": "Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Ciryl Gane",
-      "country": "France",
-      "flag": "🇫🇷",
-      "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
-      "nickname": "Bon Gamin (Good Kid)",
-      "record": "15-2-0",
-      "stats": {
-       "Age": "36",
-       "Height": "6 ft 5 in",
-       "Reach": "81 in",
-       "Team": "MMA Factory"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_64%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Cain Velasquez",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Cain_Velasquez",
-      "record": "14-3-0",
-      "stats": {
-       "Age": "44",
-       "Height": "6 ft 1 in",
-       "Reach": "77 in",
-       "Team": "American Kickboxing Academy"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cain_Velasquez.jpg/500px-Cain_Velasquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: The Doppelganger (talk) (Adam Etheridge) · CC BY-SA 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Julianna Peña",
-     "b": "Cris Cyborg",
-     "section": "Main card",
-     "weight": "Women's Catchweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Julianna Peña",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Julianna_Pe%C3%B1a",
-      "record": "12-6-0",
-      "stats": {
-       "Age": "37",
-       "Height": "5ft 7in",
-       "Team": "Gregory Boxing & Muay Thai"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg/500px-Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Cris Cyborg",
-      "country": "Brazil",
-      "flag": "🇧🇷",
-      "url": "https://en.wikipedia.org/wiki/Cris_Cyborg",
-      "nickname": "Cyborg",
-      "record": "30-2-0",
-      "stats": {
-       "Age": "41",
-       "Height": "5 ft 8 in",
-       "Reach": "68 in (173 cm)",
-       "Team": "Kings MMA"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
-     },
-     "pred": {
-      "fav": "b",
-      "pctA": 46,
-      "pctB": 54,
-      "oddsA": 2.0,
-      "oddsB": 1.71,
-      "tier": "Pick'em",
-      "why": "",
-      "crowd": "Average of 1 bookmaker",
-      "source": "Bookmaker odds"
-     }
-    },
-    {
-     "a": "Kennedy Blades",
-     "b": "Aspen Ladd",
-     "section": "Main card",
-     "weight": "Women's Middleweight",
-     "title": true,
-     "notes": "For the RAF Women's Middleweight Championship.",
-     "fa": {
-      "name": "Kennedy Blades",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
-      "stats": {
-       "Age": "23",
-       "Height": "5 ft 11 in"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Aspen Ladd",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Aspen_Ladd",
-      "record": "12-5-0",
-      "stats": {
-       "Age": "31",
-       "Height": "5 ft 6 in",
-       "Team": "MMAGOLD"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aspen_Ladd_UFC229_weigh-in.jpg/500px-Aspen_Ladd_UFC229_weigh-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
-     }
-    }
-   ],
-   "finished": false
-  },
-  {
-   "id": "ufc-ufc-fight-night-pyfer-vs-nickal",
-   "promotion": "UFC",
-   "title": "UFC Fight Night: Pyfer vs. Nickal",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal",
-   "date": "2027-02-13",
-   "startMs": 1802566800000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Joe Pyfer",
-     "b": "Bo Nickal",
-     "section": "Main card",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Joe Pyfer",
-      "url": "https://en.wikipedia.org/wiki/Joe_Pyfer",
-      "record": "16-3-0",
-      "stats": {
-       "Age": "30",
-       "Height": "6 ft 1 in",
-       "Reach": "75 in",
-       "Team": "Marquez MMA/Webb Fitness & MMA"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/JoePyfer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: Checkin' Ringside · CC BY 4.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Bo Nickal",
-      "url": "https://en.wikipedia.org/wiki/Bo_Nickal",
-      "record": "9-1-0",
-      "stats": {
-       "Age": "30",
-       "Height": "6 ft 1 in",
-       "Reach": "75 in",
-       "Team": "American Top Team"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bo_Nickal_%2852791819473%29.jpg/500px-Bo_Nickal_%2852791819473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Noah Riffe · Public domain (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Cody Garbrandt",
-     "b": "Carlos Vera",
-     "section": "Main card",
-     "weight": "Bantamweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Cody Garbrandt",
-      "url": "https://en.wikipedia.org/wiki/Cody_Garbrandt",
-      "nickname": "No Love",
-      "record": "15-8-0",
-      "stats": {
-       "Age": "35",
-       "Height": "5 ft 7 in",
-       "Reach": "65+1/2 in",
-       "Team": "Xtreme Couture"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cody_Garbrandt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Carlos Vera",
-      "record": "12-4-0"
-     }
-    },
-    {
-     "a": "Manon Fiorot",
-     "b": "Wang Cong",
-     "section": "Main card",
-     "weight": "Women's Flyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Manon Fiorot",
-      "url": "https://en.wikipedia.org/wiki/Manon_Fiorot",
-      "record": "13-3-0",
-      "stats": {
-       "Age": "36",
-       "Height": "5 ft 7 in",
-       "Reach": "65 in",
-       "Team": "Maccabi Nice"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg/500px-MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Lucie Bertaud · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Wang Cong",
-      "url": "https://en.wikipedia.org/wiki/Wang_Cong",
-      "nickname": "The Joker",
-      "record": "10-2-0",
-      "stats": {
-       "Age": "34",
-       "Height": "5 ft 7 in",
-       "Team": "Team Alpha Male"
-      }
-     }
-    },
-    {
-     "a": "Jovan Leka",
-     "b": "Thomas Petersen",
-     "section": "Main card",
-     "weight": "Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Jovan Leka",
-      "record": "14-2-0"
-     },
-     "fb": {
-      "name": "Thomas Petersen",
-      "record": "12-5-0"
-     }
-    },
-    {
-     "a": "Taner Trembley",
-     "b": "Manolo Zecchini",
-     "section": "Main card",
-     "weight": "Featherweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Taner Trembley",
-      "record": "7-1-0"
-     },
-     "fb": {
-      "name": "Manolo Zecchini",
-      "record": "11-5-0"
-     }
-    },
-    {
-     "a": "Mitch Raposo",
-     "b": "Alex Perez",
-     "section": "Main card",
-     "weight": "Flyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Mitch Raposo",
-      "record": "12-3-0"
-     },
-     "fb": {
-      "name": "Alex Perez",
-      "url": "https://en.wikipedia.org/wiki/Alex_Perez_%28fighter%29",
-      "record": "26-11-0",
-      "stats": {
-       "Age": "34",
-       "Height": "5 ft 6 in",
-       "Reach": "65 in",
-       "Team": "Team Oyama"
-      }
-     }
-    },
-    {
-     "a": "Sean King III",
-     "b": "Ollie Schmid",
-     "section": "Main card",
-     "weight": "Featherweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Sean King III",
-      "record": "7-0-0"
-     },
-     "fb": {
-      "name": "Ollie Schmid",
-      "record": "5-3-0"
-     }
-    },
-    {
-     "a": "Cezary Oleksiejczuk",
-     "b": "Ryan Loder",
-     "section": "Main card",
-     "weight": "Middleweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Cezary Oleksiejczuk",
-      "record": "17-3-0"
-     },
-     "fb": {
-      "name": "Ryan Loder",
-      "record": "8-3-0"
-     }
-    }
-   ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "bkfc-bkfc-99-sheffield-bonner-vs-franco",
    "promotion": "BKFC",
    "title": "BKFC 99 Sheffield: Bonner vs. Franco",
    "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_99_Sheffield%3A_Bonner_vs._Franco",
-   "date": "2027-02-14",
-   "startMs": 1802635200000,
-   "timeEstimated": true,
+   "date": "2027-02-13",
+   "startMs": 1802548800000,
+   "timeEstimated": false,
    "prelimsMs": null,
    "earlyPrelimsMs": null,
    "bouts": [
@@ -2460,7 +2103,378 @@
      }
     }
    ],
+   "finished": false,
+   "timeSource": "bkfc.com"
+  },
+  {
+   "id": "raf-raf-18-dvalishvili-vs-johnson",
+   "promotion": "RAF",
+   "title": "RAF 18: Dvalishvili vs. Johnson",
+   "url": "https://en.wikipedia.org/wiki/RAF_18",
+   "date": "2027-02-13",
+   "startMs": 1802563200000,
+   "timeEstimated": true,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Merab Dvalishvili",
+     "b": "Demetrious Johnson",
+     "section": "Main card",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Merab Dvalishvili",
+      "country": "Georgia",
+      "flag": "🇬🇪",
+      "url": "https://en.wikipedia.org/wiki/Merab_Dvalishvili",
+      "record": "21-6-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 5 in",
+       "Team": "Serra-Longo Fight Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg/500px-Merab_Dvalishvili_at_UFC_316_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Margo Martin · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Demetrious Johnson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Demetrious_Johnson",
+      "nickname": "Mighty Mouse",
+      "record": "25-4-1",
+      "stats": {
+       "Age": "40",
+       "Height": "5 ft 3 in",
+       "Reach": "66 in",
+       "Team": "Evolve MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Demetrious_Johnson_2024.png/500px-Demetrious_Johnson_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Onlyfans · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Ciryl Gane",
+     "b": "Cain Velasquez",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Ciryl Gane",
+      "country": "France",
+      "flag": "🇫🇷",
+      "url": "https://en.wikipedia.org/wiki/Ciryl_Gane",
+      "nickname": "Bon Gamin (Good Kid)",
+      "record": "15-2-0",
+      "stats": {
+       "Age": "36",
+       "Height": "6 ft 5 in",
+       "Reach": "81 in",
+       "Team": "MMA Factory"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_64%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The White House · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cain Velasquez",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Cain_Velasquez",
+      "record": "14-3-0",
+      "stats": {
+       "Age": "44",
+       "Height": "6 ft 1 in",
+       "Reach": "77 in",
+       "Team": "American Kickboxing Academy"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cain_Velasquez.jpg/500px-Cain_Velasquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: The Doppelganger (talk) (Adam Etheridge) · CC BY-SA 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Julianna Peña",
+     "b": "Cris Cyborg",
+     "section": "Main card",
+     "weight": "Women's Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Julianna Peña",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Julianna_Pe%C3%B1a",
+      "record": "12-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "5ft 7in",
+       "Team": "Gregory Boxing & Muay Thai"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg/500px-Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_-_YouTube_-_0_23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Cris Cyborg",
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "url": "https://en.wikipedia.org/wiki/Cris_Cyborg",
+      "nickname": "Cyborg",
+      "record": "30-2-0",
+      "stats": {
+       "Age": "41",
+       "Height": "5 ft 8 in",
+       "Reach": "68 in (173 cm)",
+       "Team": "Kings MMA"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cris_Cyborg_-_SDCC_2023.jpg/500px-Cris_Cyborg_-_SDCC_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Kevin Paul · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "pred": {
+      "fav": "b",
+      "pctA": 46,
+      "pctB": 54,
+      "oddsA": 2.0,
+      "oddsB": 1.71,
+      "tier": "Pick'em",
+      "why": "",
+      "crowd": "Average of 1 bookmaker",
+      "source": "Bookmaker odds"
+     }
+    },
+    {
+     "a": "Kennedy Blades",
+     "b": "Aspen Ladd",
+     "section": "Main card",
+     "weight": "Women's Middleweight",
+     "title": true,
+     "notes": "For the RAF Women's Middleweight Championship.",
+     "fa": {
+      "name": "Kennedy Blades",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kennedy_Blades",
+      "stats": {
+       "Age": "23",
+       "Height": "5 ft 11 in"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kennedy_Blades_at_the_2025_Zagreb_Open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Wrestling Time · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Aspen Ladd",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Aspen_Ladd",
+      "record": "12-5-0",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 6 in",
+       "Team": "MMAGOLD"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aspen_Ladd_UFC229_weigh-in.jpg/500px-Aspen_Ladd_UFC229_weigh-in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: MMAnytt · CC BY 3.0 (Wikimedia Commons)"
+     }
+    }
+   ],
    "finished": false
+  },
+  {
+   "id": "ufc-ufc-fight-night-pyfer-vs-nickal",
+   "promotion": "UFC",
+   "title": "UFC Fight Night: Pyfer vs. Nickal",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Pyfer_vs._Nickal",
+   "date": "2027-02-13",
+   "startMs": 1802566800000,
+   "timeEstimated": false,
+   "prelimsMs": 1802556000000,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Joe Pyfer",
+     "b": "Bo Nickal",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Joe Pyfer",
+      "url": "https://en.wikipedia.org/wiki/Joe_Pyfer",
+      "record": "16-3-0",
+      "stats": {
+       "Age": "30",
+       "Height": "6 ft 1 in",
+       "Reach": "75 in",
+       "Team": "Marquez MMA/Webb Fitness & MMA"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/JoePyfer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: Checkin' Ringside · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Bo Nickal",
+      "url": "https://en.wikipedia.org/wiki/Bo_Nickal",
+      "record": "9-1-0",
+      "stats": {
+       "Age": "30",
+       "Height": "6 ft 1 in",
+       "Reach": "75 in",
+       "Team": "American Top Team"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bo_Nickal_%2852791819473%29.jpg/500px-Bo_Nickal_%2852791819473%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Noah Riffe · Public domain (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Cody Garbrandt",
+     "b": "Carlos Vera",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cody Garbrandt",
+      "url": "https://en.wikipedia.org/wiki/Cody_Garbrandt",
+      "nickname": "No Love",
+      "record": "15-8-0",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 7 in",
+       "Reach": "65+1/2 in",
+       "Team": "Xtreme Couture"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Cody_Garbrandt.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: MiggyTube TV · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Carlos Vera",
+      "record": "12-4-0"
+     }
+    },
+    {
+     "a": "Manon Fiorot",
+     "b": "Wang Cong",
+     "section": "Main card",
+     "weight": "Women's Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Manon Fiorot",
+      "url": "https://en.wikipedia.org/wiki/Manon_Fiorot",
+      "record": "13-3-0",
+      "stats": {
+       "Age": "36",
+       "Height": "5 ft 7 in",
+       "Reach": "65 in",
+       "Team": "Maccabi Nice"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg/500px-MANON_FIOROT_ET_ALDRIC_CASSATA%2C_LE_COUPLE_GOAL_DU_MMA_-_MMA_EXTRA_ROUND_-22_-_YouTube_-_0-28-31_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Lucie Bertaud · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Wang Cong",
+      "url": "https://en.wikipedia.org/wiki/Wang_Cong",
+      "nickname": "The Joker",
+      "record": "10-2-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 7 in",
+       "Team": "Team Alpha Male"
+      }
+     }
+    },
+    {
+     "a": "Jovan Leka",
+     "b": "Thomas Petersen",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Jovan Leka",
+      "record": "14-2-0"
+     },
+     "fb": {
+      "name": "Thomas Petersen",
+      "record": "12-5-0"
+     }
+    },
+    {
+     "a": "Taner Trembley",
+     "b": "Manolo Zecchini",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Taner Trembley",
+      "record": "7-1-0"
+     },
+     "fb": {
+      "name": "Manolo Zecchini",
+      "record": "11-5-0"
+     }
+    },
+    {
+     "a": "Mitch Raposo",
+     "b": "Alex Perez",
+     "section": "Main card",
+     "weight": "Flyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Mitch Raposo",
+      "record": "12-3-0"
+     },
+     "fb": {
+      "name": "Alex Perez",
+      "url": "https://en.wikipedia.org/wiki/Alex_Perez_%28fighter%29",
+      "record": "26-11-0",
+      "stats": {
+       "Age": "34",
+       "Height": "5 ft 6 in",
+       "Reach": "65 in",
+       "Team": "Team Oyama"
+      }
+     }
+    },
+    {
+     "a": "Sean King III",
+     "b": "Ollie Schmid",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Sean King III",
+      "record": "7-0-0"
+     },
+     "fb": {
+      "name": "Ollie Schmid",
+      "record": "5-3-0"
+     }
+    },
+    {
+     "a": "Cezary Oleksiejczuk",
+     "b": "Ryan Loder",
+     "section": "Main card",
+     "weight": "Middleweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Cezary Oleksiejczuk",
+      "record": "17-3-0"
+     },
+     "fb": {
+      "name": "Ryan Loder",
+      "record": "8-3-0"
+     }
+    }
+   ],
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "ufc-ufc-337-strickland-vs-imavov-2",
@@ -2468,9 +2482,9 @@
    "title": "UFC 337: Strickland vs. Imavov 2",
    "url": "https://en.wikipedia.org/wiki/UFC_337",
    "date": "2027-02-20",
-   "startMs": 1803184200000,
+   "startMs": 1803171600000,
    "timeEstimated": false,
-   "prelimsMs": null,
+   "prelimsMs": 1803164400000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -2806,7 +2820,54 @@
      }
     }
    ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
+  },
+  {
+   "id": "bkfc-bkfc-knucklemania-vii",
+   "promotion": "BKFC",
+   "title": "BKFC KnuckleMania VII",
+   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_KnuckleMania_VII",
+   "date": "2027-02-27",
+   "startMs": 1803772800000,
+   "timeEstimated": false,
+   "prelimsMs": null,
+   "earlyPrelimsMs": null,
+   "bouts": [
+    {
+     "a": "Leonardo Perdomo",
+     "b": "Ben Rothwell",
+     "section": "Main card",
+     "weight": "Heavyweight 120 kg",
+     "title": true,
+     "notes": "For the vacant BKFC Heavyweight Championship.",
+     "fa": {
+      "name": "Leonardo Perdomo",
+      "country": "Cuba",
+      "flag": "🇨🇺",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Leonardo_Perdomo_in_2025.jpg/500px-Leonardo_Perdomo_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoCredit": "Photo: Come ON, Now! The Podcast · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Ben Rothwell",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Ben_Rothwell",
+      "record": "39-14-0",
+      "stats": {
+       "Age": "45",
+       "Height": "6 ft 4 in",
+       "Reach": "81 in",
+       "Team": "Roufusport"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ben_Rothwell_BKFC.jpg/500px-Ben_Rothwell_BKFC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Mike07754 · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    }
+   ],
+   "finished": false,
+   "timeSource": "bkfc.com"
   },
   {
    "id": "ufc-ufc-fight-night-fiziev-vs-ribovics",
@@ -2814,9 +2875,9 @@
    "title": "UFC Fight Night: Fiziev vs. Ribovics",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Fiziev_vs._Ribovics",
    "date": "2027-02-27",
-   "startMs": 1803787200000,
+   "startMs": 1803776400000,
    "timeEstimated": false,
-   "prelimsMs": null,
+   "prelimsMs": 1803765600000,
    "earlyPrelimsMs": null,
    "bouts": [
     {
@@ -2864,51 +2925,9 @@
      }
     }
    ],
-   "finished": false
-  },
-  {
-   "id": "bkfc-bkfc-knucklemania-vii",
-   "promotion": "BKFC",
-   "title": "BKFC KnuckleMania VII",
-   "url": "https://en.wikipedia.org/wiki/2027_in_Bare_Knuckle_Fighting_Championship#BKFC_KnuckleMania_VII",
-   "date": "2027-02-28",
-   "startMs": 1803862800000,
-   "timeEstimated": true,
-   "prelimsMs": null,
-   "earlyPrelimsMs": null,
-   "bouts": [
-    {
-     "a": "Leonardo Perdomo",
-     "b": "Ben Rothwell",
-     "section": "Main card",
-     "weight": "Heavyweight 120 kg",
-     "title": true,
-     "notes": "For the vacant BKFC Heavyweight Championship.",
-     "fa": {
-      "name": "Leonardo Perdomo",
-      "country": "Cuba",
-      "flag": "🇨🇺",
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Leonardo_Perdomo_in_2025.jpg/500px-Leonardo_Perdomo_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoCredit": "Photo: Come ON, Now! The Podcast · CC BY 3.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Ben Rothwell",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Ben_Rothwell",
-      "record": "39-14-0",
-      "stats": {
-       "Age": "45",
-       "Height": "6 ft 4 in",
-       "Reach": "81 in",
-       "Team": "Roufusport"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ben_Rothwell_BKFC.jpg/500px-Ben_Rothwell_BKFC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Mike07754 · CC BY-SA 4.0 (Wikimedia Commons)"
-     }
-    }
-   ],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   },
   {
    "id": "ufc-ufc-fight-night-301",
@@ -2917,13 +2936,15 @@
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_301",
    "date": "2027-03-06",
    "startMs": 1804381200000,
-   "timeEstimated": true,
-   "prelimsMs": null,
+   "timeEstimated": false,
+   "prelimsMs": 1804370400000,
    "earlyPrelimsMs": null,
    "bouts": [],
-   "finished": false
+   "finished": false,
+   "prelimsEstimated": false,
+   "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798675001631,
- "oddsCreditsLeft": "258"
+ "oddsUpdatedMs": 1798680670255,
+ "oddsCreditsLeft": "256"
 }

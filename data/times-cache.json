@@ -1,4 +1,42 @@
 {
+ "_bkfc": {
+  "checked": 1798680670390,
+  "events": [
+   {
+    "ms": 1800756000000,
+    "title": "BKFC 98 AT SEA STEWART vs DURAN"
+   },
+   {
+    "ms": 1801879200000,
+    "title": "BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA"
+   },
+   {
+    "ms": 1802548800000,
+    "title": "BKFC 99 SHEFFIELD BONNER vs FRANCO"
+   },
+   {
+    "ms": 1803772800000,
+    "title": "BKFC KNUCKLEMANIA VII"
+   },
+   {
+    "ms": 1805583600000,
+    "title": "BKFC 100"
+   },
+   {
+    "ms": 1809799200000,
+    "title": "THE ONLY CARD THAT PAYS FOR ITS OWN SEAT"
+   }
+  ]
+ },
+ "_raf": {
+  "checked": 1798680670390,
+  "events": [
+   {
+    "ms": 1800752400000,
+    "title": "RAF17"
+   }
+  ]
+ },
  "_ufc_com": {
   "cards": [
    {
@@ -47,7 +85,7 @@
      "main": 1803171600000,
      "prelims": 1803164400000
     },
-    "title": "Strickland vs Imavov",
+    "title": "Strickland vs Imavov 2",
     "url": "https://www.ufc.com/event/ufc-337"
    },
    {
@@ -55,7 +93,7 @@
      "main": 1803776400000,
      "prelims": 1803765600000
     },
-    "title": "TBD vs TBD",
+    "title": "Fiziev vs Ribovics",
     "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
    },
    {
@@ -134,6 +172,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    }
   ],
-  "checked": 1797209472784
+  "checked": 1798680670390
  }
 }

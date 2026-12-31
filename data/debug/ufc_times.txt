@@ -1,1 +1,17 @@
-
+UFC.com events list: HTTP 200, 16 events found
+  UFC Fight Night: Rodríguez vs. Garcia <- See these athletes in action at  UFC Fight Night: main Sun 17 Jan 01:00 UTC, prelims Sat 16 Jan 22:00 UTC
+  UFC Fight Night: Brady vs. Bonfim <- Brady vs Bonfim: main Sun 24 Jan 01:00 UTC, prelims Sat 23 Jan 22:00 UTC
+  UFC 336: Van vs. Kape <- Van vs Kape: early Sat 30 Jan 21:00 UTC, main Sun 31 Jan 01:00 UTC, prelims Sat 30 Jan 23:00 UTC
+  UFC Fight Night: Salkilld vs. Saint Denis <- Salkilld vs Saint Denis: main Sun 07 Feb 01:00 UTC, prelims Sat 06 Feb 22:00 UTC
+  UFC Fight Night: Pyfer vs. Nickal <- Pyfer vs Nickal: main Sun 14 Feb 01:00 UTC, prelims Sat 13 Feb 22:00 UTC
+  UFC 337: Strickland vs. Imavov 2 <- Strickland vs Imavov 2: main Sun 21 Feb 01:00 UTC, prelims Sat 20 Feb 23:00 UTC
+  UFC Fight Night: Fiziev vs. Ribovics <- Fiziev vs Ribovics: main Sun 28 Feb 01:00 UTC, prelims Sat 27 Feb 22:00 UTC
+  UFC Fight Night 301 <- TBD vs TBD: main Sun 07 Mar 01:00 UTC, prelims Sat 06 Mar 22:00 UTC
+BKFC site: HTTP 200, 6 start times found
+  BKFC 98 at Sea: Stewart vs. Duran <- BKFC 98 AT SEA STEWART vs DURAN: Sun 24 Jan 02:00 UTC
+  BKFC Fight Night Palm Desert: Kurdanov vs. Peralta <- BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA: Sat 06 Feb 02:00 UTC
+  BKFC 99 Sheffield: Bonner vs. Franco <- BKFC 99 SHEFFIELD BONNER vs FRANCO: Sat 13 Feb 20:00 UTC
+  BKFC KnuckleMania VII <- BKFC KNUCKLEMANIA VII: Sun 28 Feb 00:00 UTC
+RAF site: HTTP 200, 1 start times found
+  RAF 17: Tsarukyan vs. Cejudo <- RAF17: Sun 24 Jan 01:00 UTC
+  no time on the RAF site for RAF 18: Dvalishvili vs. Johnson
