@@ -189,7 +189,7 @@ def apply_odds(path, report_path, fights, remaining, fetched_ms):
                         and abs(when - estimate) <= TRUST_WINDOW_MS:
                     main_card_times.append(when)
                 break
-        if main_card_times:
+        if main_card_times and event.get("timeSource") != "onefc.com":
             # bookmakers' start time for the main card replaces our estimate (times.py runs next and wins)
             event["startMs"] = min(main_card_times)
 

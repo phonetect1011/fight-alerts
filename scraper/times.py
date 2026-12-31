@@ -8,6 +8,7 @@ the estimate with a confirmed time, in this order:
   1. data/time-overrides.json  - times you type in yourself (always wins)
   2. UFC.com (UFC events only) - the official events page gives the exact start of the main card,
                                  prelims and early prelims. Wins over everything except overrides
+     ONE events arrive from wiki.py with onefc.com's own times
      BKFC.com and RAF's site do the same for their events (BKFC's times also fix wrong dates)
   3. TheSportsDB               - free sports API (shared key "123"); its time is when the
                                  event starts (first fight), in UTC. If that's hours before
@@ -412,7 +413,7 @@ def main():
     # also look at the day before/after (UTC dates can differ from the local date)
     confirmed = 0
     for e in events:
-        if not e.get("date"):
+        if not e.get("date") or e.get("timeSource") == "onefc.com":   # already the official time
             continue
         d0 = dt.date.fromisoformat(e["date"])
         candidates = []

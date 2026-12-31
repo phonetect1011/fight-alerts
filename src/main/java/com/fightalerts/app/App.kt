@@ -748,6 +748,8 @@ fun promoColor(p: String): Color = when (p) {
 
 fun withFlag(f: Fighter): String = if (f.flag.isNotBlank()) "${f.flag} ${f.name}" else f.name
 
+fun siteName(url: String) = if ("onefc.com" in url) "onefc.com" else "Wikipedia"
+
 fun openUrl(ctx: Context, url: String) {
     try {
         ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
@@ -1158,7 +1160,7 @@ fun EventCard(e: FightEvent, now: Long, followed: Set<String>, showResults: Bool
                     }
                     if (e.url.isNotBlank()) {
                         TextButton(onClick = { openUrl(ctx, e.url) }) {
-                            Text("Open event on Wikipedia", color = RED)
+                            Text("Open event on ${siteName(e.url)}", color = RED)
                         }
                     }
                 }
@@ -1519,7 +1521,7 @@ fun FighterSheet(
             }
             if (f.url.isNotBlank()) {
                 TextButton(onClick = { openUrl(ctx, f.url) }) {
-                    Text("More about ${f.name.substringBefore(" ")} on Wikipedia", color = c.text2)
+                    Text("More about ${f.name.substringBefore(" ")} on ${siteName(f.url)}", color = c.text2)
                 }
             }
         }
@@ -1688,7 +1690,7 @@ fun SettingsScreen(
             SettingsCard {
                 InfoRow("Last updated", data?.let { ago(now - it.generated) } ?: "Never")
                 SettingsDivider()
-                InfoRow("Fight cards & results", "Wikipedia (CC BY-SA)")
+                InfoRow("Fight cards & results", "Wikipedia (CC BY-SA), onefc.com")
                 SettingsDivider()
                 InfoRow("Start times", "Official sites + TheSportsDB")
                 SettingsDivider()

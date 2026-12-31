@@ -10,7 +10,7 @@ Sources:
   UFC   "List of UFC events" -> Scheduled events table -> each event page's fight card
   RAF   "Real American Freestyle" -> Scheduled events table -> each event page
   BKFC  "<year> in Bare Knuckle Fighting Championship" -> one section per event
-  ONE   "<year> in ONE Championship" -> one section per event
+  ONE   onefc.com, their own site (see onefc.py): cards, exact start times and results
   PFL   "<year> in Professional Fighters League" -> one section per event
         (falls back to "List of PFL events" -> Scheduled events table if that page changes)
 
@@ -42,6 +42,8 @@ from urllib.parse import quote, unquote
 from zoneinfo import ZoneInfo
 
 import requests
+
+import onefc
 
 API = "https://en.wikipedia.org/w/api.php"
 HEADERS = {"User-Agent": "FightAlertsBot/1.0 (https://github.com/phonetect1011/fight-alerts; personal non-commercial app)"}
@@ -134,6 +136,7 @@ COUNTRIES = {
     "PRI": ("PR", "Puerto Rico"), "JAM": ("JM", "Jamaica"), "HAI": ("HT", "Haiti"), "PAN": ("PA", "Panama"), "CRC": ("CR", "Costa Rica"),
     "GUA": ("GT", "Guatemala"), "SUR": ("SR", "Suriname"), "ISL": ("IS", "Iceland"), "MLT": ("MT", "Malta"),
     "ENG": ("ENG", "England"), "ENGLAND": ("ENG", "England"), "SCO": ("SCT", "Scotland"), "SCOTLAND": ("SCT", "Scotland"),
+    "MYA": ("MM", "Myanmar"), "LAO": ("LA", "Laos"), "CAM": ("KH", "Cambodia"), "CUW": ("CW", "Curaçao"), "NEP": ("NP", "Nepal"), "SRI": ("LK", "Sri Lanka"), "MLI": ("ML", "Mali"),
     "WAL": ("WLS", "Wales"), "WALES": ("WLS", "Wales"), "NIR": ("GB", "Northern Ireland"),
 }
 SUBDIVISION_FLAGS = {"ENG": "gbeng", "SCT": "gbsct", "WLS": "gbwls"}
@@ -724,6 +727,8 @@ def enrich_fighters(events):
             got += 1
         qid = (page.get("pageprops") or {}).get("wikibase_item")
         for f in wanted[t]:
+            if f.get("_must_say", "").lower() not in text.lower():
+                continue   # somebody else with the same name
             f.update(details)
             if qid:
                 f["_qid"] = qid  # lets fill_missing_photos() skip the name search
@@ -925,10 +930,43 @@ def keep_live_events(promo, events, previous, now_ms):
     return events
 
 
+def one(cache_path):
+    """ONE: Wikipedia rarely lists their cards, so these come from onefc.com with exact start times."""
+    by_name = {name.lower(): (name, iso) for iso, name in COUNTRIES.values()}
+
+    def fighter(name, country, page):
+        # try the Wikipedia page of the same name; enrich_fighters() checks it is about a ONE fighter
+        f = {"name": name, "url": page, "_page": name, "_must_say": "ONE Championship"}
+        if country:
+            f["country"], iso = by_name.get(country.lower()) or COUNTRIES.get(country.upper(), ("", country))[::-1]
+            if iso:
+                f["flag"] = flag_emoji(iso)
+        return f
+
+    events, now_ms = [], int(time.time() * 1000)
+    for x in onefc.load(cache_path):
+        bouts = []
+        for b in x["bouts"]:
+            fa, fb = (fighter(*v) for v in zip(b["names"], b["countries"], b["pages"]))
+            bout = {"a": fa["name"], "b": fb["name"], "section": "Main card", "weight": b["weight"], "title": b["title"],
+                    "notes": f"For the ONE {b['weight']} World Championship" if b["title"] else "", "fa": fa, "fb": fb}
+            if b.get("result"):
+                bout["result"] = b["result"]
+            bouts.append(bout)
+        ev = event_record("ONE", x["title"], onefc.day_of(x["ms"]), x["url"], bouts)
+        ev["id"] = "one-" + re.sub(r"[^a-z0-9]+", "-", x["title"].split(":")[0].lower()).strip("-")  # same id once names are added
+        ev["startMs"], ev["timeEstimated"], ev["timeSource"] = x["ms"], False, "onefc.com"
+        # a cancelled bout never gets a result: call the event done once the rest have theirs
+        if any(b.get("result") for b in bouts) and now_ms > x["ms"] + 12 * 3600_000:
+            ev["finished"] = True
+        events.append(ev)
+    return events
+
+
 PROMOS = {
     "UFC": lambda: from_list_page("UFC", "List of UFC events"),
     "BKFC": lambda: from_season_pages("BKFC", "{year} in Bare Knuckle Fighting Championship"),
-    "ONE": lambda: from_season_pages("ONE", "{year} in ONE Championship"),
+    "ONE": None,   # set in main(): needs the data folder
     "RAF": lambda: from_list_page("RAF", "Real American Freestyle"),
     "PFL": pfl,
 }
@@ -943,6 +981,7 @@ def main():
     except Exception:
         previous = {"events": []}
 
+    PROMOS["ONE"] = lambda: one(os.path.join(os.path.dirname(out_path) or ".", "debug", "one-cache.json"))
     now_ms = int(time.time() * 1000)
     all_events, health, report = [], {}, []
     for promo, fetch in PROMOS.items():
@@ -979,10 +1018,11 @@ def main():
             for f in (b["fa"], b["fb"]):
                 f.pop("_page", None)
                 f.pop("_qid", None)
+                f.pop("_must_say", None)
     all_events.sort(key=lambda e: e["startMs"])
     data = {
         "generatedMs": now_ms,
-        "source": "Wikipedia (CC BY-SA)",
+        "source": "Wikipedia (CC BY-SA), onefc.com",
         "health": health,
         "events": all_events,
     }
