@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798720277220,
+ "generatedMs": 1798727448148,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -912,13 +912,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 19,
-      "pctB": 81,
-      "oddsA": 4.5,
-      "oddsB": 1.18,
+      "pctA": 18,
+      "pctB": 82,
+      "oddsA": 5.55,
+      "oddsB": 1.16,
       "tier": "Heavy favourite",
       "why": "",
-      "crowd": "Average of 5 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -6399,10 +6399,10 @@
       "pctA": 55,
       "pctB": 45,
       "oddsA": 1.72,
-      "oddsB": 2.14,
+      "oddsB": 2.15,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 14 bookmakers",
+      "crowd": "Average of 13 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -8051,10 +8051,10 @@
       "pctA": 73,
       "pctB": 27,
       "oddsA": 1.29,
-      "oddsB": 3.55,
+      "oddsB": 3.58,
       "tier": "Clear favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -8202,13 +8202,13 @@
      },
      "pred": {
       "fav": "b",
-      "pctA": 44,
-      "pctB": 56,
-      "oddsA": 2.19,
-      "oddsB": 1.69,
+      "pctA": 43,
+      "pctB": 57,
+      "oddsA": 2.2,
+      "oddsB": 1.67,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 8 bookmakers",
+      "crowd": "Average of 7 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -11103,7 +11103,7 @@
       "oddsB": 1.98,
       "tier": "Pick'em",
       "why": "",
-      "crowd": "Average of 10 bookmakers",
+      "crowd": "Average of 9 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -11258,7 +11258,7 @@
       "oddsB": 1.53,
       "tier": "Slight favourite",
       "why": "",
-      "crowd": "Average of 9 bookmakers",
+      "crowd": "Average of 8 bookmakers",
       "source": "Bookmaker odds"
      }
     },
@@ -12694,11 +12694,11 @@
       "statsMs": 1798684180636
      },
      "pred": {
-      "fav": null,
-      "pctA": 50,
-      "pctB": 50,
-      "oddsA": 1.91,
-      "oddsB": 1.91,
+      "fav": "a",
+      "pctA": 52,
+      "pctB": 48,
+      "oddsA": 1.83,
+      "oddsB": 2.0,
       "tier": "Pick'em",
       "why": "",
       "crowd": "Average of 1 bookmaker",
@@ -12726,6 +12726,6 @@
    "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798705883697,
- "oddsCreditsLeft": "246"
+ "oddsUpdatedMs": 1798727466295,
+ "oddsCreditsLeft": "244"
 }
