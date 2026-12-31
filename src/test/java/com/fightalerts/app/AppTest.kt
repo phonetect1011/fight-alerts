@@ -73,7 +73,7 @@ class AppTest {
     private fun widget(name: String, fights: List<FightEvent>, color: Int, w: Int, h: Int, now: Long): View {
         val d = ctx.resources.displayMetrics.density
         val root = FrameLayout(ctx)
-        val v = FightWidget.views(ctx, fights, true, color, h, now).apply(ctx, root)
+        val v = FightWidget.views(ctx, fights, true, color, h, now, w).apply(ctx, root)
         root.addView(v)
         root.measure(MeasureSpec.makeMeasureSpec((w * d).toInt(), MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec((h * d).toInt(), MeasureSpec.EXACTLY))
         root.layout(0, 0, root.measuredWidth, root.measuredHeight)
@@ -97,6 +97,10 @@ class AppTest {
         assertEquals(View.VISIBLE, t.findViewById<View>(R.id.widget_clock).visibility)
         widget("widget-6-live", all, 0xFF0C0C0C.toInt(), 360, 130, brady.start + 60_000)
         widget("widget-7-small", all, 0xFF0C0C0C.toInt(), 180, 80, now)
+        for ((n, h) in listOf("widget-10-narrow" to 134, "widget-11-narrow-short" to 90)) {
+            val times = widget(n, all, 0xFF000000.toInt(), 200, h, now).findViewById<TextView>(R.id.widget_times)
+            assertEquals(times.text.lines().size, times.lineCount)   // nothing wraps
+        }
         widget("widget-8-none", emptyList(), 0xFF0C0C0C.toInt(), 360, 130, now)
     }
 

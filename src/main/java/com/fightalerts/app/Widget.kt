@@ -41,8 +41,10 @@ class FightWidget : AppWidgetProvider() {
             val data = Repo.loadCached(ctx)
             val fights = upcoming(data, prefs.promotions, now)
             for (id in ids) {
-                val height = mgr.getAppWidgetOptions(id).getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0)
-                mgr.updateAppWidget(id, views(ctx, fights, data != null, prefs.widgetColor, height, now))
+                val size = mgr.getAppWidgetOptions(id)
+                val height = size.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0)
+                val width = size.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0)
+                mgr.updateAppWidget(id, views(ctx, fights, data != null, prefs.widgetColor, height, now, width))
             }
             scheduleTick(ctx, fights.firstOrNull(), now)
         }
@@ -63,7 +65,7 @@ class FightWidget : AppWidgetProvider() {
         }
 
         fun views(
-            ctx: Context, fights: List<FightEvent>, loaded: Boolean, background: Int, heightDp: Int, now: Long,
+            ctx: Context, fights: List<FightEvent>, loaded: Boolean, background: Int, heightDp: Int, now: Long, widthDp: Int = 0,
         ): RemoteViews {
             val v = RemoteViews(ctx.packageName, R.layout.widget_fight)
             val text = textColorOn(background)
@@ -122,7 +124,9 @@ class FightWidget : AppWidgetProvider() {
             v.setViewVisibility(R.id.widget_times, if (heightDp in 1 until 74) View.GONE else View.VISIBLE)
             val slots = if (roomy) e.slots() else listOf(e.slots().first())
             v.setTextViewText(R.id.widget_times, slots.joinToString("\n") { (label, time, estimated) ->
-                "$label  ·  ${fmt(time)}" + if (estimated) " (approx.)" else ""
+                // a narrow widget only has room for the short version on one line
+                if (widthDp in 1 until 260) "${label.removeSuffix(" card")} ${if (estimated) "~" else ""}${fmt(time).replace(" · ", " ")}"
+                else "$label  ·  ${fmt(time)}" + if (estimated) " (approx.)" else ""
             })
             val next = fights.getOrNull(1)
             val showNext = next != null && heightDp >= 150
