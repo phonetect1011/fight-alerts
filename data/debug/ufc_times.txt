@@ -7,7 +7,6 @@ UFC.com events list: HTTP 200, 16 events found
   UFC 337: Strickland vs. Imavov 2 <- Strickland vs Imavov 2: main Sun 21 Feb 01:00 UTC, prelims Sat 20 Feb 23:00 UTC
   UFC Fight Night: Fiziev vs. Ribovics <- Fiziev vs Ribovics: main Sun 28 Feb 01:00 UTC, prelims Sat 27 Feb 22:00 UTC
   UFC Fight Night 301 <- TBD vs TBD: main Sun 07 Mar 01:00 UTC, prelims Sat 06 Mar 22:00 UTC
-BKFC site: HTTP 200, 6 start times found
   BKFC 98 at Sea: Stewart vs. Duran <- BKFC 98 AT SEA STEWART vs DURAN: Sun 24 Jan 02:00 UTC
   BKFC Fight Night Palm Desert: Kurdanov vs. Peralta <- BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA: Sat 06 Feb 02:00 UTC
   BKFC 99 Sheffield: Bonner vs. Franco <- BKFC 99 SHEFFIELD BONNER vs FRANCO: Sat 13 Feb 20:00 UTC
