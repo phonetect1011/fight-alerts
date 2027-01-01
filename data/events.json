@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798798845434,
+ "generatedMs": 1798806035081,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -4463,52 +4463,52 @@
       "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3332412.png",
       "photoCredit": "Photo: ESPN",
       "wins": {
+       "dec": 11,
        "ko": 5,
-       "sub": 13,
-       "dec": 11
+       "sub": 13
       },
       "numbers": {
        "Strikes landed per minute": "2.3",
        "Strikes that land": "71%",
+       "Submission tries per 15 minutes": "0.9",
        "Takedowns per 15 minutes": "3.2",
-       "Takedowns that work": "55%",
-       "Submission tries per 15 minutes": "0.9"
+       "Takedowns that work": "55%"
       },
       "recent": [
        {
-        "r": "W",
-        "opp": "Ian Machado Garry",
-        "how": "Unanimous decision",
+        "date": "2026-08-15",
         "event": "UFC 330",
-        "date": "2026-08-15"
-       },
-       {
-        "r": "W",
-        "opp": "Jack Della Maddalena",
         "how": "Unanimous decision",
+        "opp": "Ian Machado Garry",
+        "r": "W"
+       },
+       {
+        "date": "2025-11-15",
         "event": "UFC 322",
-        "date": "2025-11-15"
+        "how": "Unanimous decision",
+        "opp": "Jack Della Maddalena",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Renato Moicano",
-        "how": "Submission, round 1",
+        "date": "2025-01-18",
         "event": "UFC 311",
-        "date": "2025-01-18"
+        "how": "Submission, round 1",
+        "opp": "Renato Moicano",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Dustin Poirier",
-        "how": "Submission, round 5",
+        "date": "2024-06-01",
         "event": "UFC 302",
-        "date": "2024-06-01"
+        "how": "Submission, round 5",
+        "opp": "Dustin Poirier",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Alexander Volkanovski",
-        "how": "KO, round 1",
+        "date": "2023-10-21",
         "event": "UFC 294",
-        "date": "2023-10-21"
+        "how": "KO, round 1",
+        "opp": "Alexander Volkanovski",
+        "r": "W"
        }
       ],
       "statsMs": 1798798880795
@@ -4530,51 +4530,51 @@
       "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3120931.png",
       "photoCredit": "Photo: ESPN",
       "wins": {
+       "dec": 9,
        "ko": 7,
-       "sub": 4,
-       "dec": 9
+       "sub": 4
       },
       "numbers": {
        "Strikes landed per minute": "2.2",
        "Strikes that land": "57%",
-       "Takedowns per 15 minutes": "0.0",
-       "Submission tries per 15 minutes": "0.0"
+       "Submission tries per 15 minutes": "0.0",
+       "Takedowns per 15 minutes": "0.0"
       },
       "recent": [
        {
-        "r": "W",
-        "opp": "Jeff Creighton",
-        "how": "KO, round 1",
+        "date": "2026-05-16",
         "event": "MVP MMA",
-        "date": "2026-05-16"
+        "how": "KO, round 1",
+        "opp": "Jeff Creighton",
+        "r": "W"
        },
        {
-        "r": "L",
-        "opp": "Thad Jean",
-        "how": "Split decision",
+        "date": "2025-06-13",
         "event": "2025 PFL Semifinals",
-        "date": "2025-06-13"
+        "how": "Split decision",
+        "opp": "Thad Jean",
+        "r": "L"
        },
        {
-        "r": "W",
-        "opp": "Andrey Koreshkov",
-        "how": "Submission, round 2",
+        "date": "2025-04-03",
         "event": "2025 PFL First Round",
-        "date": "2025-04-03"
+        "how": "Submission, round 2",
+        "opp": "Andrey Koreshkov",
+        "r": "W"
        },
        {
-        "r": "L",
-        "opp": "Ramazan Kuramagomedov",
-        "how": "Unanimous decision",
+        "date": "2024-06-22",
         "event": "Bellator Champions Series Dublin",
-        "date": "2024-06-22"
+        "how": "Unanimous decision",
+        "opp": "Ramazan Kuramagomedov",
+        "r": "L"
        },
        {
-        "r": "W",
-        "opp": "Ray Cooper III",
-        "how": "KO, round 2",
+        "date": "2024-02-24",
         "event": "PFL Champions vs. Bellator Champions",
-        "date": "2024-02-24"
+        "how": "KO, round 2",
+        "opp": "Ray Cooper III",
+        "r": "W"
        }
       ],
       "statsMs": 1798798880795
@@ -9882,52 +9882,52 @@
       "photoCredit": "Photo: ESPN",
       "nickname": "Italian Gangster",
       "wins": {
+       "dec": 8,
        "ko": 3,
-       "sub": 5,
-       "dec": 8
+       "sub": 5
       },
       "numbers": {
        "Strikes landed per minute": "2.1",
        "Strikes that land": "80%",
+       "Submission tries per 15 minutes": "1.0",
        "Takedowns per 15 minutes": "3.0",
-       "Takedowns that work": "75%",
-       "Submission tries per 15 minutes": "1.0"
+       "Takedowns that work": "75%"
       },
       "recent": [
        {
-        "r": "W",
+        "date": "2026-04-11",
+        "event": "Rizin FF",
+        "how": "Unanimous decision",
         "opp": "Joji Goto",
-        "how": "Unanimous decision",
-        "event": "Rizin FF",
-        "date": "2026-04-11"
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Naoki Inoue",
+        "date": "2025-12-31",
+        "event": "Rizin FF",
         "how": "Split decision",
-        "event": "Rizin FF",
-        "date": "2025-12-31"
+        "opp": "Naoki Inoue",
+        "r": "W"
        },
        {
-        "r": "D",
-        "opp": "Lazaro Dayron",
-        "how": "Majority (Draw), round 3",
+        "date": "2024-08-16",
         "event": "2024 PFL Playoffs",
-        "date": "2024-08-16"
+        "how": "Majority (Draw), round 3",
+        "opp": "Lazaro Dayron",
+        "r": "D"
        },
        {
-        "r": "L",
-        "opp": "Raufeon Stots",
-        "how": "Unanimous decision",
+        "date": "2023-11-17",
         "event": "Bellator 301",
-        "date": "2023-11-17"
+        "how": "Unanimous decision",
+        "opp": "Raufeon Stots",
+        "r": "L"
        },
        {
-        "r": "L",
-        "opp": "Magomed Magomedov",
-        "how": "Submission, round 1",
+        "date": "2023-07-30",
         "event": "Bellator MMA vs. Rizin 2",
-        "date": "2023-07-30"
+        "how": "Submission, round 1",
+        "opp": "Magomed Magomedov",
+        "r": "L"
        }
       ],
       "statsMs": 1798798880795
@@ -9957,52 +9957,52 @@
       "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4049391.png",
       "photoCredit": "Photo: ESPN",
       "wins": {
+       "dec": 1,
        "ko": 6,
-       "sub": 3,
-       "dec": 1
+       "sub": 3
       },
       "numbers": {
        "Strikes landed per minute": "9.3",
        "Strikes that land": "67%",
+       "Submission tries per 15 minutes": "0.4",
        "Takedowns per 15 minutes": "3.7",
-       "Takedowns that work": "47%",
-       "Submission tries per 15 minutes": "0.4"
+       "Takedowns that work": "47%"
       },
       "recent": [
        {
-        "r": "L",
-        "opp": "Ciryl Gane",
-        "how": "Unanimous decision",
+        "date": "2026-11-14",
         "event": "UFC 334",
-        "date": "2026-11-14"
-       },
-       {
-        "r": "W",
-        "opp": "Derrick Lewis",
-        "how": "KO, round 2",
-        "event": "UFC Freedom 250",
-        "date": "2026-06-15"
-       },
-       {
-        "r": "W",
-        "opp": "Curtis Blaydes",
         "how": "Unanimous decision",
+        "opp": "Ciryl Gane",
+        "r": "L"
+       },
+       {
+        "date": "2026-06-15",
+        "event": "UFC Freedom 250",
+        "how": "KO, round 2",
+        "opp": "Derrick Lewis",
+        "r": "W"
+       },
+       {
+        "date": "2026-04-11",
         "event": "UFC 327",
-        "date": "2026-04-11"
+        "how": "Unanimous decision",
+        "opp": "Curtis Blaydes",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Denzel Freeman",
-        "how": "KO, round 1",
+        "date": "2026-01-24",
         "event": "UFC 324",
-        "date": "2026-01-24"
+        "how": "KO, round 1",
+        "opp": "Denzel Freeman",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Max Gimenis",
-        "how": "KO, round 1",
+        "date": "2025-11-08",
         "event": "UFC Fight Night",
-        "date": "2025-11-08"
+        "how": "KO, round 1",
+        "opp": "Max Gimenis",
+        "r": "W"
        }
       ],
       "statsMs": 1798798880795
@@ -10025,52 +10025,52 @@
       "photoCredit": "Photo: ESPN",
       "nickname": "Overtime",
       "wins": {
+       "dec": 12,
        "ko": 9,
-       "sub": 0,
-       "dec": 12
+       "sub": 0
       },
       "numbers": {
        "Strikes landed per minute": "4.4",
        "Strikes that land": "55%",
+       "Submission tries per 15 minutes": "0.0",
        "Takedowns per 15 minutes": "4.9",
-       "Takedowns that work": "50%",
-       "Submission tries per 15 minutes": "0.0"
+       "Takedowns that work": "50%"
       },
       "recent": [
        {
-        "r": "W",
-        "opp": "Dovlet Yagshimuradov",
-        "how": "Unanimous decision",
+        "date": "2025-10-03",
         "event": "PFL Champions Series Dubai",
-        "date": "2025-10-03"
-       },
-       {
-        "r": "W",
-        "opp": "Denis Goltsov",
-        "how": "KO, round 2",
-        "event": "PFL Champions Series Cape Town",
-        "date": "2025-07-19"
-       },
-       {
-        "r": "W",
-        "opp": "Karl Moore",
         "how": "Unanimous decision",
+        "opp": "Dovlet Yagshimuradov",
+        "r": "W"
+       },
+       {
+        "date": "2025-07-19",
+        "event": "PFL Champions Series Cape Town",
+        "how": "KO, round 2",
+        "opp": "Denis Goltsov",
+        "r": "W"
+       },
+       {
+        "date": "2024-03-22",
         "event": "Bellator Champions Series Belfast",
-        "date": "2024-03-22"
+        "how": "Unanimous decision",
+        "opp": "Karl Moore",
+        "r": "W"
        },
        {
-        "r": "W",
-        "opp": "Phil Davis",
-        "how": "Split decision",
+        "date": "2023-06-16",
         "event": "Bellator 297",
-        "date": "2023-06-16"
+        "how": "Split decision",
+        "opp": "Phil Davis",
+        "r": "W"
        },
        {
-        "r": "L",
-        "opp": "Vadim Nemkov",
-        "how": "Majority decision",
+        "date": "2022-11-18",
         "event": "Bellator 288",
-        "date": "2022-11-18"
+        "how": "Majority decision",
+        "opp": "Vadim Nemkov",
+        "r": "L"
        }
       ],
       "statsMs": 1798798880795
