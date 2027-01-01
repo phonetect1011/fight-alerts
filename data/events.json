@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798791635057,
+ "generatedMs": 1798798845434,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -4429,9 +4429,9 @@
    "timeSource": "UFC.com"
   },
   {
-   "id": "raf-raf-17-tsarukyan-vs-cejudo",
+   "id": "raf-raf-17-makhachev-vs-jackson",
    "promotion": "RAF",
-   "title": "RAF 17: Tsarukyan vs. Cejudo",
+   "title": "RAF 17: Makhachev vs. Jackson",
    "url": "https://en.wikipedia.org/wiki/RAF_17",
    "date": "2027-01-23",
    "startMs": 1800752400000,
@@ -4440,147 +4440,177 @@
    "earlyPrelimsMs": null,
    "bouts": [
     {
-     "a": "Arman Tsarukyan",
-     "b": "Henry Cejudo",
+     "a": "Islam Makhachev",
+     "b": "Jason Jackson",
      "section": "Main card",
-     "weight": "Catchweight (168 lb)",
+     "weight": "Catchweight",
      "title": false,
      "notes": "",
      "fa": {
-      "name": "Arman Tsarukyan",
-      "country": "Armenia",
-      "flag": "🇦🇲",
-      "url": "https://en.wikipedia.org/wiki/Arman_Tsarukyan",
-      "nickname": "Batman",
-      "record": "24-3-0",
+      "name": "Islam Makhachev",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Islam_Makhachev",
+      "record": "29-1-0",
       "stats": {
-       "Age": "30",
-       "Height": "5 ft 7 in",
-       "Reach": "72.5 in",
-       "Weight": "156 lb",
-       "Stance": "Orthodox",
-       "Team": "American Top Team"
+       "Age": "35",
+       "Height": "5 ft 10 in",
+       "Reach": "70.5 in",
+       "Weight": "170 lb",
+       "Stance": "Southpaw",
+       "Team": "Eagles MMA"
       },
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4419372.png",
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3332412.png",
       "photoCredit": "Photo: ESPN",
       "wins": {
-       "dec": 8,
-       "ko": 10,
-       "sub": 6
+       "ko": 5,
+       "sub": 13,
+       "dec": 11
       },
       "numbers": {
-       "Strikes landed per minute": "3.9",
-       "Strikes that land": "60%",
-       "Submission tries per 15 minutes": "0.1",
-       "Takedowns per 15 minutes": "3.3",
-       "Takedowns that work": "38%"
+       "Strikes landed per minute": "2.3",
+       "Strikes that land": "71%",
+       "Takedowns per 15 minutes": "3.2",
+       "Takedowns that work": "55%",
+       "Submission tries per 15 minutes": "0.9"
       },
       "recent": [
        {
-        "date": "2026-09-19",
-        "event": "UFC 331",
+        "r": "W",
+        "opp": "Ian Machado Garry",
+        "how": "Unanimous decision",
+        "event": "UFC 330",
+        "date": "2026-08-15"
+       },
+       {
+        "r": "W",
+        "opp": "Jack Della Maddalena",
+        "how": "Unanimous decision",
+        "event": "UFC 322",
+        "date": "2025-11-15"
+       },
+       {
+        "r": "W",
+        "opp": "Renato Moicano",
+        "how": "Submission, round 1",
+        "event": "UFC 311",
+        "date": "2025-01-18"
+       },
+       {
+        "r": "W",
+        "opp": "Dustin Poirier",
+        "how": "Submission, round 5",
+        "event": "UFC 302",
+        "date": "2024-06-01"
+       },
+       {
+        "r": "W",
+        "opp": "Alexander Volkanovski",
         "how": "KO, round 1",
-        "opp": "Mauricio Ruffy",
-        "r": "W"
-       },
-       {
-        "date": "2025-11-22",
-        "event": "UFC Fight Night",
-        "how": "Submission, round 2",
-        "opp": "Dan Hooker",
-        "r": "W"
-       },
-       {
-        "date": "2024-04-13",
-        "event": "UFC 300",
-        "how": "Split decision",
-        "opp": "Charles Oliveira",
-        "r": "W"
-       },
-       {
-        "date": "2023-12-02",
-        "event": "UFC Fight Night",
-        "how": "KO, round 1",
-        "opp": "Beneil Dariush",
-        "r": "W"
-       },
-       {
-        "date": "2023-06-17",
-        "event": "UFC Fight Night",
-        "how": "KO, round 3",
-        "opp": "Joaquim Silva",
-        "r": "W"
+        "event": "UFC 294",
+        "date": "2023-10-21"
        }
       ],
-      "statsMs": 1798684180636
+      "statsMs": 1798798880795
      },
      "fb": {
-      "name": "Henry Cejudo",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Henry_Cejudo",
-      "record": "16-6-0",
+      "name": "Jason Jackson",
+      "country": "Jamaica",
+      "flag": "🇯🇲",
+      "url": "https://en.wikipedia.org/wiki/Jason_Jackson_%28fighter%29",
+      "record": "20-6-0",
       "stats": {
-       "Age": "39",
-       "Height": "5 ft 4 in",
-       "Reach": "64 in",
-       "Weight": "136 lb",
+       "Age": "36",
+       "Height": "6 ft 1 in",
+       "Reach": "79 in",
+       "Weight": "182 lb",
        "Stance": "Orthodox",
-       "Team": "Fight Ready"
+       "Team": "Kill Cliff FC"
       },
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3023388.png",
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3120931.png",
       "photoCredit": "Photo: ESPN",
-      "nickname": "Triple C",
       "wins": {
-       "dec": 8,
-       "ko": 8,
-       "sub": 0
+       "ko": 7,
+       "sub": 4,
+       "dec": 9
       },
       "numbers": {
-       "Strikes landed per minute": "3.8",
-       "Strikes that land": "55%",
-       "Submission tries per 15 minutes": "0.1",
-       "Takedowns per 15 minutes": "1.8",
-       "Takedowns that work": "30%"
+       "Strikes landed per minute": "2.2",
+       "Strikes that land": "57%",
+       "Takedowns per 15 minutes": "0.0",
+       "Submission tries per 15 minutes": "0.0"
       },
       "recent": [
        {
-        "date": "2025-12-06",
-        "event": "UFC 323",
-        "how": "Unanimous decision",
-        "opp": "Payton Talbott",
-        "r": "L"
+        "r": "W",
+        "opp": "Jeff Creighton",
+        "how": "KO, round 1",
+        "event": "MVP MMA",
+        "date": "2026-05-16"
        },
        {
-        "date": "2025-02-22",
-        "event": "UFC Fight Night",
-        "how": "Unanimous decision",
-        "opp": "Song Yadong",
-        "r": "L"
-       },
-       {
-        "date": "2024-02-17",
-        "event": "UFC 298",
-        "how": "Unanimous decision",
-        "opp": "Merab Dvalishvili",
-        "r": "L"
-       },
-       {
-        "date": "2023-05-06",
-        "event": "UFC 288",
+        "r": "L",
+        "opp": "Thad Jean",
         "how": "Split decision",
-        "opp": "Aljamain Sterling",
-        "r": "L"
+        "event": "2025 PFL Semifinals",
+        "date": "2025-06-13"
        },
        {
-        "date": "2020-05-09",
-        "event": "UFC 249",
+        "r": "W",
+        "opp": "Andrey Koreshkov",
+        "how": "Submission, round 2",
+        "event": "2025 PFL First Round",
+        "date": "2025-04-03"
+       },
+       {
+        "r": "L",
+        "opp": "Ramazan Kuramagomedov",
+        "how": "Unanimous decision",
+        "event": "Bellator Champions Series Dublin",
+        "date": "2024-06-22"
+       },
+       {
+        "r": "W",
+        "opp": "Ray Cooper III",
         "how": "KO, round 2",
-        "opp": "Dominick Cruz",
-        "r": "W"
+        "event": "PFL Champions vs. Bellator Champions",
+        "date": "2024-02-24"
        }
       ],
-      "statsMs": 1798684180636
+      "statsMs": 1798798880795
+     }
+    },
+    {
+     "a": "Wyatt Hendrickson",
+     "b": "Kyle Snyder",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Wyatt Hendrickson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Wyatt_Hendrickson",
+      "stats": {
+       "Age": "25",
+       "Height": "6ft 2in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wyatt_Hendrickson_2024_%28cropped%29.jpg/500px-Wyatt_Hendrickson_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Trevor Cokley · Public domain (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Kyle Snyder",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Kyle_Snyder_%28wrestler%29",
+      "stats": {
+       "Age": "31",
+       "Height": "5 ft 11 in",
+       "Team": "USA"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kyle_Snyder_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: U.S. Department of Health and Human Services · Public domain (Wikimedia Commons)"
      }
     },
     {
@@ -6552,8 +6582,8 @@
       "fav": "a",
       "pctA": 61,
       "pctB": 39,
-      "oddsA": 1.56,
-      "oddsB": 2.41,
+      "oddsA": 1.55,
+      "oddsB": 2.42,
       "tier": "Slight favourite",
       "why": "",
       "crowd": "Average of 12 bookmakers",
@@ -8048,8 +8078,8 @@
      },
      "pred": {
       "fav": "a",
-      "pctA": 73,
-      "pctB": 27,
+      "pctA": 74,
+      "pctB": 26,
       "oddsA": 1.29,
       "oddsB": 3.55,
       "tier": "Clear favourite",
@@ -9788,6 +9818,321 @@
        }
       ],
       "statsMs": 1798684180636
+     }
+    },
+    {
+     "a": "Evan Wick",
+     "b": "Timur Bizhoev",
+     "section": "Main card",
+     "weight": "Welterweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Evan Wick",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Evan_Wick",
+      "stats": {
+       "Age": "29",
+       "Height": "6ft2in"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/EvanWick.jpg/500px-EvanWick.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Timur Bizhoev",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Timur_Bizhoev",
+      "stats": {
+       "Age": "30",
+       "Height": "172 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Timur_Bizhoev_2.JPG/500px-Timur_Bizhoev_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Saba Lazishvili",
+     "b": "Danny Sabatello",
+     "section": "Main card",
+     "weight": "Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Saba Lazishvili",
+      "country": "Georgia",
+      "flag": "🇬🇪"
+     },
+     "fb": {
+      "name": "Danny Sabatello",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Danny_Sabatello",
+      "record": "20-4-1",
+      "stats": {
+       "Age": "33",
+       "Height": "5 ft 10 in",
+       "Reach": "71 in",
+       "Weight": "135 lb",
+       "Stance": "Orthodox",
+       "Team": "American Top Team"
+      },
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4606413.png",
+      "photoCredit": "Photo: ESPN",
+      "nickname": "Italian Gangster",
+      "wins": {
+       "ko": 3,
+       "sub": 5,
+       "dec": 8
+      },
+      "numbers": {
+       "Strikes landed per minute": "2.1",
+       "Strikes that land": "80%",
+       "Takedowns per 15 minutes": "3.0",
+       "Takedowns that work": "75%",
+       "Submission tries per 15 minutes": "1.0"
+      },
+      "recent": [
+       {
+        "r": "W",
+        "opp": "Joji Goto",
+        "how": "Unanimous decision",
+        "event": "Rizin FF",
+        "date": "2026-04-11"
+       },
+       {
+        "r": "W",
+        "opp": "Naoki Inoue",
+        "how": "Split decision",
+        "event": "Rizin FF",
+        "date": "2025-12-31"
+       },
+       {
+        "r": "D",
+        "opp": "Lazaro Dayron",
+        "how": "Majority (Draw), round 3",
+        "event": "2024 PFL Playoffs",
+        "date": "2024-08-16"
+       },
+       {
+        "r": "L",
+        "opp": "Raufeon Stots",
+        "how": "Unanimous decision",
+        "event": "Bellator 301",
+        "date": "2023-11-17"
+       },
+       {
+        "r": "L",
+        "opp": "Magomed Magomedov",
+        "how": "Submission, round 1",
+        "event": "Bellator MMA vs. Rizin 2",
+        "date": "2023-07-30"
+       }
+      ],
+      "statsMs": 1798798880795
+     }
+    },
+    {
+     "a": "Josh Hokit",
+     "b": "Corey Anderson",
+     "section": "Main card",
+     "weight": "Heavyweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Josh Hokit",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Josh_Hokit",
+      "record": "10-1-0",
+      "stats": {
+       "Age": "29",
+       "Height": "6 ft 1 in",
+       "Reach": "73.5 in",
+       "Weight": "231 lb",
+       "Stance": "Orthodox",
+       "Team": "Jackson Wink MMA Academy"
+      },
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4049391.png",
+      "photoCredit": "Photo: ESPN",
+      "wins": {
+       "ko": 6,
+       "sub": 3,
+       "dec": 1
+      },
+      "numbers": {
+       "Strikes landed per minute": "9.3",
+       "Strikes that land": "67%",
+       "Takedowns per 15 minutes": "3.7",
+       "Takedowns that work": "47%",
+       "Submission tries per 15 minutes": "0.4"
+      },
+      "recent": [
+       {
+        "r": "L",
+        "opp": "Ciryl Gane",
+        "how": "Unanimous decision",
+        "event": "UFC 334",
+        "date": "2026-11-14"
+       },
+       {
+        "r": "W",
+        "opp": "Derrick Lewis",
+        "how": "KO, round 2",
+        "event": "UFC Freedom 250",
+        "date": "2026-06-15"
+       },
+       {
+        "r": "W",
+        "opp": "Curtis Blaydes",
+        "how": "Unanimous decision",
+        "event": "UFC 327",
+        "date": "2026-04-11"
+       },
+       {
+        "r": "W",
+        "opp": "Denzel Freeman",
+        "how": "KO, round 1",
+        "event": "UFC 324",
+        "date": "2026-01-24"
+       },
+       {
+        "r": "W",
+        "opp": "Max Gimenis",
+        "how": "KO, round 1",
+        "event": "UFC Fight Night",
+        "date": "2025-11-08"
+       }
+      ],
+      "statsMs": 1798798880795
+     },
+     "fb": {
+      "name": "Corey Anderson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Corey_Anderson_%28fighter%29",
+      "record": "21-6-0",
+      "stats": {
+       "Age": "37",
+       "Height": "6 ft 3 in",
+       "Reach": "79 in",
+       "Weight": "205 lb",
+       "Stance": "Orthodox",
+       "Team": "Renzo Gracie Academy"
+      },
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3112020.png",
+      "photoCredit": "Photo: ESPN",
+      "nickname": "Overtime",
+      "wins": {
+       "ko": 9,
+       "sub": 0,
+       "dec": 12
+      },
+      "numbers": {
+       "Strikes landed per minute": "4.4",
+       "Strikes that land": "55%",
+       "Takedowns per 15 minutes": "4.9",
+       "Takedowns that work": "50%",
+       "Submission tries per 15 minutes": "0.0"
+      },
+      "recent": [
+       {
+        "r": "W",
+        "opp": "Dovlet Yagshimuradov",
+        "how": "Unanimous decision",
+        "event": "PFL Champions Series Dubai",
+        "date": "2025-10-03"
+       },
+       {
+        "r": "W",
+        "opp": "Denis Goltsov",
+        "how": "KO, round 2",
+        "event": "PFL Champions Series Cape Town",
+        "date": "2025-07-19"
+       },
+       {
+        "r": "W",
+        "opp": "Karl Moore",
+        "how": "Unanimous decision",
+        "event": "Bellator Champions Series Belfast",
+        "date": "2024-03-22"
+       },
+       {
+        "r": "W",
+        "opp": "Phil Davis",
+        "how": "Split decision",
+        "event": "Bellator 297",
+        "date": "2023-06-16"
+       },
+       {
+        "r": "L",
+        "opp": "Vadim Nemkov",
+        "how": "Majority decision",
+        "event": "Bellator 288",
+        "date": "2022-11-18"
+       }
+      ],
+      "statsMs": 1798798880795
+     }
+    },
+    {
+     "a": "Arsen Harutyunyan",
+     "b": "Nathan Tomasello",
+     "section": "Main card",
+     "weight": "Bantamweight",
+     "title": true,
+     "notes": "For the RAF Bantamweight Championship.",
+     "fa": {
+      "name": "Arsen Harutyunyan",
+      "country": "Armenia",
+      "flag": "🇦🇲",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Arsen_Harutyunyan"
+     },
+     "fb": {
+      "name": "Nathan Tomasello",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Nathan_Tomasello",
+      "stats": {
+       "Age": "32",
+       "Height": "1.52 m"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nathan_Tomasello%2C_June_2018.jpg/500px-Nathan_Tomasello%2C_June_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: GOhioCasts · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Nick Simmons",
+     "b": "Stephen Abas",
+     "section": "Main card",
+     "weight": "Featherweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Nick Simmons",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Nick_Simmons_%28wrestler%29",
+      "stats": {
+       "Age": "44",
+       "Team": "USA"
+      }
+     },
+     "fb": {
+      "name": "Stephen Abas",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Abas",
+      "record": "3-0-0",
+      "stats": {
+       "Age": "48",
+       "Height": "5 ft 5 in",
+       "Team": "The Arena"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fresno_State_wordmark.png/500px-Fresno_State_wordmark.png?utm_source=pl.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Fresno State Univesrity · Public domain (Wikimedia Commons)"
      }
     }
    ],
@@ -12726,6 +13071,6 @@
    "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798777262360,
- "oddsCreditsLeft": "498"
+ "oddsUpdatedMs": 1798798881447,
+ "oddsCreditsLeft": "496"
 }

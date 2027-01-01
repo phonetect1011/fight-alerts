@@ -482,6 +482,10 @@
    }
   }
  },
+ "Arsen Harutyunyan|Armenia": {
+  "checked": 1798798880795,
+  "profile": {}
+ },
  "Aspen Ladd|United States": {
   "checked": 1798684180636,
   "profile": {
@@ -1947,6 +1951,74 @@
   "checked": 1798684180636,
   "profile": {}
  },
+ "Corey Anderson|United States": {
+  "checked": 1798798880795,
+  "profile": {
+   "country": "USA",
+   "name": "Corey Anderson",
+   "nickname": "Overtime",
+   "numbers": {
+    "Strikes landed per minute": "4.4",
+    "Strikes that land": "55%",
+    "Submission tries per 15 minutes": "0.0",
+    "Takedowns per 15 minutes": "4.9",
+    "Takedowns that work": "50%"
+   },
+   "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3112020.png",
+   "photoCredit": "Photo: ESPN",
+   "recent": [
+    {
+     "date": "2025-10-03",
+     "event": "PFL Champions Series Dubai",
+     "how": "Unanimous decision",
+     "opp": "Dovlet Yagshimuradov",
+     "r": "W"
+    },
+    {
+     "date": "2025-07-19",
+     "event": "PFL Champions Series Cape Town",
+     "how": "KO, round 2",
+     "opp": "Denis Goltsov",
+     "r": "W"
+    },
+    {
+     "date": "2024-03-22",
+     "event": "Bellator Champions Series Belfast",
+     "how": "Unanimous decision",
+     "opp": "Karl Moore",
+     "r": "W"
+    },
+    {
+     "date": "2023-06-16",
+     "event": "Bellator 297",
+     "how": "Split decision",
+     "opp": "Phil Davis",
+     "r": "W"
+    },
+    {
+     "date": "2022-11-18",
+     "event": "Bellator 288",
+     "how": "Majority decision",
+     "opp": "Vadim Nemkov",
+     "r": "L"
+    }
+   ],
+   "record": "21-6-0",
+   "stats": {
+    "Age": "37",
+    "Height": "6 ft 3 in",
+    "Reach": "79 in",
+    "Stance": "Orthodox",
+    "Team": "The Kennel Fight Club",
+    "Weight": "205 lb"
+   },
+   "wins": {
+    "dec": 12,
+    "ko": 9,
+    "sub": 0
+   }
+  }
+ },
  "Cory Hardy|United Kingdom": {
   "checked": 1798684180636,
   "profile": {}
@@ -2307,6 +2379,74 @@
    }
   }
  },
+ "Danny Sabatello|United States": {
+  "checked": 1798798880795,
+  "profile": {
+   "country": "USA",
+   "name": "Danny Sabatello",
+   "nickname": "Italian Gangster",
+   "numbers": {
+    "Strikes landed per minute": "2.1",
+    "Strikes that land": "80%",
+    "Submission tries per 15 minutes": "1.0",
+    "Takedowns per 15 minutes": "3.0",
+    "Takedowns that work": "75%"
+   },
+   "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4606413.png",
+   "photoCredit": "Photo: ESPN",
+   "recent": [
+    {
+     "date": "2026-04-11",
+     "event": "Rizin FF",
+     "how": "Unanimous decision",
+     "opp": "Joji Goto",
+     "r": "W"
+    },
+    {
+     "date": "2025-12-31",
+     "event": "Rizin FF",
+     "how": "Split decision",
+     "opp": "Naoki Inoue",
+     "r": "W"
+    },
+    {
+     "date": "2024-08-16",
+     "event": "2024 PFL Playoffs",
+     "how": "Majority (Draw), round 3",
+     "opp": "Lazaro Dayron",
+     "r": "D"
+    },
+    {
+     "date": "2023-11-17",
+     "event": "Bellator 301",
+     "how": "Unanimous decision",
+     "opp": "Raufeon Stots",
+     "r": "L"
+    },
+    {
+     "date": "2023-07-30",
+     "event": "Bellator MMA vs. Rizin 2",
+     "how": "Submission, round 1",
+     "opp": "Magomed Magomedov",
+     "r": "L"
+    }
+   ],
+   "record": "16-4-1",
+   "stats": {
+    "Age": "33",
+    "Height": "5 ft 10 in",
+    "Reach": "71 in",
+    "Stance": "Orthodox",
+    "Team": "American Top Team",
+    "Weight": "135 lb"
+   },
+   "wins": {
+    "dec": 8,
+    "ko": 3,
+    "sub": 5
+   }
+  }
+ },
  "Darrion Caldwell|United States": {
   "checked": 1798684180636,
   "profile": {
@@ -2652,6 +2792,10 @@
     "sub": 5
    }
   }
+ },
+ "Evan Wick|United States": {
+  "checked": 1798798880795,
+  "profile": {}
  },
  "Evgenii Kurdanov|Russia": {
   "checked": 1798684180636,
@@ -3359,6 +3503,73 @@
   "checked": 1798684180636,
   "profile": {}
  },
+ "Islam Makhachev|Russia": {
+  "checked": 1798798880795,
+  "profile": {
+   "country": "Russia",
+   "name": "Islam Makhachev",
+   "numbers": {
+    "Strikes landed per minute": "2.3",
+    "Strikes that land": "71%",
+    "Submission tries per 15 minutes": "0.9",
+    "Takedowns per 15 minutes": "3.2",
+    "Takedowns that work": "55%"
+   },
+   "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3332412.png",
+   "photoCredit": "Photo: ESPN",
+   "recent": [
+    {
+     "date": "2026-08-15",
+     "event": "UFC 330",
+     "how": "Unanimous decision",
+     "opp": "Ian Machado Garry",
+     "r": "W"
+    },
+    {
+     "date": "2025-11-15",
+     "event": "UFC 322",
+     "how": "Unanimous decision",
+     "opp": "Jack Della Maddalena",
+     "r": "W"
+    },
+    {
+     "date": "2025-01-18",
+     "event": "UFC 311",
+     "how": "Submission, round 1",
+     "opp": "Renato Moicano",
+     "r": "W"
+    },
+    {
+     "date": "2024-06-01",
+     "event": "UFC 302",
+     "how": "Submission, round 5",
+     "opp": "Dustin Poirier",
+     "r": "W"
+    },
+    {
+     "date": "2023-10-21",
+     "event": "UFC 294",
+     "how": "KO, round 1",
+     "opp": "Alexander Volkanovski",
+     "r": "W"
+    }
+   ],
+   "record": "29-1-0",
+   "stats": {
+    "Age": "35",
+    "Height": "5 ft 10 in",
+    "Reach": "70.5 in",
+    "Stance": "Southpaw",
+    "Team": "Eagles MMA",
+    "Weight": "170 lb"
+   },
+   "wins": {
+    "dec": 11,
+    "ko": 5,
+    "sub": 13
+   }
+  }
+ },
  "Jamall Emmers|UFC": {
   "checked": 1798684180636,
   "profile": {
@@ -3438,6 +3649,72 @@
  "Jared Lennon|United States": {
   "checked": 1798684180636,
   "profile": {}
+ },
+ "Jason Jackson|Jamaica": {
+  "checked": 1798798880795,
+  "profile": {
+   "country": "Jamaica",
+   "name": "Jason Jackson",
+   "numbers": {
+    "Strikes landed per minute": "2.2",
+    "Strikes that land": "57%",
+    "Submission tries per 15 minutes": "0.0",
+    "Takedowns per 15 minutes": "0.0"
+   },
+   "photo": "https://a.espncdn.com/i/headshots/mma/players/full/3120931.png",
+   "photoCredit": "Photo: ESPN",
+   "recent": [
+    {
+     "date": "2026-05-16",
+     "event": "MVP MMA",
+     "how": "KO, round 1",
+     "opp": "Jeff Creighton",
+     "r": "W"
+    },
+    {
+     "date": "2025-06-13",
+     "event": "2025 PFL Semifinals",
+     "how": "Split decision",
+     "opp": "Thad Jean",
+     "r": "L"
+    },
+    {
+     "date": "2025-04-03",
+     "event": "2025 PFL First Round",
+     "how": "Submission, round 2",
+     "opp": "Andrey Koreshkov",
+     "r": "W"
+    },
+    {
+     "date": "2024-06-22",
+     "event": "Bellator Champions Series Dublin",
+     "how": "Unanimous decision",
+     "opp": "Ramazan Kuramagomedov",
+     "r": "L"
+    },
+    {
+     "date": "2024-02-24",
+     "event": "PFL Champions vs. Bellator Champions",
+     "how": "KO, round 2",
+     "opp": "Ray Cooper III",
+     "r": "W"
+    }
+   ],
+   "record": "20-6-0",
+   "stats": {
+    "Age": "36",
+    "Height": "6 ft 1 in",
+    "Reach": "79 in",
+    "Stance": "Orthodox",
+    "Team": "Kill Cliff FC",
+    "Weight": "182 lb"
+   },
+   "wins": {
+    "dec": 9,
+    "ko": 7,
+    "sub": 4
+   }
+  }
  },
  "Jimmy Crute|UFC": {
   "checked": 1798684180636,
@@ -3864,6 +4141,73 @@
  "Josenaldo Silva|Brazil": {
   "checked": 1798684180636,
   "profile": {}
+ },
+ "Josh Hokit|United States": {
+  "checked": 1798798880795,
+  "profile": {
+   "country": "USA",
+   "name": "Josh Hokit",
+   "numbers": {
+    "Strikes landed per minute": "9.3",
+    "Strikes that land": "67%",
+    "Submission tries per 15 minutes": "0.4",
+    "Takedowns per 15 minutes": "3.7",
+    "Takedowns that work": "47%"
+   },
+   "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4049391.png",
+   "photoCredit": "Photo: ESPN",
+   "recent": [
+    {
+     "date": "2026-11-14",
+     "event": "UFC 334",
+     "how": "Unanimous decision",
+     "opp": "Ciryl Gane",
+     "r": "L"
+    },
+    {
+     "date": "2026-06-15",
+     "event": "UFC Freedom 250",
+     "how": "KO, round 2",
+     "opp": "Derrick Lewis",
+     "r": "W"
+    },
+    {
+     "date": "2026-04-11",
+     "event": "UFC 327",
+     "how": "Unanimous decision",
+     "opp": "Curtis Blaydes",
+     "r": "W"
+    },
+    {
+     "date": "2026-01-24",
+     "event": "UFC 324",
+     "how": "KO, round 1",
+     "opp": "Denzel Freeman",
+     "r": "W"
+    },
+    {
+     "date": "2025-11-08",
+     "event": "UFC Fight Night",
+     "how": "KO, round 1",
+     "opp": "Max Gimenis",
+     "r": "W"
+    }
+   ],
+   "record": "10-1-0",
+   "stats": {
+    "Age": "29",
+    "Height": "6 ft 1 in",
+    "Reach": "73.5 in",
+    "Stance": "Orthodox",
+    "Team": "Jackson-Wink MMA",
+    "Weight": "231 lb"
+   },
+   "wins": {
+    "dec": 1,
+    "ko": 6,
+    "sub": 3
+   }
+  }
  },
  "Josh Kuhne|Australia": {
   "checked": 1798684180636,
@@ -4569,6 +4913,10 @@
  },
  "Kyle Dake|United States": {
   "checked": 1798684180636,
+  "profile": {}
+ },
+ "Kyle Snyder|United States": {
+  "checked": 1798798880795,
   "profile": {}
  },
  "Lance Gibson Jr.|UFC": {
@@ -6236,6 +6584,10 @@
   "checked": 1798684180636,
   "profile": {}
  },
+ "Nathan Tomasello|United States": {
+  "checked": 1798798880795,
+  "profile": {}
+ },
  "Neil Magny|UFC": {
   "checked": 1798684180636,
   "profile": {
@@ -6371,6 +6723,10 @@
     "sub": 3
    }
   }
+ },
+ "Nick Simmons|United States": {
+  "checked": 1798798880795,
+  "profile": {}
  },
  "Nina Nikolija Milošević|UFC": {
   "checked": 1798684180636,
@@ -7553,6 +7909,10 @@
    }
   }
  },
+ "Saba Lazishvili|Georgia": {
+  "checked": 1798798880795,
+  "profile": {}
+ },
  "Sally McDonald|United Kingdom": {
   "checked": 1798684180636,
   "profile": {}
@@ -8087,6 +8447,10 @@
    }
   }
  },
+ "Stephen Abas|United States": {
+  "checked": 1798798880795,
+  "profile": {}
+ },
  "Stephen Buchanan|United States": {
   "checked": 1798684180636,
   "profile": {}
@@ -8509,6 +8873,10 @@
     "sub": 1
    }
   }
+ },
+ "Timur Bizhoev|Russia": {
+  "checked": 1798798880795,
+  "profile": {}
  },
  "Tommy Hawthorn|United Kingdom": {
   "checked": 1798684180636,
@@ -9196,6 +9564,10 @@
     "sub": 2
    }
   }
+ },
+ "Wyatt Hendrickson|United States": {
+  "checked": 1798798880795,
+  "profile": {}
  },
  "Yadier del Valle|UFC": {
   "checked": 1798684180636,
