@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798834847659,
+ "generatedMs": 1798842036124,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -10088,7 +10088,12 @@
       "country": "Armenia",
       "flag": "🇦🇲",
       "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Arsen_Harutyunyan"
+      "url": "https://en.wikipedia.org/wiki/Arsen_Harutyunyan_%28wrestler%29",
+      "stats": {
+       "Height": "165 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arsen_Harutyunyan_Freestyle_Wrestler.jpg/500px-Arsen_Harutyunyan_Freestyle_Wrestler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Astghik24 · CC BY-SA 4.0 (Wikimedia Commons)"
      },
      "fb": {
       "name": "Nathan Tomasello",
@@ -13071,6 +13076,6 @@
    "timeSource": "UFC.com"
   }
  ],
- "oddsUpdatedMs": 1798820492665,
- "oddsCreditsLeft": "494"
+ "oddsUpdatedMs": 1798842056030,
+ "oddsCreditsLeft": "492"
 }
