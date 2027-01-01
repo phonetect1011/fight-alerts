@@ -11,5 +11,6 @@ UFC.com events list: HTTP 200, 16 events found
   BKFC Fight Night Palm Desert: Kurdanov vs. Peralta <- BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA: Sat 06 Feb 02:00 UTC
   BKFC 99 Sheffield: Bonner vs. Franco <- BKFC 99 SHEFFIELD BONNER vs FRANCO: Sat 13 Feb 20:00 UTC
   BKFC KnuckleMania VII <- BKFC KNUCKLEMANIA VII: Sun 28 Feb 00:00 UTC
+RAF site: HTTP 200, 1 start times found
   RAF 17: Makhachev vs. Jackson <- RAF17: Sun 24 Jan 01:00 UTC
   no time on the RAF site for RAF 18: Dvalishvili vs. Johnson
