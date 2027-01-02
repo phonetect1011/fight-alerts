@@ -1,4 +1,27 @@
 {
+ "2027-01-16": {
+  "checked": 1798876879722,
+  "events": [
+   {
+    "strEvent": "UFC Fight Night 296 Rodríguez vs Garcia",
+    "strLeague": "UFC",
+    "strTimeLocal": "16:00:00",
+    "strTimestamp": "2027-01-16T22:00:00"
+   },
+   {
+    "strEvent": "Hatsu Basho Day 7",
+    "strLeague": "Sumo",
+    "strTimeLocal": null,
+    "strTimestamp": "2027-01-16T07:00:00"
+   },
+   {
+    "strEvent": "on FOX #51",
+    "strLeague": "AAA",
+    "strTimeLocal": "",
+    "strTimestamp": "2027-01-16T00:00:00"
+   }
+  ]
+ },
  "_bkfc": {
   "checked": 1798862473800,
   "events": [
@@ -172,6 +195,6 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-october-17-2026"
    }
   ],
-  "checked": 1798869671336
+  "checked": 1798876879722
  }
 }
