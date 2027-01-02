@@ -1,5 +1,5 @@
 {
- "generatedMs": 1798848647657,
+ "generatedMs": 1798855834579,
  "source": "Wikipedia (CC BY-SA), onefc.com",
  "health": {
   "UFC": {
@@ -4614,6 +4614,218 @@
      }
     },
     {
+     "a": "Tommy McMillen",
+     "b": "Tony Ferguson",
+     "section": "Main card",
+     "weight": "Catchweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Tommy McMillen",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/5212849.png",
+      "photoCredit": "Photo: ESPN",
+      "nickname": "Gun",
+      "record": "12-0-0",
+      "stats": {
+       "Age": "29",
+       "Height": "6 ft 0 in",
+       "Reach": "74 in",
+       "Weight": "145 lb",
+       "Stance": "Orthodox",
+       "Team": "Red Hawk Academy"
+      },
+      "wins": {
+       "dec": 2,
+       "ko": 5,
+       "sub": 5
+      },
+      "numbers": {
+       "Strikes landed per minute": "13.5",
+       "Strikes that land": "51%",
+       "Submission tries per 15 minutes": "0.0",
+       "Takedowns per 15 minutes": "0.0"
+      },
+      "recent": [
+       {
+        "date": "2026-09-12",
+        "event": "Noche UFC",
+        "how": "Unanimous decision",
+        "opp": "Marwan Rahiki",
+        "r": "W"
+       },
+       {
+        "date": "2026-07-18",
+        "event": "UFC Fight Night",
+        "how": "KO, round 3",
+        "opp": "Alberto Montes",
+        "r": "W"
+       },
+       {
+        "date": "2026-04-04",
+        "event": "UFC Fight Night",
+        "how": "KO, round 1",
+        "opp": "Manolo Zecchini",
+        "r": "W"
+       },
+       {
+        "date": "2025-09-03",
+        "event": "Dana White's Contender Series",
+        "how": "Majority decision",
+        "opp": "David Mgoyan",
+        "r": "W"
+       },
+       {
+        "date": "2025-04-26",
+        "event": "RUF 62",
+        "how": "Submission (Rear Naked Choke), round 1",
+        "opp": "Dumar Roa",
+        "r": "W"
+       }
+      ],
+      "statsMs": 1798684180636
+     },
+     "fb": {
+      "name": "Tony Ferguson",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Tony_Ferguson",
+      "nickname": "El Cucuy",
+      "record": "26-11-0",
+      "stats": {
+       "Age": "42",
+       "Height": "5 ft 11 in",
+       "Reach": "76.5 in",
+       "Weight": "170 lb",
+       "Stance": "Orthodox",
+       "Team": "Snap Down City Academy"
+      },
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/2560085.png",
+      "photoCredit": "Photo: ESPN",
+      "wins": {
+       "dec": 5,
+       "ko": 13,
+       "sub": 8
+      },
+      "numbers": {
+       "Strikes landed per minute": "4.9",
+       "Strikes that land": "49%",
+       "Submission tries per 15 minutes": "0.9",
+       "Takedowns per 15 minutes": "0.4",
+       "Takedowns that work": "35%"
+      },
+      "recent": [
+       {
+        "date": "2024-08-03",
+        "event": "UFC Fight Night",
+        "how": "Submission, round 1",
+        "opp": "Michael Chiesa",
+        "r": "L"
+       },
+       {
+        "date": "2023-12-16",
+        "event": "UFC 296",
+        "how": "Unanimous decision",
+        "opp": "Paddy Pimblett",
+        "r": "L"
+       },
+       {
+        "date": "2023-07-29",
+        "event": "UFC 291",
+        "how": "Submission, round 3",
+        "opp": "King Green",
+        "r": "L"
+       },
+       {
+        "date": "2022-09-10",
+        "event": "UFC 279",
+        "how": "Submission, round 4",
+        "opp": "Nate Diaz",
+        "r": "L"
+       },
+       {
+        "date": "2022-05-07",
+        "event": "UFC 274",
+        "how": "KO, round 2",
+        "opp": "Michael Chandler",
+        "r": "L"
+       }
+      ],
+      "statsMs": 1798684180636
+     }
+    },
+    {
+     "a": "Kyle Dake",
+     "b": "Abubakr Abakarov",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": true,
+     "notes": "For the RAF Cruiserweight Championship.",
+     "fa": {
+      "name": "Kyle Dake",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Kyle_Dake",
+      "stats": {
+       "Age": "35",
+       "Height": "5 ft 10 in",
+       "Team": "USA"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Wrestling_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_freestyle_74_kg_Award_Ceremony_%E2%80%93_Kyle_Dake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: National Olympic Committee of the Republic of Uzbekistan · CC BY 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Abubakr Abakarov",
+      "country": "Azerbaijan",
+      "flag": "🇦🇿",
+      "url": "https://en.wikipedia.org/wiki/Abubakr_Abakarov",
+      "stats": {
+       "Age": "27",
+       "Height": "185 cm"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Abubakr_Abakarov_3.JPG/500px-Abubakr_Abakarov_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+     }
+    },
+    {
+     "a": "Lucía Yépez",
+     "b": "Victoria Anthony",
+     "section": "Main card",
+     "weight": "Women's Strawweight",
+     "title": true,
+     "notes": "For the RAF Women's Strawweight Championship.",
+     "fa": {
+      "name": "Lucía Yépez",
+      "country": "Ecuador",
+      "flag": "🇪🇨",
+      "rank": "C",
+      "url": "https://en.wikipedia.org/wiki/Luc%C3%ADa_Y%C3%A9pez",
+      "nickname": "La Tigra",
+      "stats": {
+       "Age": "25"
+      },
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg/500px-Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "photoCredit": "Photo: Musangtonshi · CC BY-SA 4.0 (Wikimedia Commons)"
+     },
+     "fb": {
+      "name": "Victoria Anthony",
+      "country": "United States",
+      "flag": "🇺🇸",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Anthony",
+      "nickname": "Vortex",
+      "record": "3-1-0",
+      "stats": {
+       "Age": "35",
+       "Height": "4 ft 10 in",
+       "Team": "Sunkist Kids"
+      },
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/VictoriaAnthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "photoCredit": "Photo: California Wrestling Hall of Fame · CC BY 3.0 (Wikimedia Commons)"
+     }
+    },
+    {
      "a": "Parker Keckeisen",
      "b": "Levi Haines",
      "section": "Main card",
@@ -4673,37 +4885,164 @@
      }
     },
     {
-     "a": "Kyle Dake",
-     "b": "Abubakr Abakarov",
+     "a": "Umar Nurmagomedov",
+     "b": "Farid Basharat",
      "section": "Main card",
-     "weight": "Cruiserweight",
-     "title": true,
-     "notes": "For the RAF Cruiserweight Championship.",
+     "weight": "Lightweight",
+     "title": false,
+     "notes": "",
      "fa": {
-      "name": "Kyle Dake",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Kyle_Dake",
+      "name": "Umar Nurmagomedov",
+      "country": "Russia",
+      "flag": "🇷🇺",
+      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
+      "record": "20-2-0",
       "stats": {
-       "Age": "35",
-       "Height": "5 ft 10 in",
-       "Team": "USA"
+       "Age": "30",
+       "Height": "5 ft 8 in",
+       "Reach": "69 in",
+       "Weight": "135.5 lb",
+       "Stance": "Orthodox",
+       "Team": "American Kickboxing Academy"
       },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Wrestling_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_freestyle_74_kg_Award_Ceremony_%E2%80%93_Kyle_Dake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: National Olympic Committee of the Republic of Uzbekistan · CC BY 4.0 (Wikimedia Commons)"
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4569549.png",
+      "photoCredit": "Photo: ESPN",
+      "wins": {
+       "dec": 11,
+       "ko": 2,
+       "sub": 7
+      },
+      "numbers": {
+       "Strikes landed per minute": "3.8",
+       "Strikes that land": "64%",
+       "Submission tries per 15 minutes": "0.2",
+       "Takedowns per 15 minutes": "3.9",
+       "Takedowns that work": "46%"
+      },
+      "recent": [
+       {
+        "date": "2026-08-29",
+        "event": "UFC Fight Night",
+        "how": "KO, round 2",
+        "opp": "Song Yadong",
+        "r": "L"
+       },
+       {
+        "date": "2026-01-24",
+        "event": "UFC 324",
+        "how": "Unanimous decision",
+        "opp": "Deiveson Figueiredo",
+        "r": "W"
+       },
+       {
+        "date": "2025-10-25",
+        "event": "UFC 321",
+        "how": "Unanimous decision",
+        "opp": "Mario Bautista",
+        "r": "W"
+       },
+       {
+        "date": "2025-01-18",
+        "event": "UFC 311",
+        "how": "Unanimous decision",
+        "opp": "Merab Dvalishvili",
+        "r": "L"
+       },
+       {
+        "date": "2024-08-03",
+        "event": "UFC Fight Night",
+        "how": "Unanimous decision",
+        "opp": "Cory Sandhagen",
+        "r": "W"
+       }
+      ],
+      "statsMs": 1798684180636
      },
      "fb": {
-      "name": "Abubakr Abakarov",
-      "country": "Azerbaijan",
-      "flag": "🇦🇿",
-      "url": "https://en.wikipedia.org/wiki/Abubakr_Abakarov",
+      "name": "Farid Basharat",
+      "country": "Afghanistan",
+      "flag": "🇦🇫",
+      "url": "https://en.wikipedia.org/wiki/Farid_Basharat",
+      "record": "16-0-0",
       "stats": {
-       "Age": "27",
-       "Height": "185 cm"
+       "Age": "29",
+       "Height": "5 ft 8 in",
+       "Reach": "71 in",
+       "Weight": "136 lb",
+       "Stance": "Orthodox",
+       "Team": "Xtreme Couture"
       },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Abubakr_Abakarov_3.JPG/500px-Abubakr_Abakarov_3.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Jørgen Løken · CC BY-SA 4.0 (Wikimedia Commons)"
+      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/5016786.png",
+      "photoCredit": "Photo: ESPN",
+      "nickname": "Ferocious",
+      "wins": {
+       "dec": 9,
+       "ko": 1,
+       "sub": 6
+      },
+      "numbers": {
+       "Strikes landed per minute": "4.5",
+       "Strikes that land": "59%",
+       "Submission tries per 15 minutes": "0.3",
+       "Takedowns per 15 minutes": "3.6",
+       "Takedowns that work": "38%"
+      },
+      "recent": [
+       {
+        "date": "2026-07-11",
+        "event": "UFC 329",
+        "how": "Unanimous decision",
+        "opp": "John Garza",
+        "r": "W"
+       },
+       {
+        "date": "2026-02-07",
+        "event": "UFC Fight Night",
+        "how": "Split decision",
+        "opp": "Jean Matsumoto",
+        "r": "W"
+       },
+       {
+        "date": "2025-10-04",
+        "event": "UFC 320",
+        "how": "Unanimous decision",
+        "opp": "Chris Gutierrez",
+        "r": "W"
+       },
+       {
+        "date": "2024-10-26",
+        "event": "UFC 308",
+        "how": "Unanimous decision",
+        "opp": "Victor Hugo",
+        "r": "W"
+       },
+       {
+        "date": "2024-01-13",
+        "event": "UFC Fight Night",
+        "how": "Unanimous decision",
+        "opp": "Taylor Lapilus",
+        "r": "W"
+       }
+      ],
+      "statsMs": 1798684180636
+     }
+    },
+    {
+     "a": "Alp Arslan Begenjov",
+     "b": "Marcus Coleman",
+     "section": "Main card",
+     "weight": "Cruiserweight",
+     "title": false,
+     "notes": "",
+     "fa": {
+      "name": "Alp Arslan Begenjov",
+      "country": "Turkmenistan",
+      "flag": "🇹🇲"
+     },
+     "fb": {
+      "name": "Marcus Coleman",
+      "country": "United States",
+      "flag": "🇺🇸"
      }
     },
     {
@@ -4879,215 +5218,6 @@
      }
     },
     {
-     "a": "Lucía Yépez",
-     "b": "Victoria Anthony",
-     "section": "Main card",
-     "weight": "Women's Strawweight",
-     "title": true,
-     "notes": "For the RAF Women's Strawweight Championship.",
-     "fa": {
-      "name": "Lucía Yépez",
-      "country": "Ecuador",
-      "flag": "🇪🇨",
-      "rank": "C",
-      "url": "https://en.wikipedia.org/wiki/Luc%C3%ADa_Y%C3%A9pez",
-      "nickname": "La Tigra",
-      "stats": {
-       "Age": "25"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg/500px-Lucia_Y%C3%A9pez_en_el_Mundial_Sub_23_de_Lucha_Olimpica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Musangtonshi · CC BY-SA 4.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Victoria Anthony",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Victoria_Anthony",
-      "nickname": "Vortex",
-      "record": "3-1-0",
-      "stats": {
-       "Age": "35",
-       "Height": "4 ft 10 in",
-       "Team": "Sunkist Kids"
-      },
-      "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/VictoriaAnthony.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "photoCredit": "Photo: California Wrestling Hall of Fame · CC BY 3.0 (Wikimedia Commons)"
-     }
-    },
-    {
-     "a": "Abdulrashid Sadulaev",
-     "b": "Stephen Buchanan",
-     "section": "Main card",
-     "weight": "Light Heavyweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Abdulrashid Sadulaev",
-      "country": "Russia",
-      "flag": "🇷🇺",
-      "url": "https://en.wikipedia.org/wiki/Abdulrashid_Sadulaev",
-      "nickname": "The Russian Tank",
-      "stats": {
-       "Age": "30",
-       "Height": "1.77 m"
-      },
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Abdulrashid_Sadulaev_2021.jpg/500px-Abdulrashid_Sadulaev_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "photoCredit": "Photo: Unknown (RIA Novosti) · CC BY 4.0 (Wikimedia Commons)"
-     },
-     "fb": {
-      "name": "Stephen Buchanan",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Stephen_Buchanan_%28wrestler%29",
-      "stats": {
-       "Age": "26"
-      }
-     }
-    },
-    {
-     "a": "Umar Nurmagomedov",
-     "b": "Farid Basharat",
-     "section": "Main card",
-     "weight": "Lightweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Umar Nurmagomedov",
-      "country": "Russia",
-      "flag": "🇷🇺",
-      "url": "https://en.wikipedia.org/wiki/Umar_Nurmagomedov",
-      "record": "20-2-0",
-      "stats": {
-       "Age": "30",
-       "Height": "5 ft 8 in",
-       "Reach": "69 in",
-       "Weight": "135.5 lb",
-       "Stance": "Orthodox",
-       "Team": "American Kickboxing Academy"
-      },
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/4569549.png",
-      "photoCredit": "Photo: ESPN",
-      "wins": {
-       "dec": 11,
-       "ko": 2,
-       "sub": 7
-      },
-      "numbers": {
-       "Strikes landed per minute": "3.8",
-       "Strikes that land": "64%",
-       "Submission tries per 15 minutes": "0.2",
-       "Takedowns per 15 minutes": "3.9",
-       "Takedowns that work": "46%"
-      },
-      "recent": [
-       {
-        "date": "2026-08-29",
-        "event": "UFC Fight Night",
-        "how": "KO, round 2",
-        "opp": "Song Yadong",
-        "r": "L"
-       },
-       {
-        "date": "2026-01-24",
-        "event": "UFC 324",
-        "how": "Unanimous decision",
-        "opp": "Deiveson Figueiredo",
-        "r": "W"
-       },
-       {
-        "date": "2025-10-25",
-        "event": "UFC 321",
-        "how": "Unanimous decision",
-        "opp": "Mario Bautista",
-        "r": "W"
-       },
-       {
-        "date": "2025-01-18",
-        "event": "UFC 311",
-        "how": "Unanimous decision",
-        "opp": "Merab Dvalishvili",
-        "r": "L"
-       },
-       {
-        "date": "2024-08-03",
-        "event": "UFC Fight Night",
-        "how": "Unanimous decision",
-        "opp": "Cory Sandhagen",
-        "r": "W"
-       }
-      ],
-      "statsMs": 1798684180636
-     },
-     "fb": {
-      "name": "Farid Basharat",
-      "country": "Afghanistan",
-      "flag": "🇦🇫",
-      "url": "https://en.wikipedia.org/wiki/Farid_Basharat",
-      "record": "16-0-0",
-      "stats": {
-       "Age": "29",
-       "Height": "5 ft 8 in",
-       "Reach": "71 in",
-       "Weight": "136 lb",
-       "Stance": "Orthodox",
-       "Team": "Xtreme Couture"
-      },
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/5016786.png",
-      "photoCredit": "Photo: ESPN",
-      "nickname": "Ferocious",
-      "wins": {
-       "dec": 9,
-       "ko": 1,
-       "sub": 6
-      },
-      "numbers": {
-       "Strikes landed per minute": "4.5",
-       "Strikes that land": "59%",
-       "Submission tries per 15 minutes": "0.3",
-       "Takedowns per 15 minutes": "3.6",
-       "Takedowns that work": "38%"
-      },
-      "recent": [
-       {
-        "date": "2026-07-11",
-        "event": "UFC 329",
-        "how": "Unanimous decision",
-        "opp": "John Garza",
-        "r": "W"
-       },
-       {
-        "date": "2026-02-07",
-        "event": "UFC Fight Night",
-        "how": "Split decision",
-        "opp": "Jean Matsumoto",
-        "r": "W"
-       },
-       {
-        "date": "2025-10-04",
-        "event": "UFC 320",
-        "how": "Unanimous decision",
-        "opp": "Chris Gutierrez",
-        "r": "W"
-       },
-       {
-        "date": "2024-10-26",
-        "event": "UFC 308",
-        "how": "Unanimous decision",
-        "opp": "Victor Hugo",
-        "r": "W"
-       },
-       {
-        "date": "2024-01-13",
-        "event": "UFC Fight Night",
-        "how": "Unanimous decision",
-        "opp": "Taylor Lapilus",
-        "r": "W"
-       }
-      ],
-      "statsMs": 1798684180636
-     }
-    },
-    {
      "a": "Austin O'Connor",
      "b": "Pat Lugo",
      "section": "Main card",
@@ -5108,148 +5238,6 @@
       "name": "Pat Lugo",
       "country": "Mexico",
       "flag": "🇲🇽"
-     }
-    },
-    {
-     "a": "Tommy McMillen",
-     "b": "Tony Ferguson",
-     "section": "Main card",
-     "weight": "Catchweight",
-     "title": false,
-     "notes": "",
-     "fa": {
-      "name": "Tommy McMillen",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/5212849.png",
-      "photoCredit": "Photo: ESPN",
-      "nickname": "Gun",
-      "record": "12-0-0",
-      "stats": {
-       "Age": "29",
-       "Height": "6 ft 0 in",
-       "Reach": "74 in",
-       "Weight": "145 lb",
-       "Stance": "Orthodox",
-       "Team": "Red Hawk Academy"
-      },
-      "wins": {
-       "dec": 2,
-       "ko": 5,
-       "sub": 5
-      },
-      "numbers": {
-       "Strikes landed per minute": "13.5",
-       "Strikes that land": "51%",
-       "Submission tries per 15 minutes": "0.0",
-       "Takedowns per 15 minutes": "0.0"
-      },
-      "recent": [
-       {
-        "date": "2026-09-12",
-        "event": "Noche UFC",
-        "how": "Unanimous decision",
-        "opp": "Marwan Rahiki",
-        "r": "W"
-       },
-       {
-        "date": "2026-07-18",
-        "event": "UFC Fight Night",
-        "how": "KO, round 3",
-        "opp": "Alberto Montes",
-        "r": "W"
-       },
-       {
-        "date": "2026-04-04",
-        "event": "UFC Fight Night",
-        "how": "KO, round 1",
-        "opp": "Manolo Zecchini",
-        "r": "W"
-       },
-       {
-        "date": "2025-09-03",
-        "event": "Dana White's Contender Series",
-        "how": "Majority decision",
-        "opp": "David Mgoyan",
-        "r": "W"
-       },
-       {
-        "date": "2025-04-26",
-        "event": "RUF 62",
-        "how": "Submission (Rear Naked Choke), round 1",
-        "opp": "Dumar Roa",
-        "r": "W"
-       }
-      ],
-      "statsMs": 1798684180636
-     },
-     "fb": {
-      "name": "Tony Ferguson",
-      "country": "United States",
-      "flag": "🇺🇸",
-      "url": "https://en.wikipedia.org/wiki/Tony_Ferguson",
-      "nickname": "El Cucuy",
-      "record": "26-11-0",
-      "stats": {
-       "Age": "42",
-       "Height": "5 ft 11 in",
-       "Reach": "76.5 in",
-       "Weight": "170 lb",
-       "Stance": "Orthodox",
-       "Team": "Snap Down City Academy"
-      },
-      "photo": "https://a.espncdn.com/i/headshots/mma/players/full/2560085.png",
-      "photoCredit": "Photo: ESPN",
-      "wins": {
-       "dec": 5,
-       "ko": 13,
-       "sub": 8
-      },
-      "numbers": {
-       "Strikes landed per minute": "4.9",
-       "Strikes that land": "49%",
-       "Submission tries per 15 minutes": "0.9",
-       "Takedowns per 15 minutes": "0.4",
-       "Takedowns that work": "35%"
-      },
-      "recent": [
-       {
-        "date": "2024-08-03",
-        "event": "UFC Fight Night",
-        "how": "Submission, round 1",
-        "opp": "Michael Chiesa",
-        "r": "L"
-       },
-       {
-        "date": "2023-12-16",
-        "event": "UFC 296",
-        "how": "Unanimous decision",
-        "opp": "Paddy Pimblett",
-        "r": "L"
-       },
-       {
-        "date": "2023-07-29",
-        "event": "UFC 291",
-        "how": "Submission, round 3",
-        "opp": "King Green",
-        "r": "L"
-       },
-       {
-        "date": "2022-09-10",
-        "event": "UFC 279",
-        "how": "Submission, round 4",
-        "opp": "Nate Diaz",
-        "r": "L"
-       },
-       {
-        "date": "2022-05-07",
-        "event": "UFC 274",
-        "how": "KO, round 2",
-        "opp": "Michael Chandler",
-        "r": "L"
-       }
-      ],
-      "statsMs": 1798684180636
      }
     }
    ],
